@@ -13,6 +13,16 @@ Everything the daily run needs to turn a day's content into Instagram images.
   - Page assets: `pinned-timetable`, `profile-picture` (1080 x 1080)
 - `get_fonts.sh` downloads the brand fonts (Baloo 2, Mukta) from the npm registry.
 - `render.py` renders slides to JPEG and refuses any slide that breaks the rules below.
+- `reel.py` makes the daily 15-second Quant Reel (1080 x 1920 MP4: question, 10-second countdown, answer)
+  from a small JSON file; its docstring lists the fields. Text over its limits, or text that does not fit, is refused.
+
+## Making the daily Reel
+
+```sh
+python3 -I tools/reel.py --fonts "$FONTS" --spec /tmp/reel.json --out YYYY-MM-DD/reel.mp4 --preview /tmp/reel.png
+```
+
+Use the same question as that day's Quant post. Look at /tmp/reel.png and /tmp/reel-answer.png before publishing.
 
 ## Making a day's slides
 
