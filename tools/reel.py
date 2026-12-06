@@ -1,10 +1,11 @@
-"""Make the daily 15-second Quant Reel for @rozkitaiyari: question, 10-second countdown, answer.
+"""Make a 15-second MCQ Reel for @rozkitaiyari: question, 10-second countdown, answer.
 
 Usage:
   python3 -I tools/reel.py --fonts DIR --spec reel.json --out reel.mp4 [--preview preview.png]
 
 reel.json (all text is plain text; it is escaped before it goes into the page):
   {
+    "kind": "quant",
     "date_en": "6 Dec 2026", "date_hi": "6 दिसंबर 2026",
     "topic_hi": "प्रतिशत", "topic_en": "Percentage",
     "question_en": "...", "question_hi": "...",
@@ -12,10 +13,14 @@ reel.json (all text is plain text; it is escaped before it goes into the page):
     "answer": "C",
     "answer_note_en": "25/125 × 100 = 20%", "answer_note_hi": "B, A से 20% कम"
   }
+"kind" is optional: "quant" (the default) for the Quant Reel, whose solution is in the 1 PM post,
+or "gk" for the GK Reel, whose answer is in the 8 AM current-affairs post.
 
 Timeline (30 fps, 1080 x 1920): 0–1.5 s question and options; 1.5–11.5 s countdown 10 → 1
 with a soft tick each second; 11.5–15 s the right option turns green and the answer shows,
 with a short chime. Audio is generated here (no music, nothing copyrighted).
+Beside the countdown a line asks viewers to comment their answer; once the answer shows, the
+answer card asks whether they got it right.
 Output: H.264 (yuv420p, CRF 20, preset veryfast) + AAC 48 kHz, faststart, exactly 15 s.
 
 Exit status 1 with the problems printed if the text overflows, a box is too narrow for its
@@ -46,6 +51,11 @@ FONT_FILES = (("baloo", (600, 700, 800)), ("mukta", (400, 600, 700)))
 FIELDS = ["date_en", "date_hi", "topic_hi", "topic_en", "question_en", "question_hi",
           "options", "answer", "answer_note_en", "answer_note_hi"]
 LIMITS = {"question_en": 140, "question_hi": 140, "answer_note_en": 60, "answer_note_hi": 60}
+# Fixed text for the line above the Follow button, by kind of Reel (trusted HTML, not from the spec).
+MORE = {
+    "quant": 'पूरा हल आज की पोस्ट में <span lang="en">· Full solution in today\'s post</span>',
+    "gk": 'पूरी खबर आज सुबह 8 बजे की पोस्ट में <span lang="en">· Details in today\'s 8 AM post</span>',
+}
 
 PAGE = """<!doctype html><html lang="hi"><head><meta charset="utf-8">{links}<style>
 html,body{{margin:0;background:#FFF8EC}}
@@ -69,27 +79,36 @@ h1 .en{{font-weight:700;font-size:52px;line-height:1.1;color:#A84C0A}}
 .opt.right .l{{background:#FFFFFF;color:#16794A}}
 .opt.right .v{{color:#FFFFFF}}
 .opt.dim{{opacity:.35}}
+.k-gk .opt .v{{font-size:42px;line-height:1.15}}
 .timer{{display:flex;align-items:center;gap:30px}}
 .num{{width:190px;height:190px;flex:0 0 190px;border-radius:50%;background:#1F2A6B;color:#FFF8EC;display:flex;align-items:center;justify-content:center;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:110px;line-height:1}}
-.bar{{flex:1;height:34px;border-radius:999px;background:#EADFCB;overflow:hidden}}
+.tcol{{flex:1;min-width:0;display:flex;flex-direction:column;gap:18px}}
+.ask{{display:flex;flex-direction:column;gap:2px;font-weight:700;color:#A84C0A}}
+.ask .a1{{font-size:38px;line-height:1.25}}
+.ask .a2{{font-size:30px;line-height:1.25}}
+.bar{{height:34px;border-radius:999px;background:#EADFCB;overflow:hidden}}
 .fill{{height:100%;width:100%;border-radius:999px;background:#F28C28}}
-.ans{{display:none;background:#16794A;color:#FFFFFF;border-radius:34px;padding:26px 34px;flex-direction:column;gap:8px}}
+.ans{{display:none;background:#16794A;color:#FFFFFF;border-radius:34px;padding:22px 34px;flex-direction:column;gap:6px}}
 .ans .big{{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:60px;line-height:1.15}}
 .ans .note{{font-weight:700;font-size:36px;line-height:1.3}}
+.ans .tell{{font-weight:600;font-size:28px;line-height:1.3;color:#D9F2E4}}
 .cta{{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:24px}}
 .cta .h{{font-size:30px;line-height:1.2;font-weight:600;color:#5A5F73}}
 .cta .f{{flex:none;white-space:nowrap;background:#F28C28;color:#1F2A6B;border-radius:999px;padding:14px 30px;font-weight:700;font-size:32px;line-height:1.2}}
-</style></head><body><div id="r">
+</style></head><body><div id="r" class="k-{kind}">
 <div class="top"><div class="brand"><div class="mark" aria-hidden="true">र</div><div class="bname">रोज़ की तैयारी</div></div>
 <div class="chip"><span lang="en">{date_en}</span> · {date_hi}</div></div>
 <h1><span class="hi">10 सेकंड चैलेंज</span><span class="en" lang="en">10-second challenge</span></h1>
 <div class="chip" style="align-self:flex-start">{topic_hi} <span lang="en">· {topic_en}</span></div>
 <div class="q"><p class="en" lang="en">{question_en}</p><p class="hi">{question_hi}</p></div>
 <div class="opts" lang="en">{options}</div>
-<div class="timer" id="timer"><div class="num" id="num" lang="en">10</div><div class="bar"><div class="fill" id="fill"></div></div></div>
+<div class="timer" id="timer"><div class="num" id="num" lang="en">10</div>
+<div class="tcol"><div class="ask"><span class="a1">कमेंट में अपना उत्तर लिखें</span><span class="a2" lang="en">Comment your answer: A, B, C or D</span></div>
+<div class="bar"><div class="fill" id="fill"></div></div></div></div>
 <div class="ans" id="ans"><div class="big">उत्तर: ({answer}) {answer_value} <span lang="en" style="font-size:40px">· Answer</span></div>
-<div class="note"><span lang="en">{answer_note_en}</span> · {answer_note_hi}</div></div>
-<div class="cta"><span class="h">पूरा हल आज की पोस्ट में <span lang="en">· Full solution in today's post</span></span>
+<div class="note"><span lang="en">{answer_note_en}</span> · {answer_note_hi}</div>
+<div class="tell">सही था? कमेंट में बताएं <span lang="en">· Got it right? Tell us below</span></div></div>
+<div class="cta"><span class="h">{more}</span>
 <span class="f" lang="en">Follow @rozkitaiyari</span></div>
 </div>
 <script>
@@ -143,10 +162,13 @@ def build_page(spec, fonts):
         f'<span class="v">{html.escape(str(o))}</span></div>'
         for i, (L, o) in enumerate(zip("ABCD", spec["options"])))
     return PAGE.format(links=links, options=opts, answer_value=html.escape(str(spec["options"][idx])),
+                       kind=spec.get("kind", "quant"), more=MORE[spec.get("kind", "quant")],
                        hook=HOOK, count=COUNT, **e)
 
 
 def validate(spec):
+    if not isinstance(spec, dict):
+        return ["the spec must be a JSON object"]
     problems = [f"missing field: {k}" for k in FIELDS if k not in spec]
     if problems:
         return problems
@@ -154,6 +176,9 @@ def validate(spec):
         problems.append("options must be a list of exactly 4 items")
     if spec["answer"] not in ("A", "B", "C", "D"):
         problems.append("answer must be A, B, C or D")
+    kind = spec.get("kind", "quant")
+    if not isinstance(kind, str) or kind not in MORE:
+        problems.append("kind must be quant or gk")
     for k, n in LIMITS.items():
         if len(str(spec[k])) > n:
             problems.append(f"{k} is {len(str(spec[k]))} characters; keep it under {n}")

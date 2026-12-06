@@ -16,13 +16,17 @@ Everything the daily run needs to turn a day's content into Instagram images.
 - `reel.py` makes the daily 15-second Quant Reel (1080 x 1920 MP4: question, 10-second countdown, answer)
   from a small JSON file; its docstring lists the fields. Text over its limits, or text that does not fit, is refused.
 
-## Making the daily Reel
+## Making the daily Reels
 
 ```sh
+python3 -I tools/reel.py --fonts "$FONTS" --spec /tmp/reel-gk.json --out YYYY-MM-DD/gk-reel.mp4 --preview /tmp/reel-gk.png
 python3 -I tools/reel.py --fonts "$FONTS" --spec /tmp/reel.json --out YYYY-MM-DD/reel.mp4 --preview /tmp/reel.png
 ```
 
-Use the same question as that day's Quant post. Look at /tmp/reel.png and /tmp/reel-answer.png before publishing.
+The 9 AM GK Reel asks one question from that day's current affairs (`"kind": "gk"` in its spec).
+The 6 PM Quant Reel uses the same question as that day's Quant post (`"kind": "quant"`, the default).
+Every Reel asks viewers to comment their answer during the countdown. Look at each preview and its
+"-answer" frame before publishing.
 
 ## Making a day's slides
 
