@@ -7,20 +7,26 @@ reel.json (all text is plain text; it is escaped before it goes into the page):
   {
     "kind": "quant",
     "date_en": "6 Dec 2026", "date_hi": "6 दिसंबर 2026",
+    "hook_hi": "25% ज़्यादा, तो कितना कम?", "hook_en": "25% more, so how much less?",
     "topic_hi": "प्रतिशत", "topic_en": "Percentage",
     "question_en": "...", "question_hi": "...",
     "options": ["25%", "22.5%", "20%", "15%"],
     "answer": "C",
-    "answer_note_en": "25/125 × 100 = 20%", "answer_note_hi": "B, A से 20% कम"
+    "answer_note_en": "x/(100+x) × 100 = 25/125 × 100 = 20%", "answer_note_hi": "1/4 ज़्यादा = 1/5 कम"
   }
 "kind" is optional: "quant" (the default) for the Quant Reel, whose solution is in the 1 PM post,
 or "gk" for the GK Reel, whose answer is in the 8 AM current-affairs post.
+"hook_hi" (at most 32 characters) and "hook_en" (at most 36) are the big first-frame line: a short,
+specific teaser of the question, never an invented statistic or a promise the Reel does not keep.
+The answer note is the payoff at the end: for "quant" a shortcut trick, for "gk" a bonus fact
+that is not already in the question. The Reel labels it and promises it during the countdown.
 
-Timeline (30 fps, 1080 x 1920): 0–1.5 s question and options; 1.5–11.5 s countdown 10 → 1
-with a soft tick each second; 11.5–15 s the right option turns green and the answer shows,
-with a short chime. Audio is generated here (no music, nothing copyrighted).
-Beside the countdown a line asks viewers to comment their answer; once the answer shows, the
-answer card asks whether they got it right.
+Timeline (30 fps, 1080 x 1920): the hook, question and options are on screen from the first
+frame; 0.5–10.5 s countdown 10 → 1 with a soft tick each second; 10.5–15 s the right option
+turns green and the answer and its trick or bonus fact show, with a short chime. Audio is
+generated here (no music, nothing copyrighted).
+Beside the countdown, lines ask viewers to comment their answer and tell them a trick or bonus
+fact comes at the end; once the answer shows, the answer card asks whether they got it right.
 Output: H.264 (yuv420p, CRF 20, preset veryfast) + AAC 48 kHz, faststart, exactly 15 s.
 
 Exit status 1 with the problems printed if the text overflows, a box is too narrow for its
@@ -45,17 +51,24 @@ from playwright.async_api import async_playwright
 
 CHROME = "/usr/bin/google-chrome"
 W, H, FPS, SECONDS = 1080, 1920, 30, 15
-HOOK, COUNT = 1.5, 10.0
+HOOK, COUNT = 0.5, 10.0
 REVEAL = HOOK + COUNT
 FONT_FILES = (("baloo", (600, 700, 800)), ("mukta", (400, 600, 700)))
-FIELDS = ["date_en", "date_hi", "topic_hi", "topic_en", "question_en", "question_hi",
-          "options", "answer", "answer_note_en", "answer_note_hi"]
-LIMITS = {"question_en": 140, "question_hi": 140, "answer_note_en": 60, "answer_note_hi": 60}
-# Fixed text for the line above the Follow button, by kind of Reel (trusted HTML, not from the spec).
+FIELDS = ["date_en", "date_hi", "hook_hi", "hook_en", "topic_hi", "topic_en", "question_en",
+          "question_hi", "options", "answer", "answer_note_en", "answer_note_hi"]
+LIMITS = {"hook_hi": 32, "hook_en": 36, "question_en": 140, "question_hi": 140,
+          "answer_note_en": 60, "answer_note_hi": 60}
+# Fixed text by kind of Reel (trusted HTML, not from the spec): the line above the Follow
+# button, the promise shown during the countdown, and the label on the payoff at the end.
 MORE = {
     "quant": 'पूरा हल आज की पोस्ट में <span lang="en">· Full solution in today\'s post</span>',
     "gk": 'पूरी खबर आज सुबह 8 बजे की पोस्ट में <span lang="en">· Details in today\'s 8 AM post</span>',
 }
+LOOP = {
+    "quant": 'अंत में शॉर्टकट <span lang="en">· Shortcut at the end</span>',
+    "gk": 'अंत में बोनस तथ्य <span lang="en">· Bonus fact at the end</span>',
+}
+LABEL = {"quant": "ट्रिक", "gk": "बोनस तथ्य"}
 
 PAGE = """<!doctype html><html lang="hi"><head><meta charset="utf-8">{links}<style>
 html,body{{margin:0;background:#FFF8EC}}
@@ -65,9 +78,11 @@ html,body{{margin:0;background:#FFF8EC}}
 .mark{{width:72px;height:72px;flex:0 0 72px;border-radius:50%;background:#1F2A6B;border:6px solid #F28C28;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#FFF8EC;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:36px;line-height:1}}
 .bname{{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:36px;line-height:1.1;color:#1F2A6B}}
 .chip{{background:#FFE3C4;color:#7A3304;border-radius:999px;padding:8px 24px;font-weight:700;font-size:28px;line-height:1.2}}
-h1{{margin:0;display:flex;flex-direction:column;font-family:'Baloo 2',sans-serif}}
-h1 .hi{{font-weight:800;font-size:92px;line-height:1.1;color:#1F2A6B}}
-h1 .en{{font-weight:700;font-size:52px;line-height:1.1;color:#A84C0A}}
+h1{{margin:0;display:flex;flex-direction:column;gap:4px;font-family:'Baloo 2',sans-serif;transform-origin:left center}}
+h1 .hi{{font-weight:800;font-size:66px;line-height:1.15;color:#1F2A6B}}
+h1 .en{{font-weight:700;font-size:40px;line-height:1.15;color:#A84C0A}}
+.chips{{display:flex;flex-wrap:wrap;gap:14px}}
+.chip.c10{{background:#1F2A6B;color:#FFF8EC}}
 .q{{background:#FFFFFF;border:3px solid #EADFCB;border-radius:34px;padding:32px 36px;display:flex;flex-direction:column;gap:14px}}
 .q .en{{margin:0;font-weight:700;font-size:40px;line-height:1.3;color:#1F2A6B}}
 .q .hi{{margin:0;font-size:36px;line-height:1.38}}
@@ -86,11 +101,13 @@ h1 .en{{font-weight:700;font-size:52px;line-height:1.1;color:#A84C0A}}
 .ask{{display:flex;flex-direction:column;gap:2px;font-weight:700;color:#A84C0A}}
 .ask .a1{{font-size:38px;line-height:1.25}}
 .ask .a2{{font-size:30px;line-height:1.25}}
+.ask .a3{{font-size:28px;line-height:1.25;color:#1F2A6B}}
 .bar{{height:34px;border-radius:999px;background:#EADFCB;overflow:hidden}}
 .fill{{height:100%;width:100%;border-radius:999px;background:#F28C28}}
-.ans{{display:none;background:#16794A;color:#FFFFFF;border-radius:34px;padding:22px 34px;flex-direction:column;gap:6px}}
-.ans .big{{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:60px;line-height:1.15}}
-.ans .note{{font-weight:700;font-size:36px;line-height:1.3}}
+.ans{{display:none;background:#16794A;color:#FFFFFF;border-radius:34px;padding:18px 32px;flex-direction:column;gap:6px}}
+.ans .big{{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:56px;line-height:1.15}}
+.ans .note{{font-weight:700;font-size:34px;line-height:1.3}}
+.ans .lab{{color:#FFE3C4}}
 .ans .tell{{font-weight:600;font-size:28px;line-height:1.3;color:#D9F2E4}}
 .cta{{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:24px}}
 .cta .h{{font-size:30px;line-height:1.2;font-weight:600;color:#5A5F73}}
@@ -98,15 +115,15 @@ h1 .en{{font-weight:700;font-size:52px;line-height:1.1;color:#A84C0A}}
 </style></head><body><div id="r" class="k-{kind}">
 <div class="top"><div class="brand"><div class="mark" aria-hidden="true">र</div><div class="bname">रोज़ की तैयारी</div></div>
 <div class="chip"><span lang="en">{date_en}</span> · {date_hi}</div></div>
-<h1><span class="hi">10 सेकंड चैलेंज</span><span class="en" lang="en">10-second challenge</span></h1>
-<div class="chip" style="align-self:flex-start">{topic_hi} <span lang="en">· {topic_en}</span></div>
+<h1 id="hook"><span class="hi">{hook_hi}</span><span class="en" lang="en">{hook_en}</span></h1>
+<div class="chips"><span class="chip c10">10 सेकंड चैलेंज</span><span class="chip">{topic_hi} <span lang="en">· {topic_en}</span></span></div>
 <div class="q"><p class="en" lang="en">{question_en}</p><p class="hi">{question_hi}</p></div>
 <div class="opts" lang="en">{options}</div>
 <div class="timer" id="timer"><div class="num" id="num" lang="en">10</div>
-<div class="tcol"><div class="ask"><span class="a1">कमेंट में अपना उत्तर लिखें</span><span class="a2" lang="en">Comment your answer: A, B, C or D</span></div>
+<div class="tcol"><div class="ask"><span class="a1">कमेंट में अपना उत्तर लिखें</span><span class="a2" lang="en">Comment your answer: A, B, C or D</span><span class="a3">{loop}</span></div>
 <div class="bar"><div class="fill" id="fill"></div></div></div></div>
 <div class="ans" id="ans"><div class="big">उत्तर: ({answer}) {answer_value} <span lang="en" style="font-size:40px">· Answer</span></div>
-<div class="note"><span lang="en">{answer_note_en}</span> · {answer_note_hi}</div>
+<div class="note"><span class="lab">{label}:</span> <span lang="en">{answer_note_en}</span> · {answer_note_hi}</div>
 <div class="tell">सही था? कमेंट में बताएं <span lang="en">· Got it right? Tell us below</span></div></div>
 <div class="cta"><span class="h">{more}</span>
 <span class="f" lang="en">Follow @rozkitaiyari</span></div>
@@ -117,6 +134,8 @@ function setT(t) {{
   const num = document.getElementById('num'), fill = document.getElementById('fill');
   const timer = document.getElementById('timer'), ans = document.getElementById('ans');
   const opts = document.querySelectorAll('.opt');
+  const punch = Math.max(0, 1 - t / 0.35);
+  document.getElementById('hook').style.transform = 'scale(' + (1 + 0.05 * punch).toFixed(4) + ')';
   if (t < REVEAL) {{
     const left = t < HOOK ? COUNT : Math.max(0, COUNT - (t - HOOK));
     num.textContent = String(Math.min(10, Math.ceil(left - 1e-9)) || 1);
@@ -163,6 +182,7 @@ def build_page(spec, fonts):
         for i, (L, o) in enumerate(zip("ABCD", spec["options"])))
     return PAGE.format(links=links, options=opts, answer_value=html.escape(str(spec["options"][idx])),
                        kind=spec.get("kind", "quant"), more=MORE[spec.get("kind", "quant")],
+                       loop=LOOP[spec.get("kind", "quant")], label=LABEL[spec.get("kind", "quant")],
                        hook=HOOK, count=COUNT, **e)
 
 
@@ -233,6 +253,8 @@ def make_audio(path, rate=48000):
             env = min(1.0, i / (0.004 * rate)) * math.exp(-i / (dur * rate / 4))
             buf[s + i] += amp * env * math.sin(2 * math.pi * freq * i / rate)
 
+    tone(0.02, 0.09, 880, 0.12)
+    tone(0.11, 0.12, 1320, 0.12)
     for k in range(int(COUNT)):
         tone(HOOK + k, 0.06, 1250 if k < COUNT - 3 else 1500, 0.16)
     tone(REVEAL, 0.5, 660, 0.18)

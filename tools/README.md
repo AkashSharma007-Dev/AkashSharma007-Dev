@@ -25,8 +25,16 @@ python3 -I tools/reel.py --fonts "$FONTS" --spec /tmp/reel.json --out YYYY-MM-DD
 
 The 9 AM GK Reel asks one question from that day's current affairs (`"kind": "gk"` in its spec).
 The 6 PM Quant Reel uses the same question as that day's Quant post (`"kind": "quant"`, the default).
-Every Reel asks viewers to comment their answer during the countdown. Look at each preview and its
-"-answer" frame before publishing.
+Every Reel opens on its own hook line (`hook_hi`, `hook_en`), asks viewers to comment their answer
+during the countdown, promises a trick (Quant) or a bonus fact (GK) at the end, and pays it off
+in the answer card (`answer_note_*`). Look at each preview and its "-answer" frame before publishing.
+
+## Hooks in the posts
+
+- ca-1: the line under "Current Affairs" is the day's most striking confirmed fact, stated plainly.
+  The line under the topic chips points to the quiz on the last slide (Sundays: the 10 AM quiz).
+- quant-1 and reasoning-1 say one option is a trap: one wrong option must be the answer a common
+  mistake gives, and the solution slide names it and says why it is wrong.
 
 ## Making a day's slides
 
