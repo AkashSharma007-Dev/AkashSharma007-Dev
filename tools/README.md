@@ -9,6 +9,7 @@ Everything the daily run needs to turn a day's content into Instagram images.
   - Current affairs carousel: `ca-1-cover`, `ca-2-india`, `ca-3-world`, `ca-4-gk-revision`
   - Quant: `quant-1-question`, `quant-2-solution`
   - Reasoning: `reasoning-1-question`, `reasoning-2-answer`
+  - Daily exam updates: `exam-1-updates`
   - Sunday weekly quiz: `quiz-1-cover`, `quiz-2-questions` (use it twice: questions 1–5 and 6–10), `quiz-4-answers`
   - Page assets: `pinned-timetable`, `profile-picture` (1080 x 1080)
 - `get_fonts.sh` downloads the brand fonts (Baloo 2, Mukta) from the npm registry.
@@ -36,6 +37,14 @@ in the answer card (`answer_note_*`). Look at each preview and its "-answer" fra
 - quant-1 and reasoning-1 say one option is a trap: one wrong option must be the answer a common
   mistake gives, and the solution slide names it and says why it is wrong.
 
+## Exam updates (exam-1)
+
+One slide with 2 to 4 cards. Each card keeps its type chip and colours (नई भर्ती · New vacancy,
+अंतिम तिथि · Last date, एडमिट कार्ड · Admit card, रिज़ल्ट · Result), then the exam and what
+happened in English and Hindi, then a grey line with the key numbers and dates copied exactly from
+the official notice and the official website's domain. Delete the cards you do not use, and never
+leave the `00,000` or `DD Mon YYYY` placeholders in a slide.
+
 ## Making a day's slides
 
 ```sh
@@ -46,7 +55,7 @@ python3 -I tools/render.py --fonts "$FONTS" --out YYYY-MM-DD --sheet /tmp/sheet.
 ```
 
 Name the slide files after their post and position, because the JPEG takes the same name:
-`ca-1` … `ca-4`, `quant-1`, `quant-2`, `reasoning-1`, `reasoning-2`, `quiz-1` … `quiz-4`.
+`ca-1` … `ca-4`, `exam-1`, `quant-1`, `quant-2`, `reasoning-1`, `reasoning-2`, `quiz-1` … `quiz-4`.
 Look at the contact sheet before publishing.
 
 ## Rules render.py enforces
