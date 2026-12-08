@@ -14,7 +14,7 @@ Everything the daily run needs to turn a day's content into Instagram images.
   - Page assets: `pinned-timetable`, `profile-picture` (1080 x 1080)
 - `get_fonts.sh` downloads the brand fonts (Baloo 2, Mukta) from the npm registry.
 - `render.py` renders slides to JPEG and refuses any slide that breaks the rules below.
-- `reel.py` makes the daily 15-second Quant Reel (1080 x 1920 MP4: question, 10-second countdown, answer)
+- `reel.py` makes the daily 10-second Reels (1080 x 1920 MP4: question, 5-second countdown, answer)
   from a small JSON file; its docstring lists the fields. Text over its limits, or text that does not fit, is refused.
 
 ## Making the daily Reels
@@ -22,13 +22,16 @@ Everything the daily run needs to turn a day's content into Instagram images.
 ```sh
 python3 -I tools/reel.py --fonts "$FONTS" --spec /tmp/reel-gk.json --out YYYY-MM-DD/gk-reel.mp4 --preview /tmp/reel-gk.png
 python3 -I tools/reel.py --fonts "$FONTS" --spec /tmp/reel.json --out YYYY-MM-DD/reel.mp4 --preview /tmp/reel.png
+python3 -I tools/reel.py --fonts "$FONTS" --spec /tmp/reel-reasoning.json --out YYYY-MM-DD/reasoning-reel.mp4 --preview /tmp/reel-reasoning.png
 ```
 
 The 9 AM GK Reel asks one question from that day's current affairs (`"kind": "gk"` in its spec).
 The 6 PM Quant Reel uses the same question as that day's Quant post (`"kind": "quant"`, the default).
+The 9 PM Reasoning Reel uses the same question as that day's 8 PM Reasoning post (`"kind": "reasoning"`).
 Every Reel opens on its own hook line (`hook_hi`, `hook_en`), asks viewers to comment their answer
-during the countdown, promises a trick (Quant) or a bonus fact (GK) at the end, and pays it off
-in the answer card (`answer_note_*`). Look at each preview and its "-answer" frame before publishing.
+during the 5-second countdown, promises a trick (Quant), a bonus fact (GK) or the trap (Reasoning)
+at the end, and pays it off in the answer card (`answer_note_*`). Viewers get only 5 seconds, so keep
+each question short. Look at each preview and its "-answer" frame before publishing.
 
 ## Hooks in the posts
 
