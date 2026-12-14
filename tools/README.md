@@ -1,52 +1,52 @@
-# Slide tools for @rozkitaiyari
+# Slide and Reel tools for @rozkitaiyari
 
-Everything the daily run needs to turn a day's content into Instagram images.
+Everything the daily run needs to turn a day's content into Instagram images and the daily Reel.
+
+## Posting plan (from 15 Dec 2026)
+
+Two posts a day, nothing else:
+
+- **9:00 AM IST, one picture post**, topic by weekday:
+  - Mon, Wed, Fri: current affairs carousel (`ca-1` … `ca-4`)
+  - Tue, Thu: Polity, the next part of the 10-part Constitution series (`polity-<N>-1` … `polity-<N>-<K>`)
+  - Sat: exam updates, one slide (`exam-1`), only when 2 or more updates are confirmed
+  - Sun: weekly quiz (`quiz-1` … `quiz-4`)
+- **6:00 PM IST, the 5-second challenge Reel** (`reel.mp4`), Quant and Reasoning on alternate days.
+
+The page was sending 5 to 8 posts a day when Instagram began flagging its posts as potential spam
+(10–13 Dec 2026), so keep to this plan.
+
+## No engagement asks
+
+Slides, Reels and captions never ask anyone to comment, like, share, send, save, tag or follow.
+Instagram says it won't recommend content that it believes explicitly asks for engagement.
+Navigation ("1/4 →", "विश्व · World →") and "Answer on slide 2" are fine.
 
 ## Files
 
-- `templates/` holds one HTML fragment per slide type, copied from the launch designs (5 Dec 2026).
+- `templates/` holds one HTML fragment per slide type in the chalkboard theme (15 Dec 2026).
   Each is a single root `<div>`, 1080 x 1350 px, with inline styles only.
   - Current affairs carousel: `ca-1-cover`, `ca-2-india`, `ca-3-world`, `ca-4-gk-revision`
-  - Quant: `quant-1-question`, `quant-2-solution`
-  - Reasoning: `reasoning-1-question`, `reasoning-2-answer`
-  - Daily exam updates: `exam-1-updates`
+  - Polity series: `polity-1-cover`, `polity-2-content` (copy it for each content slide), `polity-3-exam-facts`
+  - Exam updates: `exam-1-updates`
   - Sunday weekly quiz: `quiz-1-cover`, `quiz-2-questions` (use it twice: questions 1–5 and 6–10), `quiz-4-answers`
   - Page assets: `pinned-timetable`, `profile-picture` (1080 x 1080)
 - `get_fonts.sh` downloads the brand fonts (Baloo 2, Mukta) from the npm registry.
 - `render.py` renders slides to JPEG and refuses any slide that breaks the rules below.
-- `reel.py` makes the daily 10-second Reels (1080 x 1920 MP4: question, 5-second countdown, answer)
+- `reel.py` makes the daily 10-second Reel (1080 x 1920 MP4: question, 5-second countdown, answer)
   from a small JSON file; its docstring lists the fields. Text over its limits, or text that does not fit, is refused.
 
-## Making the daily Reels
+## Making the daily Reel
 
 ```sh
-python3 -I tools/reel.py --fonts "$FONTS" --spec /tmp/reel-gk.json --out YYYY-MM-DD/gk-reel.mp4 --preview /tmp/reel-gk.png
 python3 -I tools/reel.py --fonts "$FONTS" --spec /tmp/reel.json --out YYYY-MM-DD/reel.mp4 --preview /tmp/reel.png
-python3 -I tools/reel.py --fonts "$FONTS" --spec /tmp/reel-reasoning.json --out YYYY-MM-DD/reasoning-reel.mp4 --preview /tmp/reel-reasoning.png
 ```
 
-The 9 AM GK Reel asks one question from that day's current affairs (`"kind": "gk"` in its spec).
-The 6 PM Quant Reel uses the same question as that day's Quant post (`"kind": "quant"`, the default).
-The 9 PM Reasoning Reel uses the same question as that day's 8 PM Reasoning post (`"kind": "reasoning"`).
-Every Reel opens on its own hook line (`hook_hi`, `hook_en`), asks viewers to comment their answer
-during the 5-second countdown, promises a trick (Quant), a bonus fact (GK) or the trap (Reasoning)
-at the end, and pays it off in the answer card (`answer_note_*`). Viewers get only 5 seconds, so keep
-each question short. Look at each preview and its "-answer" frame before publishing.
-
-## Hooks in the posts
-
-- ca-1: the line under "Current Affairs" is the day's most striking confirmed fact, stated plainly.
-  The line under the topic chips points to the quiz on the last slide (Sundays: the 10 AM quiz).
-- quant-1 and reasoning-1 say one option is a trap: one wrong option must be the answer a common
-  mistake gives, and the solution slide names it and says why it is wrong.
-
-## Exam updates (exam-1)
-
-One slide with 2 to 4 cards. Each card keeps its type chip and colours (नई भर्ती · New vacancy,
-अंतिम तिथि · Last date, एडमिट कार्ड · Admit card, रिज़ल्ट · Result), then the exam and what
-happened in English and Hindi, then a grey line with the key numbers and dates copied exactly from
-the official notice and the official website's domain. Delete the cards you do not use, and never
-leave the `00,000` or `DD Mon YYYY` placeholders in a slide.
+Use `"kind": "quant"` on Quant days and `"kind": "reasoning"` on Reasoning days. The Reel opens on
+its own hook line (`hook_hi`, `hook_en`), promises a shortcut (Quant) or the trap (Reasoning) during
+the 5-second countdown, and pays it off in the answer card (`answer_note_*`). Its fixed lines only
+say that a new question comes every day at 6 PM. Viewers get only 5 seconds, so keep each question
+short. Look at the preview and its "-answer" frame before publishing.
 
 ## Making a day's slides
 
@@ -58,8 +58,36 @@ python3 -I tools/render.py --fonts "$FONTS" --out YYYY-MM-DD --sheet /tmp/sheet.
 ```
 
 Name the slide files after their post and position, because the JPEG takes the same name:
-`ca-1` … `ca-4`, `exam-1`, `quant-1`, `quant-2`, `reasoning-1`, `reasoning-2`, `quiz-1` … `quiz-4`.
+`ca-1` … `ca-4`, `polity-<N>-1` … `polity-<N>-<K>`, `exam-1`, `quiz-1` … `quiz-4`.
 Look at the contact sheet before publishing.
+
+## Hooks in the posts
+
+- ca-1: the yellow box is the day's most striking confirmed fact, stated plainly (Hindi at most
+  34 characters, English at most 40). The line under the "In this post" cells points to the quick
+  check on the last slide.
+- polity-1: the yellow "One fact" box is one striking confirmed fact from that part.
+- ca-4 and polity-3: the yellow quick-check box asks a question whose answer is on an earlier slide
+  of the same post, and names that slide.
+
+## Polity slides
+
+- `polity-1-cover`: the yellow chip "राजव्यवस्था · Polity · Part N of 10", the part's title in Hindi
+  then English, the "One fact" box and four "In this post" cells.
+- `polity-2-content`: one copy per content slide (usually 4). A heading in Hindi with English beside
+  it, the chip "Part N · k/K", and 2 or 3 article cards: the yellow article tag, a short English
+  title, the point in English and in Hindi, and an optional yellow note line (an amendment or a case).
+  The footer names the next slide's topic.
+- `polity-3-exam-facts`: always the last slide. A one-line revision table, the quick check, and
+  "अगला भाग: … · Next: …" (on Part 10: "संविधान सीरीज़ पूरी · Constitution series complete").
+
+## Exam updates (exam-1)
+
+One slide with 2 to 4 cards. Each card keeps its type chip and colours (नई भर्ती · New vacancy,
+अंतिम तिथि · Last date, एडमिट कार्ड · Admit card, रिज़ल्ट · Result), then the exam and what
+happened in English and Hindi, then a coloured line with the key numbers and dates copied exactly
+from the official notice and the official website's domain. Delete the cards you do not use, and
+never leave the `00,000` or `DD Mon YYYY` placeholders in a slide.
 
 ## Rules render.py enforces
 
@@ -70,9 +98,17 @@ Look at the contact sheet before publishing.
 
 When a slide fails, shorten its text. Do not shrink the template's font sizes, padding or gaps.
 
-## Style to keep
+## Style to keep: the chalkboard theme
 
-Colours: background `#FFF8EC`, indigo `#1F2A6B`, body text `#2A2F45`, muted `#5A5F73`, saffron `#F28C28`,
-dark saffron text `#A84C0A`, chips `#FFE3C4` with `#7A3304` text, answer green `#16794A`, light accent `#FFC58A`,
-borders `#EADFCB`. Headings in Baloo 2, body in Mukta. Hindi with English alongside. No emoji.
-Footer handle `@rozkitaiyari` on every slide. The date chip on each slide shows the posting date.
+- Board: `#173A2E` with a soft radial glow (`#205040` in the middle, `#11301F` at the edges).
+- Text: chalk white `#F4F1E6`; Hindi body text `#DCE6DF`; muted text `#BFD0C5`.
+- Chalk yellow `#FFD54A` for English subtitles, numbers, key facts, the short underline under each
+  heading and the highlight boxes (dark text `#173A2E` on yellow, label text `#8A3B00`).
+- Saffron `#F28C28` only for the round "र" brand mark and the profile-picture ring.
+- Cards: a 2 px dashed chalk border `rgba(244, 241, 230, 0.45)` on a faint fill
+  `rgba(244, 241, 230, 0.07)`, corners 22–28 px.
+- Exam chips: new vacancy `#7EE2B8`, last date `#FF9B85`, admit card `#8FD3FF`, result `#FFD54A`.
+- Headings in Baloo 2 (700–800), body in Mukta (400–700). Hindi with English alongside. No emoji.
+- Footer handle `@rozkitaiyari` on every slide. The date chip shows the posting date.
+- Reels use the same colours and keep everything that matters inside Instagram's safe area:
+  250 px clear at the top, 420 px at the bottom and 96 px at each side.
