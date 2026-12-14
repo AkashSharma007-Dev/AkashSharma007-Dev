@@ -1,0 +1,20 @@
+{
+  "kind": "reasoning",
+  "date_en": "15 Dec 2026",
+  "date_hi": "15 दिसंबर 2026",
+  "hook_hi": "7 का 56, 5 का 30, तो 9 का?",
+  "hook_en": "7 gives 56, 5 gives 30. And 9?",
+  "topic_hi": "सादृश्यता",
+  "topic_en": "Analogy",
+  "question_en": "If 7 : 56 and 5 : 30 follow one rule, then 9 : ?",
+  "question_hi": "यदि 7 : 56 और 5 : 30 एक ही नियम से बने हैं, तो 9 : ?",
+  "options": [
+    "72",
+    "99",
+    "81",
+    "90"
+  ],
+  "answer": "D",
+  "answer_note_en": "(A) 72 copies ×8 from 7:56; the rule is n×(n+1)",
+  "answer_note_hi": "(A) 72 में 7:56 का ×8 लिया; असली नियम n×(n+1)"
+}
