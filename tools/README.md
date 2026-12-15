@@ -24,7 +24,8 @@ Navigation ("1/4 →", "विश्व · World →") and "Answer on slide 2" a
 
 ## Files
 
-- `templates/` holds one HTML fragment per slide type in the chalkboard theme (15 Dec 2026).
+- `templates/` holds one HTML fragment per slide type in the notebook theme (from 15 Dec 2026).
+  `profile-picture` keeps the dark board as the page logo.
   Each is a single root `<div>`, 1080 x 1350 px, with inline styles only.
   - Current affairs carousel: `ca-1-cover`, `ca-2-india`, `ca-3-world`, `ca-4-gk-revision`
   - Polity series: `polity-1-cover`, `polity-2-content` (copy it for each content slide), `polity-3-exam-facts`
@@ -98,16 +99,18 @@ never leave the `00,000` or `DD Mon YYYY` placeholders in a slide.
 
 When a slide fails, shorten its text. Do not shrink the template's font sizes, padding or gaps.
 
-## Style to keep: the chalkboard theme
+## Style to keep: the notebook theme
 
-- Board: `#173A2E` with a soft radial glow (`#205040` in the middle, `#11301F` at the edges).
-- Text: chalk white `#F4F1E6`; Hindi body text `#DCE6DF`; muted text `#BFD0C5`.
-- Chalk yellow `#FFD54A` for English subtitles, numbers, key facts, the short underline under each
-  heading and the highlight boxes (dark text `#173A2E` on yellow, label text `#8A3B00`).
+- Paper: `#FFFDF6` with faint blue ruled lines (`#E3ECF7`) and a red margin line (`#F3B9B5`) near
+  the left edge.
+- Text: blue-black ink `#1E2A44`; Hindi body text `#3B4A66`; muted text `#6B7A93`.
+- Red pen `#C2352B` for English subtitles, numbers, key facts, note lines, chips and the short
+  underline under each heading.
+- Yellow highlighter `#FFE45C` for the highlight boxes and article tags (ink text `#1E2A44` on
+  yellow, label text `#A12A1F`); an ink badge `#1E2A44` with highlighter text for inverse labels.
 - Saffron `#F28C28` only for the round "र" brand mark and the profile-picture ring.
-- Cards: a 2 px dashed chalk border `rgba(244, 241, 230, 0.45)` on a faint fill
-  `rgba(244, 241, 230, 0.07)`, corners 22–28 px.
-- Exam chips: new vacancy `#7EE2B8`, last date `#FF9B85`, admit card `#8FD3FF`, result `#FFD54A`.
+- Cards: white `#FFFFFF` with a 2 px rule `#D3DDEA` (dashed between table rows), corners 22–28 px.
+- Exam chips: new vacancy `#0F7A55`, last date `#C2352B`, admit card `#1D5FAF`, result `#6B3FA0`.
 - Headings in Baloo 2 (700–800), body in Mukta (400–700). Hindi with English alongside. No emoji.
 - Footer handle `@rozkitaiyari` on every slide. The date chip shows the posting date.
 - Reels use the same colours and keep everything that matters inside Instagram's safe area:

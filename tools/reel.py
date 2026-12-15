@@ -23,12 +23,12 @@ for "gk" a bonus fact that is not already in the question.
 specific teaser of the question, never an invented statistic or a promise the Reel does not keep.
 Viewers get only 5 seconds, so keep the question as short as you can.
 
-Look: the "chalkboard" theme in tools/README.md (green board, chalk-white text, chalk-yellow
-highlights). Everything that matters stays inside Instagram's safe area for Reels: 250 px
+Look: the "notebook" theme in tools/README.md (ruled paper, blue-ink text, red-pen accents,
+yellow highlighter). Everything that matters stays inside Instagram's safe area for Reels: 250 px
 clear at the top, 420 px at the bottom (caption) and 96 px at each side (buttons).
 
 Timeline (30 fps, 1080 x 1920): the hook, question and options are on screen from the first
-frame while a chalk line draws under the hook; 0.5–5.5 s countdown 5 → 1 with a soft tick
+frame while a red-pen line draws under the hook; 0.5–5.5 s countdown 5 → 1 with a soft tick
 each second; 5.5–10 s the right option turns yellow with a tick, the others fade, and the
 answer card shows the trick, trap or bonus fact, with a short chime. Audio is generated here
 (no music, nothing copyrighted). The frame at 1 s (use it as the cover) shows the whole question.
@@ -75,51 +75,51 @@ LOOP = {
 LABEL = {"quant": "ट्रिक", "gk": "बोनस तथ्य", "reasoning": "ट्रैप"}
 
 PAGE = """<!doctype html><html lang="hi"><head><meta charset="utf-8">{links}<style>
-html,body{{margin:0;background:#173A2E}}
-#r{{width:1080px;height:1920px;box-sizing:border-box;padding:250px 96px 420px;background-color:#173A2E;background-image:radial-gradient(ellipse 100% 62% at 50% 40%,#205040 0%,#173A2E 64%,#11301F 100%);color:#F4F1E6;font-family:'Mukta',sans-serif;display:flex;flex-direction:column;gap:26px;overflow:hidden}}
+html,body{{margin:0;background:#FFFDF6}}
+#r{{width:1080px;height:1920px;box-sizing:border-box;padding:250px 96px 420px;background-color:#FFFDF6;background-image:repeating-linear-gradient(180deg,rgba(0,0,0,0) 0px,rgba(0,0,0,0) 58px,#E3ECF7 58px,#E3ECF7 60px),linear-gradient(90deg,rgba(0,0,0,0) 60px,#F3B9B5 60px,#F3B9B5 64px,rgba(0,0,0,0) 64px);color:#1E2A44;font-family:'Mukta',sans-serif;display:flex;flex-direction:column;gap:26px;overflow:hidden}}
 .top{{display:flex;align-items:center;justify-content:space-between;gap:24px}}
 .brand{{display:flex;align-items:center;gap:16px}}
-.mark{{width:68px;height:68px;flex:0 0 68px;border-radius:50%;background:#F28C28;display:flex;align-items:center;justify-content:center;color:#173A2E;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:36px;line-height:1}}
-.bname{{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:34px;line-height:1.1;color:#F4F1E6}}
-.chip{{border:3px solid rgba(244,241,230,.5);color:#F4F1E6;border-radius:999px;padding:6px 22px;font-weight:700;font-size:28px;line-height:1.2}}
-.chip.date{{border-color:#FFD54A;color:#FFD54A}}
-.chip.c5{{background:#FFD54A;border-color:#FFD54A;color:#173A2E}}
+.mark{{width:68px;height:68px;flex:0 0 68px;border-radius:50%;background:#F28C28;display:flex;align-items:center;justify-content:center;color:#1E2A44;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:36px;line-height:1}}
+.bname{{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:34px;line-height:1.1;color:#1E2A44}}
+.chip{{border:3px solid #D3DDEA;color:#1E2A44;border-radius:999px;padding:6px 22px;font-weight:700;font-size:28px;line-height:1.2}}
+.chip.date{{border-color:#C2352B;color:#C2352B}}
+.chip.c5{{background:#FFE45C;border-color:#FFE45C;color:#1E2A44}}
 #hook{{display:flex;flex-direction:column;gap:10px;transform-origin:left center}}
 h1{{margin:0;display:flex;flex-direction:column;gap:2px;font-family:'Baloo 2',sans-serif}}
-h1 .hi{{font-weight:800;font-size:66px;line-height:1.12;color:#F4F1E6}}
-h1 .en{{font-weight:700;font-size:40px;line-height:1.15;color:#FFD54A}}
-.uline{{height:10px;width:0;border-radius:999px;background:#FFD54A}}
+h1 .hi{{font-weight:800;font-size:66px;line-height:1.12;color:#1E2A44}}
+h1 .en{{font-weight:700;font-size:40px;line-height:1.15;color:#C2352B}}
+.uline{{height:10px;width:0;border-radius:999px;background:#C2352B}}
 .chips{{display:flex;flex-wrap:wrap;gap:14px}}
-.q{{background:rgba(244,241,230,.07);border:3px dashed rgba(244,241,230,.5);border-radius:32px;padding:28px 34px;display:flex;flex-direction:column;gap:12px}}
-.q .en{{margin:0;font-weight:700;font-size:40px;line-height:1.28;color:#F4F1E6}}
-.q .hi{{margin:0;font-size:36px;line-height:1.36;color:#DCE6DF}}
+.q{{background:#FFFFFF;border:3px dashed #D3DDEA;border-radius:32px;padding:28px 34px;display:flex;flex-direction:column;gap:12px}}
+.q .en{{margin:0;font-weight:700;font-size:40px;line-height:1.28;color:#1E2A44}}
+.q .hi{{margin:0;font-size:36px;line-height:1.36;color:#3B4A66}}
 .opts{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
-.opt{{background:rgba(244,241,230,.06);border:3px solid rgba(244,241,230,.35);border-radius:28px;padding:20px 24px;display:flex;align-items:center;gap:18px}}
-.opt .l{{width:68px;height:68px;flex:0 0 68px;border-radius:50%;border:4px solid #FFD54A;box-sizing:border-box;color:#FFD54A;display:flex;align-items:center;justify-content:center;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:34px;line-height:1}}
-.opt .v{{min-width:0;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:56px;line-height:1.1;color:#F4F1E6}}
-.opt .tick{{display:none;flex:0 0 auto;margin-left:auto;margin-right:8px;width:18px;height:36px;border-right:9px solid #173A2E;border-bottom:9px solid #173A2E;transform:translateY(-5px) rotate(45deg)}}
-.opt.right{{background:#FFD54A;border-color:#FFD54A}}
-.opt.right .l{{background:#173A2E;border-color:#173A2E;color:#FFD54A}}
-.opt.right .v{{color:#173A2E}}
+.opt{{background:#FFFFFF;border:3px solid #D3DDEA;border-radius:28px;padding:20px 24px;display:flex;align-items:center;gap:18px}}
+.opt .l{{width:68px;height:68px;flex:0 0 68px;border-radius:50%;border:4px solid #C2352B;box-sizing:border-box;color:#C2352B;display:flex;align-items:center;justify-content:center;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:34px;line-height:1}}
+.opt .v{{min-width:0;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:56px;line-height:1.1;color:#1E2A44}}
+.opt .tick{{display:none;flex:0 0 auto;margin-left:auto;margin-right:8px;width:18px;height:36px;border-right:9px solid #1E2A44;border-bottom:9px solid #1E2A44;transform:translateY(-5px) rotate(45deg)}}
+.opt.right{{background:#FFE45C;border-color:#FFE45C}}
+.opt.right .l{{background:#1E2A44;border-color:#1E2A44;color:#FFE45C}}
+.opt.right .v{{color:#1E2A44}}
 .opt.right .tick{{display:block}}
 .opt.dim{{opacity:.3}}
 .k-gk .opt .v,.k-reasoning .opt .v{{font-size:42px;line-height:1.15}}
 .timer{{display:flex;align-items:center;gap:28px}}
-.num{{width:176px;height:176px;flex:0 0 176px;border-radius:50%;border:8px solid #FFD54A;box-sizing:border-box;color:#FFD54A;display:flex;align-items:center;justify-content:center;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:104px;line-height:1}}
+.num{{width:176px;height:176px;flex:0 0 176px;border-radius:50%;border:8px solid #C2352B;box-sizing:border-box;color:#C2352B;display:flex;align-items:center;justify-content:center;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:104px;line-height:1}}
 .tcol{{flex:1;min-width:0;display:flex;flex-direction:column;gap:16px}}
 .ask{{display:flex;flex-direction:column;gap:2px;font-weight:700}}
-.ask .a1{{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:44px;line-height:1.15;color:#F4F1E6}}
-.ask .a2{{font-size:30px;line-height:1.25;color:#DCE6DF}}
-.ask .a3{{font-size:28px;line-height:1.25;color:#FFD54A}}
-.bar{{height:28px;border-radius:999px;background:rgba(244,241,230,.18);overflow:hidden}}
-.fill{{height:100%;width:100%;border-radius:999px;background:#FFD54A}}
-.ans{{display:none;background:#FFD54A;color:#173A2E;border-radius:32px;padding:20px 32px;flex-direction:column;gap:6px;transform-origin:center top}}
+.ask .a1{{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:44px;line-height:1.15;color:#1E2A44}}
+.ask .a2{{font-size:30px;line-height:1.25;color:#3B4A66}}
+.ask .a3{{font-size:28px;line-height:1.25;color:#C2352B}}
+.bar{{height:28px;border-radius:999px;background:rgba(30,42,68,.10);overflow:hidden}}
+.fill{{height:100%;width:100%;border-radius:999px;background:#C2352B}}
+.ans{{display:none;background:#FFE45C;color:#1E2A44;border-radius:32px;padding:20px 32px;flex-direction:column;gap:6px;transform-origin:center top}}
 .ans .big{{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:56px;line-height:1.15}}
 .ans .aen{{font-size:40px}}
 .ans .note{{font-weight:700;font-size:34px;line-height:1.3}}
-.ans .lab{{color:#8A3B00}}
-.series{{margin-top:auto;text-align:center;font-size:30px;line-height:1.25;font-weight:600;color:#BFD0C5}}
-.series .s2{{display:none;color:#FFD54A}}
+.ans .lab{{color:#A12A1F}}
+.series{{margin-top:auto;text-align:center;font-size:30px;line-height:1.25;font-weight:600;color:#6B7A93}}
+.series .s2{{display:none;color:#C2352B}}
 </style></head><body><div id="r" class="k-{kind}">
 <div class="top"><div class="brand"><div class="mark" aria-hidden="true">र</div><div class="bname">रोज़ की तैयारी</div></div>
 <div class="chip date"><span lang="en">{date_en}</span> · {date_hi}</div></div>
