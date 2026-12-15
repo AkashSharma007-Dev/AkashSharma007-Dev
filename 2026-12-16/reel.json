@@ -1,0 +1,20 @@
+{
+  "kind": "quant",
+  "date_en": "16 Dec 2026",
+  "date_hi": "16 दिसंबर 2026",
+  "hook_hi": "6 और 12 घंटे, साथ में कितने?",
+  "hook_en": "6 hours and 12 hours. Together?",
+  "topic_hi": "समय और कार्य",
+  "topic_en": "Time and Work",
+  "question_en": "A does a job in 6 hours and B does it in 12 hours. Working together, how many hours will they take?",
+  "question_hi": "A एक काम 6 घंटे में और B वही काम 12 घंटे में करता है। दोनों साथ मिलकर कितने घंटे लेंगे?",
+  "options": [
+    "9",
+    "3",
+    "4",
+    "18"
+  ],
+  "answer": "C",
+  "answer_note_en": "Time together = product ÷ sum = 72 ÷ 18 = 4 hours",
+  "answer_note_hi": "साथ में = गुणनफल ÷ योग = 72 ÷ 18 = 4 घंटे"
+}
