@@ -1,0 +1,20 @@
+{
+  "kind": "quant",
+  "date_en": "18 Dec 2026",
+  "date_hi": "18 दिसंबर 2026",
+  "hook_hi": "60 पर गई, 90 पर लौटी: औसत?",
+  "hook_en": "Out at 60, back at 90. Average?",
+  "topic_hi": "चाल, समय और दूरी",
+  "topic_en": "Speed, Time and Distance",
+  "question_en": "A bus goes from Jaipur to Ajmer at 60 km/h and comes back at 90 km/h. What is its average speed for the round trip (km/h)?",
+  "question_hi": "एक बस जयपुर से अजमेर 60 किमी/घंटा से जाती है और 90 किमी/घंटा से लौटती है। पूरी यात्रा की औसत चाल (किमी/घंटा) कितनी है?",
+  "options": [
+    "72",
+    "75",
+    "70",
+    "80"
+  ],
+  "answer": "A",
+  "answer_note_en": "Equal distances: 2xy/(x+y) = 2×60×90/150 = 72",
+  "answer_note_hi": "बराबर दूरी: औसत चाल = 2xy/(x+y) = 72"
+}
