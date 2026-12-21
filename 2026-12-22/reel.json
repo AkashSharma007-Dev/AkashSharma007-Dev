@@ -1,0 +1,20 @@
+{
+  "kind": "quant",
+  "date_en": "22 Dec 2026",
+  "date_hi": "22 दिसंबर 2026",
+  "hook_hi": "लंबाई 20% बढ़ी, चौड़ाई 10% घटी",
+  "hook_en": "Length +20%, breadth −10%. Area?",
+  "topic_hi": "क्षेत्रमिति",
+  "topic_en": "Mensuration",
+  "question_en": "A rectangle’s length is increased by 20% and its breadth is decreased by 10%. By what percent does its area increase?",
+  "question_hi": "एक आयत की लंबाई 20% बढ़ाई जाती है और चौड़ाई 10% घटाई जाती है। उसका क्षेत्रफल कितने प्रतिशत बढ़ेगा?",
+  "options": [
+    "10%",
+    "12%",
+    "8%",
+    "2%"
+  ],
+  "answer": "C",
+  "answer_note_en": "Net % = a + b + ab/100 = 20 − 10 − 2 = 8%",
+  "answer_note_hi": "दोनों बदलाव और उनका गुणनफल/100 जोड़ें"
+}
