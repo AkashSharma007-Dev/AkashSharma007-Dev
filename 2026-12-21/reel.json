@@ -1,0 +1,20 @@
+{
+  "kind": "reasoning",
+  "date_en": "21 Dec 2026",
+  "date_hi": "21 दिसंबर 2026",
+  "hook_hi": "मुँह दक्षिण: R के दाएँ कौन?",
+  "hook_en": "Facing south: who is right of R?",
+  "topic_hi": "बैठक व्यवस्था",
+  "topic_en": "Seating Arrangement",
+  "question_en": "P, Q, R, S and T sit in a row facing south, in that order from west to east. Who sits to the immediate right of R?",
+  "question_hi": "P, Q, R, S और T दक्षिण की ओर मुँह करके एक पंक्ति में पश्चिम से पूर्व इसी क्रम में बैठे हैं। R के ठीक दाएँ कौन है?",
+  "options": [
+    "S",
+    "P",
+    "T",
+    "Q"
+  ],
+  "answer": "D",
+  "answer_note_en": "(A) S assumes they face north; facing south, right is west",
+  "answer_note_hi": "(A) S उत्तर-मुख मानकर; दक्षिण-मुख में दायाँ = पश्चिम"
+}
