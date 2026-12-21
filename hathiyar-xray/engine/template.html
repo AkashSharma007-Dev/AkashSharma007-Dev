@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:">
+<style>
+@font-face{font-family:'Baloo2';src:url('../fonts/Baloo2.ttf');font-weight:400 800;}
+@font-face{font-family:'Mukta';src:url('../fonts/Mukta-SemiBold.ttf');font-weight:600;}
+@font-face{font-family:'Mukta';src:url('../fonts/Mukta-Bold.ttf');font-weight:700;}
+@font-face{font-family:'Mukta';src:url('../fonts/Mukta-ExtraBold.ttf');font-weight:800;}
+@font-face{font-family:'Rajdhani';src:url('../fonts/Rajdhani-SemiBold.ttf');font-weight:600;}
+@font-face{font-family:'Rajdhani';src:url('../fonts/Rajdhani-Bold.ttf');font-weight:700;}
+@font-face{font-family:'JBMono';src:url('../fonts/JetBrainsMono.ttf');font-weight:100 800;}
+:root{--cyan:#5cd6ff;--ora:#ffb31f;--cream:#f4e8cf;--red:#ff4d4d;--green:#43e08a;}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#050b14}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Mukta',sans-serif;
+  background:radial-gradient(ellipse 90% 70% at 50% 42%,#11284a 0%,#0a1830 45%,#060e1b 100%)}
+#shake{position:absolute;inset:0}
+#gfx{position:absolute;left:0;top:0;overflow:visible}
+/* diagram classes */
+.p{fill:rgba(92,214,255,.07);stroke:#5cd6ff;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.pd{fill:none;stroke:#5cd6ff;stroke-width:2;stroke-linecap:round;opacity:.75}
+.pf{fill:none;stroke:#5cd6ff;stroke-width:1.6;stroke-dasharray:7 7;opacity:.5}
+.wood{fill:rgba(92,214,255,.045);stroke:#47a9d8;stroke-width:3;stroke-linejoin:round}
+.stone{fill:#7d8a9b;stroke:#d8eefa;stroke-width:2;stroke-linejoin:round}
+.powder{fill:#ff9b2f;opacity:.6}
+.lead{fill:#8fa2b4;stroke:#e9f6ff;stroke-width:2}
+.brass{fill:rgba(255,190,80,.18);stroke:#ffc65a;stroke-width:3;stroke-linejoin:round}
+.copper{fill:rgba(255,130,70,.25);stroke:#ff9a5c;stroke-width:3}
+.paper{fill:rgba(244,232,207,.12);stroke:#f4e8cf;stroke-width:2.5}
+.dimline{stroke:#5cd6ff;stroke-width:1.5;opacity:.55;fill:none}
+.dimtxt{font:600 20px 'JBMono';fill:#5cd6ff;opacity:.75;letter-spacing:2px}
+.tag{font:700 22px 'JBMono';fill:#5cd6ff;opacity:.8;letter-spacing:3px}
+.hot{stroke:#ffb020 !important;filter:drop-shadow(0 0 7px rgba(255,160,40,.95))}
+.glowc{filter:drop-shadow(0 0 6px rgba(92,214,255,.5))}
+/* text layers */
+#series{position:absolute;left:0;right:0;top:188px;text-align:center}
+#series .s1{font:700 34px/1 'Mukta';color:var(--cream);opacity:.9}
+#series .s2{font:600 22px/1 'JBMono';letter-spacing:7px;color:var(--cyan);opacity:.85;margin-top:14px}
+#hook{position:absolute;left:30px;right:30px;top:298px;text-align:center}
+#hook .k{font:800 62px/1.1 'Mukta';color:var(--cream);text-shadow:0 3px 0 #000}
+#hook .t{font:800 124px/1.05 'Baloo2';color:var(--ora);margin-top:8px;
+  text-shadow:0 6px 0 #6e3400,0 0 34px rgba(255,140,0,.38)}
+#compact{position:absolute;left:30px;right:30px;top:300px;text-align:center;font:800 66px/1.1 'Baloo2';color:var(--ora);
+  text-shadow:0 5px 0 #6e3400,0 0 24px rgba(255,140,0,.3)}
+#compact .k{display:block;font:700 34px/1.2 'Mukta';color:var(--cream);opacity:.85;text-shadow:none;margin-bottom:6px}
+#sub{position:absolute;left:60px;right:60px;top:1290px;text-align:center;font:800 76px/1.25 'Mukta';color:#fff;
+  text-shadow:0 0 3px #000,0 4px 0 #000,0 0 18px rgba(0,0,0,.9)}
+#sub .w{display:inline-block;transform-origin:50% 70%}
+#sub .hl{color:#ffb31f}
+#sub .cur{color:#ffe45c}
+#sub .hl.cur{color:#ffd23a}
+.lbl{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font:700 38px/1 'Mukta';color:var(--cream);
+  background:rgba(5,16,30,.9);border:2.5px solid var(--cyan);border-radius:16px;padding:12px 20px 10px;text-align:center;
+  box-shadow:0 0 22px rgba(92,214,255,.28)}
+.lbl small{display:block;font:700 19px/1 'JBMono';letter-spacing:4px;color:var(--cyan);margin-top:7px}
+.lbl.red{border-color:var(--red);box-shadow:0 0 22px rgba(255,77,77,.35)} .lbl.red small{color:var(--red)}
+.lbl.ora{border-color:var(--ora);box-shadow:0 0 22px rgba(255,179,31,.35)} .lbl.ora small{color:var(--ora)}
+.lbl.green{border-color:var(--green)} .lbl.green small{color:var(--green)}
+#stamp{position:absolute;left:70px;width:940px;top:590px;height:640px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+#stamp .big{font:800 190px/1 'Baloo2';color:var(--ora);text-shadow:0 8px 0 #6e3400,0 0 50px rgba(255,140,0,.45)}
+#stamp .sm{font:800 50px/1.25 'Mukta';color:var(--cream);margin-top:18px;max-width:860px}
+#stamp .mono{font:700 24px/1 'JBMono';letter-spacing:6px;color:var(--cyan);margin-top:18px}
+#card{position:absolute;left:110px;width:860px;top:640px;text-align:left}
+#card .ct{font:700 40px/1.1 'Mukta';color:var(--cyan);margin-bottom:26px;text-align:center}
+#card .row{display:flex;align-items:center;gap:26px;background:rgba(5,16,30,.92);border:2px solid rgba(92,214,255,.45);
+  border-radius:20px;padding:18px 28px;margin-bottom:22px}
+#card .ic{width:70px;height:70px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:800 48px/1 'Mukta';flex:none}
+#card .ic.x{background:rgba(255,77,77,.15);color:var(--red);border:2px solid var(--red)}
+#card .ic.ok{background:rgba(67,224,138,.15);color:var(--green);border:2px solid var(--green)}
+#card .ic.n{background:rgba(255,179,31,.12);color:var(--ora);border:2px solid var(--ora);font:800 34px/1 'Baloo2'}
+#card .tx{font:800 50px/1.15 'Mukta';color:#fff;flex:1}
+#card .tg{font:700 22px/1 'JBMono';letter-spacing:3px;color:var(--cyan);opacity:.85}
+#card .row.win{border-color:var(--green);box-shadow:0 0 26px rgba(67,224,138,.3)}
+#endc{position:absolute;left:70px;width:940px;top:590px;height:640px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+#endc .e1{font:700 38px/1 'Mukta';color:var(--cyan)}
+#endc .e2{font:800 92px/1.12 'Baloo2';color:var(--ora);margin:26px 30px 0;text-shadow:0 6px 0 #6e3400,0 0 34px rgba(255,140,0,.35)}
+#endc .e3{display:inline-block;margin-top:34px;font:800 46px/1 'Mukta';color:#06111f;background:var(--ora);border-radius:50px;padding:16px 40px 12px}
+#pill{position:absolute;left:0;right:0;top:1296px;text-align:center;display:none}
+#pill span{display:inline-block;font:800 54px/1 'Mukta';color:var(--cream);border:3px solid rgba(244,232,207,.55);border-radius:60px;padding:18px 44px 14px;background:rgba(5,16,30,.75)}
+#eplbl{position:absolute;left:0;right:0;top:1404px;text-align:center;font:700 26px/1 'JBMono';letter-spacing:8px;color:#8fb6cf;display:none}
+/* cover mode */
+body.cover #sub,body.cover #compact,body.cover .lbl{display:none}
+body.cover #pill,body.cover #eplbl{display:block}
+body.cover #hook{top:300px}
+body.cover #hook .k{font-size:70px}
+body.cover #hook .t{font-size:150px;margin-top:14px}
+</style></head>
+<body>
+<div id="stage"><div id="shake">
+  <svg id="gfx" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#1e4166" stroke-width="1"/></pattern>
+      <pattern id="grid2" width="180" height="180" patternUnits="userSpaceOnUse"><path d="M180 0H0V180" fill="none" stroke="#28557f" stroke-width="1.6"/></pattern>
+      <radialGradient id="vig" cx="50%" cy="46%" r="72%"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".62"/></radialGradient>
+      <linearGradient id="scanG" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5cd6ff" stop-opacity="0"/><stop offset=".85" stop-color="#5cd6ff" stop-opacity=".08"/><stop offset="1" stop-color="#bff0ff" stop-opacity=".28"/></linearGradient>
+      <radialGradient id="flashG"><stop offset="0" stop-color="#fffbe6"/><stop offset=".35" stop-color="#ffd34a"/><stop offset=".7" stop-color="#ff8a00" stop-opacity=".55"/><stop offset="1" stop-color="#ff5a00" stop-opacity="0"/></radialGradient>
+      <radialGradient id="flameG" cx="20%" cy="50%" r="80%"><stop offset="0" stop-color="#fffbe6"/><stop offset=".3" stop-color="#ffd84d"/><stop offset=".65" stop-color="#ff8c1a"/><stop offset="1" stop-color="#ff3d00" stop-opacity="0"/></radialGradient>
+      <radialGradient id="dotG"><stop offset="0" stop-color="#fff7d6"/><stop offset=".5" stop-color="#ffb020"/><stop offset="1" stop-color="#ff6a00" stop-opacity="0"/></radialGradient>
+      <clipPath id="frameClip"><rect x="0" y="0" width="940" height="640" rx="8"/></clipPath>
+    </defs>
+    <rect y="-200" width="1080" height="2320" fill="url(#grid)" opacity=".5"/>
+    <rect y="-200" width="1080" height="2320" fill="url(#grid2)" opacity=".45"/>
+    <g id="frameG" transform="translate(70,590)">
+      <rect width="940" height="640" rx="8" fill="#071528" fill-opacity=".62" stroke="#2c6e98" stroke-opacity=".45" stroke-width="2"/>
+      <g clip-path="url(#frameClip)">
+        <g id="cam"><g id="dia"></g><g id="fxCam"></g></g>
+        <rect id="scanbar" x="0" y="0" width="940" height="110" fill="url(#scanG)"/>
+        <g id="fxScreen"></g>
+        <rect id="dim" x="0" y="0" width="940" height="640" fill="#040b16" opacity="0"/>
+      </g>
+      <g fill="none" stroke="#5cd6ff" stroke-width="5" stroke-linecap="round">
+        <path d="M2 46V2H46"/><path d="M894 2H938V46"/><path d="M2 594V638H46"/><path d="M894 638H938V594"/>
+      </g>
+      <text id="ftag" x="0" y="-16" class="tag"></text>
+      <text id="ftag2" x="940" y="-16" class="tag" text-anchor="end"></text>
+    </g>
+    <g id="leaders"></g>
+    <rect width="1080" height="1920" fill="url(#vig)" pointer-events="none"/>
+  </svg>
+  <div id="series"><div class="s1"></div><div class="s2"></div></div>
+  <div id="hook"><div class="k"></div><div class="t"></div></div>
+  <div id="compact"></div>
+  <div id="labels"></div>
+  <div id="stamp"></div>
+  <div id="card"></div>
+  <div id="endc"></div>
+  <div id="pill"><span></span></div>
+  <div id="eplbl"></div>
+</div>
+  <div id="sub"></div>
+</div>
+<script src="engine.js"></script>
+</body></html>

@@ -1,0 +1,1076 @@
+{
+ "id": "ep07",
+ "ep": 7,
+ "total": 30,
+ "era": "1500s → 1800s",
+ "svg": "ep07.svg",
+ "speed": 1.15,
+ "tail": 2.2,
+ "hook": {
+  "kicker": "रोज़ सुना है ये नाम…",
+  "title": "राइफ़ल क्यों कहते हैं?"
+ },
+ "cover": {
+  "kicker": "रोज़ सुना है ये नाम…",
+  "title": "राइफ़ल क्यों कहते हैं?",
+  "pill": "नली के अंदर की लकीरें · Rifling"
+ },
+ "compactKicker": "राइफ़ल क्यों? · EP 07",
+ "compact": "नली के अंदर की लकीरें",
+ "frameTag": "X-RAY · RIFLING",
+ "frameTag2": "c. 1500 →",
+ "cam0": {
+  "x": 470,
+  "y": 320,
+  "s": 1.02
+ },
+ "coverT": 3.25,
+ "lines": [
+  {
+   "id": "l1",
+   "say": "राइफ़ल को राइफ़ल क्यों कहते हैं? जवाब, इसकी नली के अंदर छुपा है!",
+   "sub": "{राइफ़ल} को राइफ़ल क्यों कहते हैं? जवाब {नली के अंदर} छुपा है!",
+   "sub_en": "Why is a {rifle} called a rifle? The answer is {inside the barrel}!"
+  },
+  {
+   "id": "l2",
+   "say": "पुरानी बंदूक की नली, अंदर से चिकनी थी... गोली, दीवारों से टकराती हुई निकलती थी।",
+   "sub": "पुरानी बंदूक की नली अंदर से {चिकनी} थी… गोली दीवारों से {टकराती} हुई निकलती थी।",
+   "sub_en": "Old barrels were {smooth} inside… the ball {bounced} off the walls."
+  },
+  {
+   "id": "l3",
+   "say": "इसलिए, सौ मीटर के आगे, निशाना लगाना किस्मत की बात थी।",
+   "sub": "इसलिए {100 मीटर} के आगे, निशाना लगाना {किस्मत} की बात थी।",
+   "sub_en": "So beyond {100 metres}, hitting a target was pure {luck}."
+  },
+  {
+   "id": "l4",
+   "say": "फिर, नली के अंदर, घुमावदार लकीरें काटी गईं... इन्हें कहते हैं, राइफ़लिंग।",
+   "sub": "फिर नली के अंदर काटी गईं {घुमावदार लकीरें}… इन्हें कहते हैं {Rifling}।",
+   "sub_en": "Then {spiral grooves} were cut inside the barrel… called {rifling}."
+  },
+  {
+   "id": "l5",
+   "say": "इन लकीरों में फँसकर, गोली, लट्टू की तरह घूमने लगती है।",
+   "sub": "इन लकीरों में फँसकर गोली {लट्टू} की तरह घूमने लगती है।",
+   "sub_en": "Gripped by the grooves, the bullet spins like a {top}."
+  },
+  {
+   "id": "l6",
+   "say": "और जैसे घूमता लट्टू गिरता नहीं... घूमती गोली भी, अपनी सीध नहीं छोड़ती।",
+   "sub": "जैसे घूमता लट्टू गिरता नहीं… घूमती गोली भी अपनी {सीध} नहीं छोड़ती।",
+   "sub_en": "A spinning top doesn't fall… a spinning bullet keeps its {line}."
+  },
+  {
+   "id": "l7",
+   "say": "इन्हीं लकीरों से नाम पड़ा... राइफ़ल।",
+   "sub": "इन्हीं लकीरों से नाम पड़ा… {राइफ़ल}।",
+   "sub_en": "These grooves gave it its name… {RIFLE}."
+  },
+  {
+   "id": "l8",
+   "say": "पर एक दिक्कत थी... कसी हुई गोली को नली में ठूँसना, बहुत धीमा काम था।",
+   "sub": "पर दिक्कत थी… कसी हुई गोली को नली में ठूँसना {बहुत धीमा} था।",
+   "sub_en": "The catch… ramming a tight bullet in was {very slow}."
+  },
+  {
+   "id": "l9",
+   "say": "और हर गोली के बाद, फिर से भरो... एक लड़के ने इसका हल, लकड़ी से तराशा... कल शाम साढ़े सात बजे।",
+   "sub": "हर गोली के बाद फिर से भरो… एक लड़के ने इसका हल {लकड़ी से तराशा}… कल शाम 7:30 बजे।",
+   "sub_en": "And reload after every shot… a boy carved {the fix in wood}… tomorrow, 7:30 PM."
+  }
+ ],
+ "actions": [
+  {
+   "t": "set",
+   "id": "bullet",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "ramrod",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "grooves",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "spiral",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    470,
+    320
+   ]
+  },
+  {
+   "t": "set",
+   "id": "ball",
+   "prop": "sc",
+   "v": 1,
+   "pivot": [
+    1180,
+    320
+   ]
+  },
+  {
+   "t": "set",
+   "id": "hs1",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "hs2",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "hs3",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "hs4",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "hs5",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "hs6",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "hs7",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "hr1",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "hr2",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "hr3",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "hr4",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "hr5",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "hr6",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "flash",
+   "at": 0.22,
+   "x": 470,
+   "y": 320,
+   "r": 250,
+   "dur": 0.6
+  },
+  {
+   "t": "muzzle",
+   "at": 0.22,
+   "x": 6000,
+   "y": 6000,
+   "size": 1.2,
+   "hold": 0.3
+  },
+  {
+   "t": "anim",
+   "id": "spiral",
+   "prop": "rot",
+   "at": 0.22,
+   "dur": 0.9,
+   "to": 300,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "spiral",
+   "prop": "rot",
+   "at": 1.12,
+   "dur": 3.0,
+   "to": 420,
+   "ease": "lin"
+  },
+  {
+   "t": "cam",
+   "at": 0.5,
+   "dur": 2.6,
+   "x": 470,
+   "y": 320,
+   "s": 1.3,
+   "ease": "io"
+  },
+  {
+   "t": "qmark",
+   "at": "l1@0.55",
+   "until": "l1.end",
+   "x": 470,
+   "y": 326,
+   "size": 150,
+   "fi": 0.2
+  },
+  {
+   "t": "cam",
+   "at": "l2",
+   "dur": 0.55,
+   "x": 1550,
+   "y": 320,
+   "s": 1.0
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l2"
+  },
+  {
+   "t": "label",
+   "at": "l2@0.12",
+   "until": "l2@0.42",
+   "x": 1550,
+   "y": 288,
+   "label": "अंदर से चिकनी",
+   "small": "SMOOTHBORE",
+   "side": "top"
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "tx",
+   "at": "l2@0.45",
+   "dur": 1.3,
+   "to": 800,
+   "ease": "lin"
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "ty",
+   "at": "l2@0.45",
+   "dur": 0.25,
+   "to": -6
+  },
+  {
+   "t": "sparks",
+   "at": [
+    "l2@0.45",
+    0.25
+   ],
+   "x": 1334,
+   "y": 289,
+   "n": 6,
+   "spread": [
+    20,
+    160
+   ],
+   "speed": [
+    60,
+    160
+   ],
+   "life": 0.3
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "ty",
+   "at": [
+    "l2@0.45",
+    0.25
+   ],
+   "dur": 0.3,
+   "to": 6
+  },
+  {
+   "t": "sparks",
+   "at": [
+    "l2@0.45",
+    0.55
+   ],
+   "x": 1518,
+   "y": 351,
+   "n": 6,
+   "spread": [
+    200,
+    340
+   ],
+   "speed": [
+    60,
+    160
+   ],
+   "life": 0.3
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "ty",
+   "at": [
+    "l2@0.45",
+    0.55
+   ],
+   "dur": 0.3,
+   "to": -6
+  },
+  {
+   "t": "sparks",
+   "at": [
+    "l2@0.45",
+    0.85
+   ],
+   "x": 1703,
+   "y": 289,
+   "n": 6,
+   "spread": [
+    20,
+    160
+   ],
+   "speed": [
+    60,
+    160
+   ],
+   "life": 0.3
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "ty",
+   "at": [
+    "l2@0.45",
+    0.85
+   ],
+   "dur": 0.25,
+   "to": 6
+  },
+  {
+   "t": "sparks",
+   "at": [
+    "l2@0.45",
+    1.1
+   ],
+   "x": 1857,
+   "y": 351,
+   "n": 6,
+   "spread": [
+    200,
+    340
+   ],
+   "speed": [
+    60,
+    160
+   ],
+   "life": 0.3
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "ty",
+   "at": [
+    "l2@0.45",
+    1.1
+   ],
+   "dur": 0.2,
+   "to": -4
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "tx",
+   "at": [
+    "l2@0.45",
+    1.3
+   ],
+   "dur": 0.4,
+   "to": 1060,
+   "ease": "lin"
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "ty",
+   "at": [
+    "l2@0.45",
+    1.3
+   ],
+   "dur": 0.4,
+   "to": -80,
+   "ease": "in"
+  },
+  {
+   "t": "label",
+   "at": [
+    "l2@0.45",
+    0.6
+   ],
+   "until": "l2.end",
+   "x": 1610,
+   "y": 352,
+   "label": "टकराती गोली",
+   "small": "BOUNCING BALL",
+   "side": "bottom",
+   "color": "red"
+  },
+  {
+   "t": "cam",
+   "at": "l3",
+   "dur": 0.55,
+   "x": 2500,
+   "y": 320,
+   "s": 0.95
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l3"
+  },
+  {
+   "t": "anim",
+   "id": "hs1",
+   "prop": "op",
+   "at": "l3@0.12",
+   "dur": 0.05,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": "l3@0.12"
+  },
+  {
+   "t": "anim",
+   "id": "hs2",
+   "prop": "op",
+   "at": "l3@0.22",
+   "dur": 0.05,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": "l3@0.22"
+  },
+  {
+   "t": "anim",
+   "id": "hs3",
+   "prop": "op",
+   "at": "l3@0.32",
+   "dur": 0.05,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": "l3@0.32"
+  },
+  {
+   "t": "anim",
+   "id": "hs4",
+   "prop": "op",
+   "at": "l3@0.42",
+   "dur": 0.05,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": "l3@0.42"
+  },
+  {
+   "t": "anim",
+   "id": "hs5",
+   "prop": "op",
+   "at": "l3@0.52",
+   "dur": 0.05,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": "l3@0.52"
+  },
+  {
+   "t": "anim",
+   "id": "hs6",
+   "prop": "op",
+   "at": "l3@0.62",
+   "dur": 0.05,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": "l3@0.62"
+  },
+  {
+   "t": "anim",
+   "id": "hs7",
+   "prop": "op",
+   "at": "l3@0.72",
+   "dur": 0.05,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": "l3@0.72"
+  },
+  {
+   "t": "label",
+   "at": "l3@0.05",
+   "until": "l3@0.7",
+   "x": 2500,
+   "y": 130,
+   "label": "100 मीटर दूर",
+   "small": "SMOOTHBORE MUSKET",
+   "side": "top"
+  },
+  {
+   "t": "focus",
+   "at": "l3@0.74",
+   "until": "l3.end",
+   "x": 2780,
+   "y": 300,
+   "r": 30,
+   "color": "red",
+   "label": "किस्मत!",
+   "small": "MISS",
+   "side": "top"
+  },
+  {
+   "t": "cam",
+   "at": "l4",
+   "dur": 0.55,
+   "x": 1550,
+   "y": 320,
+   "s": 1.0
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l4"
+  },
+  {
+   "t": "anim",
+   "id": "grooves",
+   "prop": "op",
+   "at": "l4@0.2",
+   "dur": 0.1,
+   "to": 1
+  },
+  {
+   "t": "draw",
+   "at": "l4@0.2",
+   "dur": 1.3,
+   "ids": [
+    "grooves"
+   ]
+  },
+  {
+   "t": "label",
+   "at": "l4@0.5",
+   "until": "l4.end",
+   "x": 1550,
+   "y": 320,
+   "label": "घुमावदार लकीरें",
+   "small": "RIFLING",
+   "side": "top",
+   "color": "ora"
+  },
+  {
+   "t": "anim",
+   "id": "bullet",
+   "prop": "op",
+   "at": "l5",
+   "dur": 0.2,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "bullet",
+   "prop": "tx",
+   "at": "l5@0.2",
+   "dur": 1.4,
+   "to": 700,
+   "ease": "io"
+  },
+  {
+   "t": "anim",
+   "id": "bstripes",
+   "prop": "ty",
+   "at": "l5@0.2",
+   "dur": 1.4,
+   "to": 300,
+   "ease": "io"
+  },
+  {
+   "t": "label",
+   "at": "l5@0.25",
+   "until": "l5@0.62",
+   "x": 1700,
+   "y": 352,
+   "label": "गोली घूमती है",
+   "small": "SPIN",
+   "side": "bottom",
+   "color": "ora"
+  },
+  {
+   "t": "cam",
+   "at": "l5@0.64",
+   "dur": 0.55,
+   "x": 470,
+   "y": 320,
+   "s": 1.25
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l5@0.64"
+  },
+  {
+   "t": "anim",
+   "id": "spiral",
+   "prop": "rot",
+   "at": "l5@0.64",
+   "dur": 2.0,
+   "to": 1500,
+   "ease": "out"
+  },
+  {
+   "t": "spinring",
+   "at": "l5@0.66",
+   "until": "l5.end",
+   "x": 470,
+   "y": 320,
+   "r": 160,
+   "speed": 260,
+   "color": "#ffb31f"
+  },
+  {
+   "t": "cam",
+   "at": "l6",
+   "dur": 0.55,
+   "x": 3400,
+   "y": 318,
+   "s": 1.15
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l6"
+  },
+  {
+   "t": "anim",
+   "id": "tstripes",
+   "prop": "tx",
+   "at": "l6",
+   "dur": 6.0,
+   "to": 680,
+   "ease": "lin"
+  },
+  {
+   "t": "spinring",
+   "at": "l6@0.05",
+   "until": "l6@0.5",
+   "x": 3400,
+   "y": 310,
+   "r": 150,
+   "speed": 240,
+   "color": "#ffb31f"
+  },
+  {
+   "t": "label",
+   "at": "l6@0.08",
+   "until": "l6@0.5",
+   "x": 3400,
+   "y": 440,
+   "label": "घूमता है, गिरता नहीं",
+   "small": "SPIN = STABLE",
+   "side": "bottom",
+   "color": "ora"
+  },
+  {
+   "t": "cam",
+   "at": "l6@0.54",
+   "dur": 0.55,
+   "x": 2500,
+   "y": 320,
+   "s": 0.95
+  },
+  {
+   "t": "anim",
+   "id": "hs1",
+   "prop": "op",
+   "at": "l6@0.54",
+   "dur": 0.3,
+   "to": 0.18
+  },
+  {
+   "t": "anim",
+   "id": "hs2",
+   "prop": "op",
+   "at": "l6@0.54",
+   "dur": 0.3,
+   "to": 0.18
+  },
+  {
+   "t": "anim",
+   "id": "hs3",
+   "prop": "op",
+   "at": "l6@0.54",
+   "dur": 0.3,
+   "to": 0.18
+  },
+  {
+   "t": "anim",
+   "id": "hs4",
+   "prop": "op",
+   "at": "l6@0.54",
+   "dur": 0.3,
+   "to": 0.18
+  },
+  {
+   "t": "anim",
+   "id": "hs5",
+   "prop": "op",
+   "at": "l6@0.54",
+   "dur": 0.3,
+   "to": 0.18
+  },
+  {
+   "t": "anim",
+   "id": "hs6",
+   "prop": "op",
+   "at": "l6@0.54",
+   "dur": 0.3,
+   "to": 0.18
+  },
+  {
+   "t": "anim",
+   "id": "hs7",
+   "prop": "op",
+   "at": "l6@0.54",
+   "dur": 0.3,
+   "to": 0.18
+  },
+  {
+   "t": "anim",
+   "id": "hr1",
+   "prop": "op",
+   "at": "l6@0.64",
+   "dur": 0.05,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": "l6@0.64"
+  },
+  {
+   "t": "anim",
+   "id": "hr2",
+   "prop": "op",
+   "at": "l6@0.7",
+   "dur": 0.05,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": "l6@0.7"
+  },
+  {
+   "t": "anim",
+   "id": "hr3",
+   "prop": "op",
+   "at": "l6@0.76",
+   "dur": 0.05,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": "l6@0.76"
+  },
+  {
+   "t": "anim",
+   "id": "hr4",
+   "prop": "op",
+   "at": "l6@0.82",
+   "dur": 0.05,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": "l6@0.82"
+  },
+  {
+   "t": "anim",
+   "id": "hr5",
+   "prop": "op",
+   "at": "l6@0.88",
+   "dur": 0.05,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": "l6@0.88"
+  },
+  {
+   "t": "anim",
+   "id": "hr6",
+   "prop": "op",
+   "at": "l6@0.94",
+   "dur": 0.05,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": "l6@0.94"
+  },
+  {
+   "t": "label",
+   "at": "l6@0.7",
+   "until": "l6.end",
+   "x": 2500,
+   "y": 320,
+   "label": "सीधा निशाना",
+   "small": "RIFLED",
+   "side": "top",
+   "color": "green"
+  },
+  {
+   "t": "stamp",
+   "at": "l7",
+   "until": "l7.end",
+   "text": "RIFLE",
+   "sub": "लकीरों वाली नली = राइफ़ल",
+   "mono": "RIFLING → RIFLE"
+  },
+  {
+   "t": "anim",
+   "id": "bullet",
+   "prop": "op",
+   "at": "l7",
+   "dur": 0.2,
+   "to": 0
+  },
+  {
+   "t": "cam",
+   "at": "l7@0.3",
+   "dur": 0.4,
+   "x": 1860,
+   "y": 320,
+   "s": 1.15
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "tx",
+   "at": "l7@0.3",
+   "dur": 0.01,
+   "to": 790
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "ty",
+   "at": "l7@0.3",
+   "dur": 0.01,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "sc",
+   "at": "l7@0.3",
+   "dur": 0.01,
+   "to": 1.22
+  },
+  {
+   "t": "anim",
+   "id": "ramrod",
+   "prop": "op",
+   "at": "l8",
+   "dur": 0.25,
+   "to": 1
+  },
+  {
+   "t": "label",
+   "at": "l8@0.2",
+   "until": "l8.end",
+   "x": 1960,
+   "y": 288,
+   "label": "बहुत धीमा",
+   "small": "TIGHT FIT · SLOW",
+   "side": "top",
+   "color": "red"
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "tx",
+   "at": "l8@0.38",
+   "dur": 0.14,
+   "to": 768,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "ramrod",
+   "prop": "tx",
+   "at": "l8@0.38",
+   "dur": 0.14,
+   "to": -22,
+   "ease": "out"
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": "l8@0.38"
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "tx",
+   "at": "l8@0.53",
+   "dur": 0.14,
+   "to": 746,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "ramrod",
+   "prop": "tx",
+   "at": "l8@0.53",
+   "dur": 0.14,
+   "to": -44,
+   "ease": "out"
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": "l8@0.53"
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "tx",
+   "at": "l8@0.68",
+   "dur": 0.14,
+   "to": 724,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "ramrod",
+   "prop": "tx",
+   "at": "l8@0.68",
+   "dur": 0.14,
+   "to": -66,
+   "ease": "out"
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": "l8@0.68"
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "tx",
+   "at": "l8@0.83",
+   "dur": 0.14,
+   "to": 702,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "ramrod",
+   "prop": "tx",
+   "at": "l8@0.83",
+   "dur": 0.14,
+   "to": -88,
+   "ease": "out"
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": "l8@0.83"
+  },
+  {
+   "t": "cam",
+   "at": "l9",
+   "dur": 0.5,
+   "x": 470,
+   "y": 320,
+   "s": 1.02
+  },
+  {
+   "t": "endcard",
+   "at": "l9",
+   "title": "लकड़ी की पिस्तौल?",
+   "when": "कल शाम 7:30"
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "op",
+   "at": [
+    "l2@0.45",
+    1.6
+   ],
+   "dur": 0.1,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "op",
+   "at": "l8",
+   "dur": 0.25,
+   "to": 1
+  }
+ ],
+ "subLang": "en"
+}

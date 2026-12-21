@@ -1,0 +1,880 @@
+{
+ "id": "ep08",
+ "ep": 8,
+ "total": 30,
+ "era": "1830s",
+ "svg": "ep08.svg",
+ "speed": 1.15,
+ "tail": 2.2,
+ "hook": {
+  "kicker": "1830 · कलकत्ता जाता एक जहाज़",
+  "title": "लकड़ी का रिवॉल्वर?"
+ },
+ "cover": {
+  "kicker": "1830 · कलकत्ता जाता जहाज़",
+  "title": "लकड़ी का रिवॉल्वर?",
+  "pill": "घूमने वाला सिलेंडर · Revolver"
+ },
+ "compactKicker": "लकड़ी का रिवॉल्वर? · EP 08",
+ "compact": "घूमने वाला सिलेंडर",
+ "frameTag": "X-RAY · REVOLVER",
+ "frameTag2": "1836 →",
+ "cam0": {
+  "x": 588,
+  "y": 345,
+  "s": 1.28
+ },
+ "coverT": 3.25,
+ "lines": [
+  {
+   "id": "l1",
+   "say": "जिस रिवॉल्वर ने दुनिया बदली... उसका पहला मॉडल, लकड़ी का था!",
+   "sub": "जिस {रिवॉल्वर} ने दुनिया बदली… उसका पहला मॉडल {लकड़ी} का था!",
+   "sub_en": "The {revolver} that changed the world… began as a {wooden} model!"
+  },
+  {
+   "id": "l2",
+   "say": "कलकत्ता जाते जहाज़ पर, सोलह साल के सैमुअल कोल्ट ने, इसे तराशा था।",
+   "sub": "{कलकत्ता} जाते जहाज़ पर, 16 साल के {Samuel Colt} ने इसे तराशा था।",
+   "sub_en": "On a ship to {Calcutta}, 16-year-old {Samuel Colt} carved it."
+  },
+  {
+   "id": "l3",
+   "say": "कहते हैं, आइडिया जहाज़ के पहिये से आया... जो घूमकर, लॉक हो जाता है।",
+   "sub": "कहते हैं, आइडिया जहाज़ के {पहिये} से आया… जो घूमकर {लॉक} हो जाता है।",
+   "sub_en": "They say the idea came from the ship's {wheel}… it turns, then {locks}."
+  },
+  {
+   "id": "l4",
+   "say": "रिवॉल्वर में भी, घूमने वाला सिलेंडर है... पाँच या छह गोलियों वाला।",
+   "sub": "रिवॉल्वर में भी घूमने वाला {सिलेंडर}… {5 या 6 गोलियों} वाला।",
+   "sub_en": "A revolver has a turning {cylinder}… holding {5 or 6 rounds}."
+  },
+  {
+   "id": "l5",
+   "say": "हथौड़ा खींचो, तो सिलेंडर घूमकर, अगली गोली सामने ले आता है।",
+   "sub": "हथौड़ा खींचो… सिलेंडर घूमकर {अगली गोली} सामने ले आता है।",
+   "sub_en": "Cock the hammer… the cylinder turns, bringing up {the next round}."
+  },
+  {
+   "id": "l6",
+   "say": "ट्रिगर दबाओ... धमाका! फिर हथौड़ा, फिर धमाका!",
+   "sub": "ट्रिगर दबाओ… {धमाका!} फिर हथौड़ा… फिर {धमाका!}",
+   "sub_en": "Pull the trigger… {BANG!} Cock again… {BANG!}"
+  },
+  {
+   "id": "l7",
+   "say": "और हर खाने के पीछे, वही तांबे की टोपी थी... एपिसोड छह वाली।",
+   "sub": "हर खाने के पीछे वही {तांबे की टोपी}… EP 06 वाली।",
+   "sub_en": "Behind each chamber, the same {copper cap}… from EP 06."
+  },
+  {
+   "id": "l8",
+   "say": "अठारह सौ छत्तीस में पेटेंट... और अब, एक हाथ में, पाँच-छह गोलियाँ!",
+   "sub": "{1836} में पेटेंट… और अब एक हाथ में {5-6 गोलियाँ}!",
+   "sub_en": "Patented in {1836}… now one hand held {5-6 shots}!"
+  },
+  {
+   "id": "l9",
+   "say": "पर भारत में, एक कारतूस, अठारह सौ सत्तावन की चिंगारी बना... कल शाम साढ़े सात बजे।",
+   "sub": "पर भारत में एक {कारतूस}… {1857} की चिंगारी बना… कल शाम 7:30 बजे।",
+   "sub_en": "But in India, a {cartridge}… sparked {1857}… tomorrow, 7:30 PM."
+  }
+ ],
+ "actions": [
+  {
+   "t": "set",
+   "id": "hammer",
+   "prop": "rot",
+   "v": -35,
+   "pivot": [
+    352,
+    300
+   ]
+  },
+  {
+   "t": "set",
+   "id": "trigger",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    370,
+    342
+   ]
+  },
+  {
+   "t": "set",
+   "id": "revW",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "wheel",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    1600,
+    320
+   ]
+  },
+  {
+   "t": "set",
+   "id": "cylF",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    2600,
+    320
+   ]
+  },
+  {
+   "t": "set",
+   "id": "cylF",
+   "prop": "op",
+   "v": 1
+  },
+  {
+   "t": "set",
+   "id": "ship",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    3600,
+    380
+   ]
+  },
+  {
+   "t": "set",
+   "id": "cb1",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "cb2",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "cb3",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "cb4",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "cb5",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "cb6",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "anim",
+   "id": "trigger",
+   "prop": "rot",
+   "at": 0.16,
+   "dur": 0.08,
+   "to": 12
+  },
+  {
+   "t": "anim",
+   "id": "hammer",
+   "prop": "rot",
+   "at": 0.2,
+   "dur": 0.08,
+   "to": 0,
+   "ease": "in"
+  },
+  {
+   "t": "flash",
+   "at": 0.27,
+   "x": 396,
+   "y": 279,
+   "r": 30,
+   "dur": 0.3
+  },
+  {
+   "t": "muzzle",
+   "at": 0.3,
+   "x": 886,
+   "y": 279,
+   "size": 1.1,
+   "hold": 0.35
+  },
+  {
+   "t": "anim",
+   "id": "trigger",
+   "prop": "rot",
+   "at": 0.6,
+   "dur": 0.2,
+   "to": 0
+  },
+  {
+   "t": "cam",
+   "at": 0.9,
+   "dur": 2.0,
+   "x": 600,
+   "y": 345,
+   "s": 1.36,
+   "ease": "io"
+  },
+  {
+   "t": "anim",
+   "id": "revM",
+   "prop": "op",
+   "at": "l1@0.45",
+   "dur": 0.6,
+   "to": 0.12
+  },
+  {
+   "t": "anim",
+   "id": "revW",
+   "prop": "op",
+   "at": "l1@0.45",
+   "dur": 0.2,
+   "to": 1
+  },
+  {
+   "t": "draw",
+   "at": "l1@0.45",
+   "dur": 1.2,
+   "ids": [
+    "revW"
+   ]
+  },
+  {
+   "t": "label",
+   "at": "l1@0.62",
+   "until": "l1.end",
+   "x": 700,
+   "y": 279,
+   "label": "लकड़ी का मॉडल",
+   "small": "WOODEN MODEL",
+   "side": "top",
+   "color": "ora"
+  },
+  {
+   "t": "cam",
+   "at": "l2",
+   "dur": 0.55,
+   "x": 3600,
+   "y": 320,
+   "s": 1.0
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l2"
+  },
+  {
+   "t": "anim",
+   "id": "ship",
+   "prop": "rot",
+   "at": "l2",
+   "dur": 1.0,
+   "to": 2
+  },
+  {
+   "t": "anim",
+   "id": "ship",
+   "prop": "rot",
+   "at": [
+    "l2",
+    1.0
+   ],
+   "dur": 1.2,
+   "to": -2
+  },
+  {
+   "t": "anim",
+   "id": "ship",
+   "prop": "rot",
+   "at": [
+    "l2",
+    2.2
+   ],
+   "dur": 1.2,
+   "to": 2
+  },
+  {
+   "t": "anim",
+   "id": "ship",
+   "prop": "rot",
+   "at": [
+    "l2",
+    3.4
+   ],
+   "dur": 1.2,
+   "to": -1.5
+  },
+  {
+   "t": "anim",
+   "id": "ship",
+   "prop": "rot",
+   "at": [
+    "l2",
+    4.6
+   ],
+   "dur": 1.2,
+   "to": 1
+  },
+  {
+   "t": "label",
+   "at": "l2@0.08",
+   "until": "l2@0.55",
+   "x": 3600,
+   "y": 352,
+   "label": "कलकत्ता जाता जहाज़",
+   "small": "BRIG CORVO",
+   "side": "bottom"
+  },
+  {
+   "t": "label",
+   "at": "l2@0.58",
+   "until": "l2.end",
+   "x": 3600,
+   "y": 352,
+   "label": "16 साल का नाविक",
+   "small": "SAMUEL COLT",
+   "side": "bottom",
+   "color": "ora"
+  },
+  {
+   "t": "cam",
+   "at": "l3",
+   "dur": 0.55,
+   "x": 1600,
+   "y": 330,
+   "s": 1.0
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l3"
+  },
+  {
+   "t": "anim",
+   "id": "wheel",
+   "prop": "rot",
+   "at": "l3@0.28",
+   "dur": 0.3,
+   "to": 45,
+   "ease": "out"
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": [
+    "l3@0.28",
+    0.28
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "wheel",
+   "prop": "rot",
+   "at": "l3@0.46",
+   "dur": 0.3,
+   "to": 90,
+   "ease": "out"
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": [
+    "l3@0.46",
+    0.28
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "wheel",
+   "prop": "rot",
+   "at": "l3@0.64",
+   "dur": 0.3,
+   "to": 135,
+   "ease": "out"
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": [
+    "l3@0.64",
+    0.28
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "wheel",
+   "prop": "rot",
+   "at": "l3@0.82",
+   "dur": 0.3,
+   "to": 180,
+   "ease": "out"
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": [
+    "l3@0.82",
+    0.28
+   ]
+  },
+  {
+   "t": "focus",
+   "at": "l3@0.55",
+   "until": "l3.end",
+   "x": 1600,
+   "y": 90,
+   "r": 26,
+   "label": "घूमे, फिर लॉक",
+   "small": "SHIP'S WHEEL",
+   "side": "right"
+  },
+  {
+   "t": "cam",
+   "at": "l4",
+   "dur": 0.55,
+   "x": 2600,
+   "y": 300,
+   "s": 0.95
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l4"
+  },
+  {
+   "t": "draw",
+   "at": "l4@0.05",
+   "dur": 0.9,
+   "ids": [
+    "cylF"
+   ]
+  },
+  {
+   "t": "label",
+   "at": "l4@0.08",
+   "until": "l4@0.45",
+   "x": 2770,
+   "y": 320,
+   "label": "सिलेंडर",
+   "small": "CYLINDER",
+   "side": "right"
+  },
+  {
+   "t": "anim",
+   "id": "cb1",
+   "prop": "op",
+   "at": "l4@0.5",
+   "dur": 0.05,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": "l4@0.5"
+  },
+  {
+   "t": "anim",
+   "id": "cb2",
+   "prop": "op",
+   "at": "l4@0.58",
+   "dur": 0.05,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": "l4@0.58"
+  },
+  {
+   "t": "anim",
+   "id": "cb3",
+   "prop": "op",
+   "at": "l4@0.66",
+   "dur": 0.05,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": "l4@0.66"
+  },
+  {
+   "t": "anim",
+   "id": "cb4",
+   "prop": "op",
+   "at": "l4@0.74",
+   "dur": 0.05,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": "l4@0.74"
+  },
+  {
+   "t": "anim",
+   "id": "cb5",
+   "prop": "op",
+   "at": "l4@0.82",
+   "dur": 0.05,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": "l4@0.82"
+  },
+  {
+   "t": "anim",
+   "id": "cb6",
+   "prop": "op",
+   "at": "l4@0.9",
+   "dur": 0.05,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": "l4@0.9"
+  },
+  {
+   "t": "label",
+   "at": "l4@0.52",
+   "until": "l4.end",
+   "x": 2770,
+   "y": 320,
+   "label": "5-6 गोलियाँ",
+   "small": "CHAMBERS",
+   "side": "right",
+   "color": "ora"
+  },
+  {
+   "t": "anim",
+   "id": "revM",
+   "prop": "op",
+   "at": "l4",
+   "dur": 0.01,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "revW",
+   "prop": "op",
+   "at": "l4",
+   "dur": 0.01,
+   "to": 0
+  },
+  {
+   "t": "cam",
+   "at": "l5",
+   "dur": 0.55,
+   "x": 420,
+   "y": 284,
+   "s": 1.9
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l5"
+  },
+  {
+   "t": "anim",
+   "id": "hammer",
+   "prop": "rot",
+   "at": "l5@0.16",
+   "dur": 0.3,
+   "to": -35
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": [
+    "l5@0.16",
+    0.28
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "cylStripes",
+   "prop": "ty",
+   "at": "l5@0.16",
+   "dur": 0.3,
+   "to": 27
+  },
+  {
+   "t": "label",
+   "at": "l5@0.12",
+   "until": "l5@0.48",
+   "x": 326,
+   "y": 234,
+   "label": "हथौड़ा पीछे",
+   "small": "COCK",
+   "side": "left"
+  },
+  {
+   "t": "label",
+   "at": "l5@0.24",
+   "until": "l5@0.48",
+   "x": 462,
+   "y": 332,
+   "label": "सिलेंडर घूमा",
+   "small": "ROTATES",
+   "side": "bottom",
+   "color": "ora"
+  },
+  {
+   "t": "cam",
+   "at": "l5@0.5",
+   "dur": 0.5,
+   "x": 2600,
+   "y": 300,
+   "s": 0.95
+  },
+  {
+   "t": "anim",
+   "id": "cylF",
+   "prop": "rot",
+   "at": "l5@0.62",
+   "dur": 0.35,
+   "to": 60,
+   "ease": "out"
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": [
+    "l5@0.62",
+    0.33
+   ]
+  },
+  {
+   "t": "focus",
+   "at": "l5@0.7",
+   "until": "l5.end",
+   "x": 2600,
+   "y": 216,
+   "r": 50,
+   "label": "अगली गोली",
+   "small": "NEXT ROUND",
+   "side": "right"
+  },
+  {
+   "t": "cam",
+   "at": "l6",
+   "dur": 0.45,
+   "x": 588,
+   "y": 345,
+   "s": 1.28
+  },
+  {
+   "t": "anim",
+   "id": "trigger",
+   "prop": "rot",
+   "at": "l6@0.24",
+   "dur": 0.08,
+   "to": 12
+  },
+  {
+   "t": "anim",
+   "id": "hammer",
+   "prop": "rot",
+   "at": "l6@0.26",
+   "dur": 0.08,
+   "to": 0,
+   "ease": "in"
+  },
+  {
+   "t": "flash",
+   "at": [
+    "l6@0.26",
+    0.07
+   ],
+   "x": 396,
+   "y": 279,
+   "r": 30,
+   "dur": 0.3
+  },
+  {
+   "t": "muzzle",
+   "at": [
+    "l6@0.26",
+    0.1
+   ],
+   "x": 886,
+   "y": 279,
+   "size": 1.15,
+   "hold": 0.35
+  },
+  {
+   "t": "anim",
+   "id": "trigger",
+   "prop": "rot",
+   "at": "l6@0.45",
+   "dur": 0.15,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "hammer",
+   "prop": "rot",
+   "at": "l6@0.52",
+   "dur": 0.25,
+   "to": -35
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": [
+    "l6@0.52",
+    0.24
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "cylStripes",
+   "prop": "ty",
+   "at": "l6@0.52",
+   "dur": 0.25,
+   "to": 54
+  },
+  {
+   "t": "anim",
+   "id": "trigger",
+   "prop": "rot",
+   "at": "l6@0.84",
+   "dur": 0.08,
+   "to": 12
+  },
+  {
+   "t": "anim",
+   "id": "hammer",
+   "prop": "rot",
+   "at": "l6@0.86",
+   "dur": 0.08,
+   "to": 0,
+   "ease": "in"
+  },
+  {
+   "t": "flash",
+   "at": [
+    "l6@0.86",
+    0.07
+   ],
+   "x": 396,
+   "y": 279,
+   "r": 30,
+   "dur": 0.3
+  },
+  {
+   "t": "muzzle",
+   "at": [
+    "l6@0.86",
+    0.1
+   ],
+   "x": 886,
+   "y": 279,
+   "size": 1.25,
+   "hold": 0.4
+  },
+  {
+   "t": "anim",
+   "id": "trigger",
+   "prop": "rot",
+   "at": "l7",
+   "dur": 0.15,
+   "to": 0
+  },
+  {
+   "t": "cam",
+   "at": "l7",
+   "dur": 0.6,
+   "x": 400,
+   "y": 282,
+   "s": 2.4
+  },
+  {
+   "t": "anim",
+   "id": "hammer",
+   "prop": "rot",
+   "at": "l7",
+   "dur": 0.3,
+   "to": -35
+  },
+  {
+   "t": "focus",
+   "at": "l7@0.2",
+   "until": "l7.end",
+   "x": 396,
+   "y": 279,
+   "r": 14,
+   "label": "तांबे की टोपी",
+   "small": "PERCUSSION CAP · EP 06",
+   "side": "top"
+  },
+  {
+   "t": "hot",
+   "id": "cap",
+   "at": "l7@0.2",
+   "until": "l7.end"
+  },
+  {
+   "t": "stamp",
+   "at": "l8",
+   "until": "l8@0.46",
+   "text": "1836",
+   "sub": "Samuel Colt को पेटेंट",
+   "mono": "US PATENT · 1836"
+  },
+  {
+   "t": "card",
+   "at": "l8@0.5",
+   "until": "l8.end",
+   "title": "एक बार भरो, कितनी गोलियाँ?",
+   "rows": [
+    {
+     "icon": "x",
+     "text": "मस्केट, राइफ़ल",
+     "tag": "1 SHOT",
+     "at": "l8@0.5"
+    },
+    {
+     "icon": "ok",
+     "text": "रिवॉल्वर",
+     "tag": "5-6 SHOTS",
+     "at": "l8@0.68",
+     "win": true
+    }
+   ]
+  },
+  {
+   "t": "cam",
+   "at": "l8",
+   "dur": 0.4,
+   "x": 588,
+   "y": 345,
+   "s": 1.28
+  },
+  {
+   "t": "endcard",
+   "at": "l9",
+   "title": "1857: दाँत से कारतूस?",
+   "when": "कल शाम 7:30"
+  }
+ ],
+ "subLang": "en"
+}

@@ -1,0 +1,50 @@
+<g id="musket">
+  <!-- dimension line -->
+  <g id="dims">
+    <line class="dimline" x1="24" y1="140" x2="862" y2="140"/>
+    <line class="dimline" x1="24" y1="128" x2="24" y2="152"/>
+    <line class="dimline" x1="862" y1="128" x2="862" y2="152"/>
+    <text class="dimtxt" x="443" y="126" text-anchor="middle">≈ 1.5 m · FLINTLOCK MUSKET</text>
+  </g>
+  <!-- stock (wood) -->
+  <path id="stock" class="wood" d="M24,300 L70,292 L250,300 Q292,304 306,320 Q330,338 360,314 L384,306 L800,306 L800,320 L432,330 Q384,336 348,352 L244,374 Q124,420 36,452 Q20,380 24,300 Z"/>
+  <path class="pd" d="M30,306 Q26,380 38,444" />
+  <!-- ramrod -->
+  <line class="pd" x1="446" y1="314" x2="796" y2="314"/>
+  <rect class="pd" x="560" y="309" width="14" height="10" rx="2"/>
+  <rect class="pd" x="700" y="309" width="14" height="10" rx="2"/>
+  <!-- barrel -->
+  <rect id="barrel" class="p" x="384" y="282" width="472" height="24" rx="3"/>
+  <rect class="p" x="852" y="279" width="10" height="30" rx="2"/>
+  <path class="pd" d="M834,282 L839,271 L845,282"/>
+  <rect class="p" x="378" y="285" width="9" height="18" rx="2"/>
+  <line id="bore" class="pf" x1="392" y1="294" x2="858" y2="294"/>
+  <rect id="powder" class="powder" x="390" y="287" width="38" height="14" rx="3"/>
+  <circle id="ball" class="lead" cx="439" cy="294" r="8"/>
+  <!-- lock plate -->
+  <path id="lockplate" class="p" d="M318,312 Q318,298 336,296 L452,296 Q470,298 468,312 Q466,330 446,334 L340,336 Q320,334 318,322 Z"/>
+  <!-- pan + priming powder + touch hole -->
+  <path id="pan" class="p" d="M400,292 L436,292 L431,303 L405,303 Z"/>
+  <rect id="panpowder" class="powder" x="406" y="292.5" width="24" height="5" rx="2"/>
+  <line id="touch" class="pd" x1="412" y1="292" x2="412" y2="288"/>
+  <!-- frizzen spring + hinge -->
+  <path class="pd" d="M446,300 Q464,314 450,330"/>
+  <circle class="pd" cx="442" cy="293" r="4"/>
+  <!-- frizzen (steel) -->
+  <g id="frizzen">
+    <path class="p" d="M398,287 L442,287 L442,292 L398,292 Z M418,287 L421,244 L432,244 L431,287 Z"/>
+  </g>
+  <!-- trigger + guard -->
+  <path class="pd" d="M298,354 Q298,394 336,396 Q378,394 382,350"/>
+  <g id="trigger"><path class="p" d="M334,350 Q329,366 337,380 L343,378 Q338,364 342,350 Z"/></g>
+  <!-- cock (hammer) holding the flint, drawn in the fired position, pivot 372,318 -->
+  <g id="cock">
+    <path class="p" d="M362,324 Q350,300 366,282 Q378,268 398,262 L404,272 Q388,278 380,290 Q374,304 382,322 Z"/>
+    <rect class="p" x="396" y="246" width="22" height="10" rx="2"/>
+    <rect class="p" x="396" y="266" width="22" height="9" rx="2"/>
+    <line class="pd" x1="406" y1="232" x2="406" y2="246"/>
+    <rect class="p" x="400" y="228" width="12" height="5" rx="1"/>
+    <path id="flint" class="stone" d="M404,256 L425,254 L428,266 L404,266 Z"/>
+  </g>
+  <circle class="pd" cx="372" cy="318" r="6"/>
+</g>

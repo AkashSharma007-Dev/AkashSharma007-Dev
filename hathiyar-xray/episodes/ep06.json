@@ -1,0 +1,883 @@
+{
+ "id": "ep06",
+ "ep": 6,
+ "total": 30,
+ "era": "1800s",
+ "svg": "ep06.svg",
+ "speed": 1.15,
+ "hook": {
+  "kicker": "दिवाली वाली टिकली",
+  "title": "असली बंदूक में?"
+ },
+ "cover": {
+  "kicker": "दिवाली वाली टिकली",
+  "title": "असली बंदूक में?",
+  "pill": "टोपीदार बंदूक · Percussion Cap"
+ },
+ "compactKicker": "दिवाली वाली टिकली · EP 06",
+ "compact": "टोपीदार बंदूक",
+ "frameTag": "X-RAY · PERCUSSION CAP",
+ "frameTag2": "1807 →",
+ "cam0": {
+  "x": 404,
+  "y": 268,
+  "s": 1.6
+ },
+ "coverT": 0.56,
+ "lines": [
+  {
+   "id": "l1",
+   "say": "दिवाली की टिकली... इसी आइडिया ने, असली बंदूकें बदल दीं!",
+   "sub": "दिवाली की {टिकली}… इसी आइडिया ने {असली बंदूकें} बदल दीं!",
+   "sub_en": "Diwali's {toy-gun cap}… this idea changed {real guns}!"
+  },
+  {
+   "id": "l2",
+   "say": "कहानी शुरू होती है, स्कॉटलैंड के एक पादरी से... जो बत्तखों के शिकारी थे।",
+   "sub": "कहानी शुरू होती है {स्कॉटलैंड} के एक पादरी से… जो {बत्तखों} के शिकारी थे।",
+   "sub_en": "It began with a priest in {Scotland}… who hunted {ducks}."
+  },
+  {
+   "id": "l3",
+   "say": "कहते हैं, फ्लिंटलॉक की चमक देखते ही, बत्तखें गोली से पहले ही उड़ जाती थीं।",
+   "sub": "कहते हैं, फ्लिंटलॉक की {चमक} देखते ही बत्तखें गोली से पहले ही {उड़ जाती} थीं।",
+   "sub_en": "They say ducks saw the flintlock's {flash}… and {flew off} before the shot."
+  },
+  {
+   "id": "l4",
+   "say": "तो पत्थर हटाकर, ऐसा मसाला लगाया, जो आग से नहीं, चोट से फटता है।",
+   "sub": "तो पत्थर हटाकर ऐसा {मसाला} लगाया… जो आग से नहीं, {चोट से} फटता है।",
+   "sub_en": "So he dropped the stone for a {compound}… that explodes by {impact}, not fire."
+  },
+  {
+   "id": "l5",
+   "say": "फिर ये मसाला, तांबे की छोटी सी टोपी में भरा गया... यही है, टोपीदार बंदूक।",
+   "sub": "फिर ये मसाला भरा गया {तांबे की टोपी} में… यही है {टोपीदार बंदूक}।",
+   "sub_en": "Then it was packed into a {copper cap}… the {percussion cap} gun."
+  },
+  {
+   "id": "l6",
+   "say": "हथौड़ा टोपी पर गिरा, आग सीधी अंदर... और धमाका!",
+   "sub": "हथौड़ा {टोपी} पर गिरा… आग सीधी अंदर… और {धमाका!}",
+   "sub_en": "The hammer hits the {cap}… fire goes straight in… {BANG!}"
+  },
+  {
+   "id": "l7",
+   "say": "ना खुला पैन, ना बाहर पड़ा बारूद... इसलिए बारिश में भी, ये चल जाती थी।",
+   "sub": "ना खुला पैन, ना बाहर पड़ा बारूद… इसलिए {बारिश में भी} ये चल जाती थी।",
+   "sub_en": "No open pan, no loose powder… so it fired {even in rain}."
+  },
+  {
+   "id": "l8",
+   "say": "रस्सी, चाबी, पत्थर... और अब, एक छोटी सी टोपी।",
+   "sub": "रस्सी, चाबी, पत्थर… और अब, एक छोटी सी {टोपी}।",
+   "sub_en": "Rope, key, stone… and now, a tiny {cap}."
+  },
+  {
+   "id": "l9",
+   "say": "पर गोली अब भी, सीधी नहीं जाती थी... जवाब, एक लट्टू में है... कल शाम साढ़े सात बजे।",
+   "sub": "पर गोली अब भी {सीधी} नहीं जाती थी… जवाब एक {लट्टू} में है… कल शाम 7:30 बजे।",
+   "sub_en": "But bullets still didn't fly {straight}… the answer is a {spinning top}… tomorrow, 7:30 PM."
+  }
+ ],
+ "actions": [
+  {
+   "t": "set",
+   "id": "hammer",
+   "prop": "rot",
+   "v": -40,
+   "pivot": [
+    372,
+    318
+   ]
+  },
+  {
+   "t": "set",
+   "id": "cockF",
+   "prop": "rot",
+   "v": -40,
+   "pivot": [
+    372,
+    318
+   ]
+  },
+  {
+   "t": "set",
+   "id": "frizzen",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    442,
+    292
+   ]
+  },
+  {
+   "t": "set",
+   "id": "flintlock",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "birds",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "dims",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "anim",
+   "id": "hammer",
+   "prop": "rot",
+   "at": 0.25,
+   "dur": 0.1,
+   "to": 0,
+   "ease": "in"
+  },
+  {
+   "t": "flash",
+   "at": 0.34,
+   "x": 411,
+   "y": 252,
+   "r": 34,
+   "dur": 0.35
+  },
+  {
+   "t": "sparks",
+   "at": 0.34,
+   "x": 411,
+   "y": 250,
+   "n": 14,
+   "spread": [
+    200,
+    340
+   ],
+   "speed": [
+    90,
+    240
+   ],
+   "life": 0.4
+  },
+  {
+   "t": "cam",
+   "at": 0.4,
+   "dur": 0.22,
+   "x": 480,
+   "y": 300,
+   "s": 0.97,
+   "ease": "out"
+  },
+  {
+   "t": "muzzle",
+   "at": 0.46,
+   "x": 866,
+   "y": 294,
+   "size": 1.15,
+   "hold": 0.35
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "op",
+   "at": 0.46,
+   "dur": 0.01,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "hammer",
+   "prop": "rot",
+   "at": 1.2,
+   "dur": 0.4,
+   "to": -40
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "op",
+   "at": 1.2,
+   "dur": 0.3,
+   "to": 1
+  },
+  {
+   "t": "cam",
+   "at": 1.4,
+   "dur": 1.2,
+   "x": 406,
+   "y": 262,
+   "s": 2.2,
+   "ease": "io"
+  },
+  {
+   "t": "focus",
+   "at": "l1@0.5",
+   "until": "l1.end",
+   "x": 411,
+   "y": 255,
+   "r": 18,
+   "label": "टिकली जैसी टोपी",
+   "small": "PERCUSSION CAP",
+   "side": "top"
+  },
+  {
+   "t": "stamp",
+   "at": "l2",
+   "until": "l2.end",
+   "text": "1807",
+   "sub": "स्कॉटलैंड का एक पादरी",
+   "mono": "REV. A. J. FORSYTH"
+  },
+  {
+   "t": "anim",
+   "id": "perc",
+   "prop": "op",
+   "at": "l2@0.3",
+   "dur": 0.3,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "flintlock",
+   "prop": "op",
+   "at": "l2@0.3",
+   "dur": 0.3,
+   "to": 1
+  },
+  {
+   "t": "cam",
+   "at": "l2@0.4",
+   "dur": 0.6,
+   "x": 560,
+   "y": 250,
+   "s": 0.92
+  },
+  {
+   "t": "anim",
+   "id": "birds",
+   "prop": "op",
+   "at": "l3",
+   "dur": 0.4,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "cockF",
+   "prop": "rot",
+   "at": "l3@0.3",
+   "dur": 0.1,
+   "to": 0,
+   "ease": "in"
+  },
+  {
+   "t": "anim",
+   "id": "frizzen",
+   "prop": "rot",
+   "at": "l3@0.32",
+   "dur": 0.12,
+   "to": 38,
+   "ease": "out"
+  },
+  {
+   "t": "sparks",
+   "at": "l3@0.32",
+   "x": 423,
+   "y": 262,
+   "n": 22,
+   "spread": [
+    40,
+    170
+   ],
+   "speed": [
+    120,
+    300
+   ],
+   "life": 0.6
+  },
+  {
+   "t": "flash",
+   "at": "l3@0.35",
+   "x": 418,
+   "y": 291,
+   "r": 64,
+   "dur": 0.9
+  },
+  {
+   "t": "label",
+   "at": "l3@0.35",
+   "until": "l3@0.78",
+   "x": 418,
+   "y": 292,
+   "label": "पैन की चमक",
+   "small": "FLASH IN THE PAN",
+   "side": "bottom",
+   "color": "ora"
+  },
+  {
+   "t": "anim",
+   "id": "birds",
+   "prop": "ty",
+   "at": "l3@0.4",
+   "dur": 1.1,
+   "to": -280,
+   "ease": "in"
+  },
+  {
+   "t": "anim",
+   "id": "birds",
+   "prop": "tx",
+   "at": "l3@0.4",
+   "dur": 1.1,
+   "to": 140,
+   "ease": "in"
+  },
+  {
+   "t": "anim",
+   "id": "birds",
+   "prop": "op",
+   "at": "l3@0.6",
+   "dur": 0.5,
+   "to": 0
+  },
+  {
+   "t": "muzzle",
+   "at": "l3@0.74",
+   "x": 866,
+   "y": 294,
+   "size": 1.0,
+   "hold": 0.3
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "op",
+   "at": "l3@0.74",
+   "dur": 0.01,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "cockF",
+   "prop": "rot",
+   "at": "l3.end",
+   "dur": 0.3,
+   "to": -40
+  },
+  {
+   "t": "anim",
+   "id": "frizzen",
+   "prop": "rot",
+   "at": "l3.end",
+   "dur": 0.3,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "op",
+   "at": "l3.end",
+   "dur": 0.3,
+   "to": 1
+  },
+  {
+   "t": "cam",
+   "at": "l4",
+   "dur": 0.6,
+   "x": 404,
+   "y": 268,
+   "s": 2.2
+  },
+  {
+   "t": "focus",
+   "at": "l4@0.04",
+   "until": "l4@0.3",
+   "x": 372,
+   "y": 244,
+   "r": 24,
+   "color": "red",
+   "label": "पत्थर हटाओ",
+   "small": "NO FLINT",
+   "side": "left"
+  },
+  {
+   "t": "anim",
+   "id": "flintlock",
+   "prop": "op",
+   "at": "l4@0.28",
+   "dur": 0.4,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "cap",
+   "prop": "op",
+   "at": "l4",
+   "dur": 0.01,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "perc",
+   "prop": "op",
+   "at": "l4@0.32",
+   "dur": 0.4,
+   "to": 1
+  },
+  {
+   "t": "draw",
+   "at": "l4@0.32",
+   "dur": 0.8,
+   "ids": [
+    "hammer",
+    "nipple",
+    "bolster"
+   ]
+  },
+  {
+   "t": "focus",
+   "at": "l4@0.55",
+   "until": "l4.end",
+   "x": 411,
+   "y": 258,
+   "r": 16,
+   "label": "चोट से फटने वाला मसाला",
+   "small": "DETONATING POWDER",
+   "side": "top"
+  },
+  {
+   "t": "anim",
+   "id": "hammer",
+   "prop": "rot",
+   "at": "l4@0.8",
+   "dur": 0.1,
+   "to": 0,
+   "ease": "in"
+  },
+  {
+   "t": "flash",
+   "at": "l4@0.82",
+   "x": 411,
+   "y": 258,
+   "r": 26,
+   "dur": 0.35
+  },
+  {
+   "t": "sparks",
+   "at": "l4@0.82",
+   "x": 411,
+   "y": 256,
+   "n": 10,
+   "spread": [
+    200,
+    340
+   ],
+   "speed": [
+    80,
+    200
+   ],
+   "life": 0.35
+  },
+  {
+   "t": "anim",
+   "id": "hammer",
+   "prop": "rot",
+   "at": "l4.end",
+   "dur": 0.35,
+   "to": -40
+  },
+  {
+   "t": "anim",
+   "id": "cap",
+   "prop": "op",
+   "at": "l5@0.05",
+   "dur": 0.3,
+   "to": 1
+  },
+  {
+   "t": "draw",
+   "at": "l5@0.05",
+   "dur": 0.8,
+   "ids": [
+    "cap"
+   ]
+  },
+  {
+   "t": "focus",
+   "at": "l5@0.12",
+   "until": "l5@0.6",
+   "x": 411,
+   "y": 255,
+   "r": 18,
+   "label": "तांबे की टोपी",
+   "small": "COPPER CAP",
+   "side": "top"
+  },
+  {
+   "t": "cam",
+   "at": "l5@0.62",
+   "dur": 0.7,
+   "x": 470,
+   "y": 296,
+   "s": 1.02
+  },
+  {
+   "t": "label",
+   "at": "l5@0.68",
+   "until": "l5.end",
+   "x": 640,
+   "y": 294,
+   "label": "टोपीदार बंदूक",
+   "small": "PERCUSSION MUSKET",
+   "side": "bottom"
+  },
+  {
+   "t": "cam",
+   "at": "l6",
+   "dur": 0.5,
+   "x": 406,
+   "y": 266,
+   "s": 2.2
+  },
+  {
+   "t": "anim",
+   "id": "hammer",
+   "prop": "rot",
+   "at": "l6@0.18",
+   "dur": 0.12,
+   "to": 0,
+   "ease": "in"
+  },
+  {
+   "t": "flash",
+   "at": "l6@0.24",
+   "x": 411,
+   "y": 254,
+   "r": 36,
+   "dur": 0.45
+  },
+  {
+   "t": "sparks",
+   "at": "l6@0.24",
+   "x": 411,
+   "y": 252,
+   "n": 18,
+   "spread": [
+    200,
+    340
+   ],
+   "speed": [
+    100,
+    260
+   ],
+   "life": 0.45
+  },
+  {
+   "t": "hot",
+   "id": "cap",
+   "at": "l6@0.24",
+   "until": "l6@0.7"
+  },
+  {
+   "t": "travel",
+   "at": "l6@0.38",
+   "dur": 0.5,
+   "path": [
+    [
+     411,
+     254
+    ],
+    [
+     411,
+     262
+    ],
+    [
+     411,
+     292
+    ],
+    [
+     404,
+     294
+    ]
+   ],
+   "r": 9
+  },
+  {
+   "t": "hot",
+   "id": "powder",
+   "at": "l6@0.58",
+   "until": "l6.end"
+  },
+  {
+   "t": "cam",
+   "at": "l6@0.66",
+   "dur": 0.35,
+   "x": 480,
+   "y": 300,
+   "s": 0.97,
+   "ease": "out"
+  },
+  {
+   "t": "muzzle",
+   "at": [
+    "l6.end",
+    -0.1
+   ],
+   "x": 866,
+   "y": 294,
+   "size": 1.25,
+   "hold": 0.4
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "op",
+   "at": [
+    "l6.end",
+    -0.1
+   ],
+   "dur": 0.01,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "hammer",
+   "prop": "rot",
+   "at": "l7",
+   "dur": 0.3,
+   "to": -40
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "op",
+   "at": "l7",
+   "dur": 0.3,
+   "to": 1
+  },
+  {
+   "t": "cam",
+   "at": "l7",
+   "dur": 0.6,
+   "x": 430,
+   "y": 276,
+   "s": 1.7
+  },
+  {
+   "t": "rain",
+   "at": "l7",
+   "until": [
+    "l7.end",
+    0.2
+   ]
+  },
+  {
+   "t": "focus",
+   "at": "l7@0.06",
+   "until": "l7@0.42",
+   "x": 418,
+   "y": 292,
+   "r": 22,
+   "color": "red",
+   "label": "खुला पैन नहीं",
+   "small": "NO OPEN PAN",
+   "side": "bottom"
+  },
+  {
+   "t": "anim",
+   "id": "hammer",
+   "prop": "rot",
+   "at": "l7@0.55",
+   "dur": 0.12,
+   "to": 0,
+   "ease": "in"
+  },
+  {
+   "t": "flash",
+   "at": "l7@0.6",
+   "x": 411,
+   "y": 254,
+   "r": 32,
+   "dur": 0.4
+  },
+  {
+   "t": "label",
+   "at": "l7@0.6",
+   "until": [
+    "l7.end",
+    0.2
+   ],
+   "x": 411,
+   "y": 254,
+   "label": "बारिश में भी चली",
+   "small": "PERCUSSION",
+   "side": "top",
+   "color": "green"
+  },
+  {
+   "t": "cam",
+   "at": "l7@0.66",
+   "dur": 0.35,
+   "x": 480,
+   "y": 300,
+   "s": 0.97,
+   "ease": "out"
+  },
+  {
+   "t": "muzzle",
+   "at": "l7@0.74",
+   "x": 866,
+   "y": 294,
+   "size": 1.1,
+   "hold": 0.35
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "op",
+   "at": "l7@0.74",
+   "dur": 0.01,
+   "to": 0
+  },
+  {
+   "t": "card",
+   "at": "l8",
+   "until": "l8.end",
+   "top": 612,
+   "title": "बंदूक में आग कैसे लगे?",
+   "rows": [
+    {
+     "icon": "x",
+     "text": "जलती रस्सी",
+     "tag": "EP 03",
+     "at": "l8"
+    },
+    {
+     "icon": "x",
+     "text": "घड़ी जैसी चाबी",
+     "tag": "EP 04",
+     "at": "l8@0.17"
+    },
+    {
+     "icon": "x",
+     "text": "चकमक पत्थर",
+     "tag": "EP 05",
+     "at": "l8@0.34"
+    },
+    {
+     "icon": "ok",
+     "text": "तांबे की टोपी",
+     "tag": "EP 06",
+     "at": "l8@0.62",
+     "win": true
+    }
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "hammer",
+   "prop": "rot",
+   "at": "l8",
+   "dur": 0.3,
+   "to": -40
+  },
+  {
+   "t": "anim",
+   "id": "ball",
+   "prop": "op",
+   "at": "l8",
+   "dur": 0.3,
+   "to": 1
+  },
+  {
+   "t": "cam",
+   "at": "l9",
+   "dur": 0.5,
+   "x": 480,
+   "y": 300,
+   "s": 0.97
+  },
+  {
+   "t": "endcard",
+   "at": "l9",
+   "title": "लट्टू जैसी घूमती गोली?",
+   "when": "कल शाम 7:30"
+  },
+  {
+   "t": "anim",
+   "id": "dims",
+   "prop": "op",
+   "at": "l2@0.4",
+   "dur": 0.35,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "dims",
+   "prop": "op",
+   "at": "l4",
+   "dur": 0.35,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "dims",
+   "prop": "op",
+   "at": "l5@0.62",
+   "dur": 0.35,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "dims",
+   "prop": "op",
+   "at": "l6",
+   "dur": 0.35,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "dims",
+   "prop": "op",
+   "at": "l6@0.66",
+   "dur": 0.35,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "dims",
+   "prop": "op",
+   "at": "l7",
+   "dur": 0.35,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "dims",
+   "prop": "op",
+   "at": "l7@0.66",
+   "dur": 0.35,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "dims",
+   "prop": "op",
+   "at": 0.4,
+   "dur": 0.2,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "dims",
+   "prop": "op",
+   "at": 1.3,
+   "dur": 0.35,
+   "to": 0
+  }
+ ],
+ "tail": 2.2,
+ "subLang": "en"
+}

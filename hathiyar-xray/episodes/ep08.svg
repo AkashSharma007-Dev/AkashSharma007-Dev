@@ -1,0 +1,113 @@
+<g id="colt">
+<g id="zoneA">
+<g id="dims"><line class="dimline" x1="282" y1="196" x2="884" y2="196"/><line class="dimline" x1="282" y1="184" x2="282" y2="208"/><line class="dimline" x1="884" y1="184" x2="884" y2="208"/><text class="dimtxt" x="583" y="182" text-anchor="middle">COLT REVOLVER · 1836</text></g>
+<g id="revM">
+<path class="wood" d="M332,334 L392,334 Q384,372 370,410 Q356,456 352,490 Q330,500 300,494 Q290,470 300,430 Q312,384 332,334 Z"/>
+<path class="pd" d="M322,360 Q306,420 306,480"/>
+<path class="p" d="M330,240 L402,240 L402,342 L330,342 Q322,300 330,240 Z"/>
+<rect id="barrel" class="p" x="520" y="262" width="362" height="34" rx="3"/>
+<line class="pd" x1="524" y1="279" x2="878" y2="279" style="opacity:.35"/>
+<path class="p" d="M860,262 L866,252 L872,262"/>
+<rect class="p" x="506" y="296" width="22" height="34" rx="3"/>
+<defs><clipPath id="ep08cyl"><rect x="402" y="246" width="118" height="86" rx="8"/></clipPath></defs>
+<rect id="cylinder" class="p" x="402" y="246" width="118" height="86" rx="8"/>
+<g clip-path="url(#ep08cyl)"><g id="cylStripes">
+<rect x="410" y="-116" width="102" height="16" rx="8" fill="rgba(92,214,255,.10)" stroke="#5cd6ff" stroke-width="2" opacity=".8"/>
+<rect x="410" y="-89" width="102" height="16" rx="8" fill="rgba(92,214,255,.10)" stroke="#5cd6ff" stroke-width="2" opacity=".8"/>
+<rect x="410" y="-62" width="102" height="16" rx="8" fill="rgba(92,214,255,.10)" stroke="#5cd6ff" stroke-width="2" opacity=".8"/>
+<rect x="410" y="-35" width="102" height="16" rx="8" fill="rgba(92,214,255,.10)" stroke="#5cd6ff" stroke-width="2" opacity=".8"/>
+<rect x="410" y="-8" width="102" height="16" rx="8" fill="rgba(92,214,255,.10)" stroke="#5cd6ff" stroke-width="2" opacity=".8"/>
+<rect x="410" y="19" width="102" height="16" rx="8" fill="rgba(92,214,255,.10)" stroke="#5cd6ff" stroke-width="2" opacity=".8"/>
+<rect x="410" y="46" width="102" height="16" rx="8" fill="rgba(92,214,255,.10)" stroke="#5cd6ff" stroke-width="2" opacity=".8"/>
+<rect x="410" y="73" width="102" height="16" rx="8" fill="rgba(92,214,255,.10)" stroke="#5cd6ff" stroke-width="2" opacity=".8"/>
+<rect x="410" y="100" width="102" height="16" rx="8" fill="rgba(92,214,255,.10)" stroke="#5cd6ff" stroke-width="2" opacity=".8"/>
+<rect x="410" y="127" width="102" height="16" rx="8" fill="rgba(92,214,255,.10)" stroke="#5cd6ff" stroke-width="2" opacity=".8"/>
+<rect x="410" y="154" width="102" height="16" rx="8" fill="rgba(92,214,255,.10)" stroke="#5cd6ff" stroke-width="2" opacity=".8"/>
+<rect x="410" y="181" width="102" height="16" rx="8" fill="rgba(92,214,255,.10)" stroke="#5cd6ff" stroke-width="2" opacity=".8"/>
+<rect x="410" y="208" width="102" height="16" rx="8" fill="rgba(92,214,255,.10)" stroke="#5cd6ff" stroke-width="2" opacity=".8"/>
+<rect x="410" y="235" width="102" height="16" rx="8" fill="rgba(92,214,255,.10)" stroke="#5cd6ff" stroke-width="2" opacity=".8"/>
+<rect x="410" y="262" width="102" height="16" rx="8" fill="rgba(92,214,255,.10)" stroke="#5cd6ff" stroke-width="2" opacity=".8"/>
+<rect x="410" y="289" width="102" height="16" rx="8" fill="rgba(92,214,255,.10)" stroke="#5cd6ff" stroke-width="2" opacity=".8"/>
+<rect x="410" y="316" width="102" height="16" rx="8" fill="rgba(92,214,255,.10)" stroke="#5cd6ff" stroke-width="2" opacity=".8"/>
+<rect x="410" y="343" width="102" height="16" rx="8" fill="rgba(92,214,255,.10)" stroke="#5cd6ff" stroke-width="2" opacity=".8"/>
+<rect x="410" y="370" width="102" height="16" rx="8" fill="rgba(92,214,255,.10)" stroke="#5cd6ff" stroke-width="2" opacity=".8"/>
+<rect x="410" y="397" width="102" height="16" rx="8" fill="rgba(92,214,255,.10)" stroke="#5cd6ff" stroke-width="2" opacity=".8"/>
+</g></g>
+<rect id="cap" class="copper" x="391" y="272" width="10" height="14" rx="2"/>
+<path class="pd" d="M334,348 Q330,398 372,400 Q412,398 414,348"/>
+<g id="trigger"><path class="p" d="M366,342 Q362,362 372,380 L378,378 Q370,360 374,342 Z"/></g>
+<g id="hammer"><path class="p" d="M344,318 Q338,294 360,284 L386,272 Q396,271 396,279 Q396,288 386,288 L366,296 Q360,304 360,318 Z"/><path class="p" d="M352,288 Q336,262 322,240 Q318,232 327,230 Q346,252 368,282"/></g>
+<circle class="pd" cx="352" cy="300" r="6"/>
+</g>
+<g id="revW">
+<path d="M330,240 L402,240 L402,246 L520,246 L520,262 L882,262 L882,296 L528,296 L528,330 L402,330 L402,342 L392,342 Q384,372 370,410 Q356,456 352,490 Q330,500 300,494 Q290,470 300,430 Q312,384 330,342 Q322,300 330,240 Z" fill="rgba(196,140,80,.22)" stroke="#e0a868" stroke-width="4" stroke-linejoin="round"/>
+<line x1="540" y1="272" x2="860" y2="270" stroke="#e0a868" stroke-width="2" opacity=".55" stroke-linecap="round"/>
+<line x1="560" y1="286" x2="840" y2="288" stroke="#e0a868" stroke-width="2" opacity=".55" stroke-linecap="round"/>
+<line x1="412" y1="268" x2="508" y2="266" stroke="#e0a868" stroke-width="2" opacity=".55" stroke-linecap="round"/>
+<line x1="412" y1="300" x2="508" y2="304" stroke="#e0a868" stroke-width="2" opacity=".55" stroke-linecap="round"/>
+<line x1="316" y1="380" x2="312" y2="470" stroke="#e0a868" stroke-width="2" opacity=".55" stroke-linecap="round"/>
+<line x1="338" y1="360" x2="330" y2="480" stroke="#e0a868" stroke-width="2" opacity=".55" stroke-linecap="round"/>
+</g>
+</g>
+<g id="zoneB">
+<g id="wheel">
+<circle class="wood" cx="1600" cy="320" r="150" style="stroke-width:10;fill:none;stroke:#e0a868"/>
+<circle cx="1600" cy="320" r="128" fill="none" stroke="#e0a868" stroke-width="3" opacity=".6"/>
+<line x1="1634.0" y1="320.0" x2="1808.0" y2="320.0" stroke="#e0a868" stroke-width="9" stroke-linecap="round"/>
+<circle cx="1822.0" cy="320.0" r="13" fill="rgba(196,140,80,.3)" stroke="#e0a868" stroke-width="3"/>
+<line x1="1624.0" y1="344.0" x2="1747.1" y2="467.1" stroke="#e0a868" stroke-width="9" stroke-linecap="round"/>
+<circle cx="1757.0" cy="477.0" r="13" fill="rgba(196,140,80,.3)" stroke="#e0a868" stroke-width="3"/>
+<line x1="1600.0" y1="354.0" x2="1600.0" y2="528.0" stroke="#e0a868" stroke-width="9" stroke-linecap="round"/>
+<circle cx="1600.0" cy="542.0" r="13" fill="rgba(196,140,80,.3)" stroke="#e0a868" stroke-width="3"/>
+<line x1="1576.0" y1="344.0" x2="1452.9" y2="467.1" stroke="#e0a868" stroke-width="9" stroke-linecap="round"/>
+<circle cx="1443.0" cy="477.0" r="13" fill="rgba(196,140,80,.3)" stroke="#e0a868" stroke-width="3"/>
+<line x1="1566.0" y1="320.0" x2="1392.0" y2="320.0" stroke="#e0a868" stroke-width="9" stroke-linecap="round"/>
+<circle cx="1378.0" cy="320.0" r="13" fill="rgba(196,140,80,.3)" stroke="#e0a868" stroke-width="3"/>
+<line x1="1576.0" y1="296.0" x2="1452.9" y2="172.9" stroke="#e0a868" stroke-width="9" stroke-linecap="round"/>
+<circle cx="1443.0" cy="163.0" r="13" fill="rgba(196,140,80,.3)" stroke="#e0a868" stroke-width="3"/>
+<line x1="1600.0" y1="286.0" x2="1600.0" y2="112.0" stroke="#e0a868" stroke-width="9" stroke-linecap="round"/>
+<circle cx="1600.0" cy="98.0" r="13" fill="rgba(196,140,80,.3)" stroke="#e0a868" stroke-width="3"/>
+<line x1="1624.0" y1="296.0" x2="1747.1" y2="172.9" stroke="#e0a868" stroke-width="9" stroke-linecap="round"/>
+<circle cx="1757.0" cy="163.0" r="13" fill="rgba(196,140,80,.3)" stroke="#e0a868" stroke-width="3"/>
+<circle cx="1600" cy="320" r="34" fill="rgba(196,140,80,.3)" stroke="#e0a868" stroke-width="4"/>
+</g>
+<path id="pawl" class="p" d="M1600,72 L1586,96 L1614,96 Z" style="stroke:#ffb31f;fill:rgba(255,179,31,.2)"/>
+<text class="tag" x="1600" y="590" text-anchor="middle">SHIP&#8217;S WHEEL</text>
+</g>
+<g id="zoneC">
+<circle cx="2600" cy="154" r="46" fill="none" stroke="#ffb31f" stroke-width="3" stroke-dasharray="9 7"/>
+<text class="tag" x="2600" y="92" text-anchor="middle" style="fill:#ffb31f">BARREL</text>
+<g id="cylF">
+<circle class="p" cx="2600" cy="320" r="170" style="stroke-width:4"/>
+<circle class="pd" cx="2600" cy="320" r="18"/>
+<circle class="p" cx="2600.0" cy="216.0" r="42"/>
+<g id="cb1"><circle class="lead" cx="2600.0" cy="216.0" r="30"/><circle cx="2600.0" cy="216.0" r="10" fill="#e9f6ff" opacity=".5"/></g>
+<circle class="p" cx="2690.1" cy="268.0" r="42"/>
+<g id="cb2"><circle class="lead" cx="2690.1" cy="268.0" r="30"/><circle cx="2690.1" cy="268.0" r="10" fill="#e9f6ff" opacity=".5"/></g>
+<circle class="p" cx="2690.1" cy="372.0" r="42"/>
+<g id="cb3"><circle class="lead" cx="2690.1" cy="372.0" r="30"/><circle cx="2690.1" cy="372.0" r="10" fill="#e9f6ff" opacity=".5"/></g>
+<circle class="p" cx="2600.0" cy="424.0" r="42"/>
+<g id="cb4"><circle class="lead" cx="2600.0" cy="424.0" r="30"/><circle cx="2600.0" cy="424.0" r="10" fill="#e9f6ff" opacity=".5"/></g>
+<circle class="p" cx="2509.9" cy="372.0" r="42"/>
+<g id="cb5"><circle class="lead" cx="2509.9" cy="372.0" r="30"/><circle cx="2509.9" cy="372.0" r="10" fill="#e9f6ff" opacity=".5"/></g>
+<circle class="p" cx="2509.9" cy="268.0" r="42"/>
+<g id="cb6"><circle class="lead" cx="2509.9" cy="268.0" r="30"/><circle cx="2509.9" cy="268.0" r="10" fill="#e9f6ff" opacity=".5"/></g>
+</g>
+</g>
+<g id="zoneD">
+<g id="ship">
+<path class="wood" d="M3420,352 L3780,352 Q3770,404 3720,414 L3480,414 Q3436,404 3420,352 Z" style="fill:rgba(196,140,80,.2);stroke:#e0a868"/>
+<line x1="3540" y1="352" x2="3540" y2="132" stroke="#e0a868" stroke-width="5"/>
+<line x1="3660" y1="352" x2="3660" y2="150" stroke="#e0a868" stroke-width="5"/>
+<path class="paper" d="M3478,152 Q3540,138 3602,152 L3596,230 Q3540,220 3484,230 Z"/>
+<path class="paper" d="M3470,242 Q3540,228 3610,242 L3602,320 Q3540,310 3478,320 Z"/>
+<path class="paper" d="M3598,170 Q3660,156 3722,170 L3716,248 Q3660,238 3604,248 Z"/>
+<path class="paper" d="M3590,260 Q3660,246 3730,260 L3722,338 Q3660,328 3598,338 Z"/>
+<path class="paper" d="M3780,352 L3840,300 L3790,300 Z"/>
+</g>
+<path class="pd" d="M3330,430 q30,-14 60,0 t60,0 t60,0 t60,0 t60,0 t60,0 t60,0 t60,0 t60,0" style="opacity:0.8"/>
+<path class="pd" d="M3330,452 q30,-14 60,0 t60,0 t60,0 t60,0 t60,0 t60,0 t60,0 t60,0 t60,0" style="opacity:0.6000000000000001"/>
+<path class="pd" d="M3330,474 q30,-14 60,0 t60,0 t60,0 t60,0 t60,0 t60,0 t60,0 t60,0 t60,0" style="opacity:0.4"/>
+<text class="dimtxt" x="3600" y="540" text-anchor="middle">BOSTON → CALCUTTA · 1830</text>
+</g>
+</g>

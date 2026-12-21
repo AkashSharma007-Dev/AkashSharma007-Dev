@@ -1,0 +1,639 @@
+{
+ "id": "ep09",
+ "ep": 9,
+ "total": 30,
+ "era": "1857",
+ "svg": "ep09.svg",
+ "speed": 1.15,
+ "tail": 2.4,
+ "hook": {
+  "kicker": "1857",
+  "title": "दाँत से कारतूस?"
+ },
+ "cover": {
+  "kicker": "1857 की चिंगारी",
+  "title": "दाँत से कारतूस?",
+  "pill": "एनफ़ील्ड का कारतूस · 1857"
+ },
+ "compactKicker": "1857 · EP 09",
+ "compact": "एनफ़ील्ड का कारतूस",
+ "frameTag": "X-RAY · ENFIELD CARTRIDGE",
+ "frameTag2": "1857",
+ "cam0": {
+  "x": 486,
+  "y": 322,
+  "s": 1.22
+ },
+ "coverT": 0.31,
+ "lines": [
+  {
+   "id": "l1",
+   "say": "अठारह सौ सत्तावन... सिपाहियों से कहा गया, कारतूस को दाँत से काटो!",
+   "sub": "1857… सिपाहियों से कहा गया, कारतूस को {दाँत से काटो!}",
+   "sub_en": "1857… sepoys were told: {bite the cartridge!}"
+  },
+  {
+   "id": "l2",
+   "say": "नई एनफ़ील्ड राइफ़ल का कारतूस, कागज़ का था... अंदर बारूद, और गोली।",
+   "sub": "नई {Enfield राइफ़ल} का कारतूस {कागज़} का था… अंदर बारूद और गोली।",
+   "sub_en": "The new {Enfield rifle} used a {paper} cartridge… powder and bullet inside."
+  },
+  {
+   "id": "l3",
+   "say": "सिरा दाँत से फाड़ो, बारूद नली में डालो, फिर गोली ठूँस दो।",
+   "sub": "सिरा {दाँत से} फाड़ो… बारूद नली में डालो… फिर गोली {ठूँस} दो।",
+   "sub_en": "Tear it {with your teeth}… pour the powder… {ram} the bullet."
+  },
+  {
+   "id": "l4",
+   "say": "गोली आसानी से सरके, इसलिए कारतूस पर चर्बी लगी होती थी।",
+   "sub": "गोली आसानी से सरके… इसलिए कारतूस पर {चर्बी} लगी होती थी।",
+   "sub_en": "To help the bullet slide, the cartridge was {greased}."
+  },
+  {
+   "id": "l5",
+   "say": "फिर बात फैली, कि ये चर्बी, गाय और सूअर की है।",
+   "sub": "फिर बात फैली… कि ये चर्बी {गाय और सूअर} की है।",
+   "sub_en": "Then word spread… the grease was {cow and pig fat}."
+  },
+  {
+   "id": "l6",
+   "say": "हिंदू और मुसलमान, दोनों सिपाहियों के लिए, ये धर्म का सवाल बन गया।",
+   "sub": "{हिंदू और मुसलमान}, दोनों सिपाहियों के लिए ये {धर्म का सवाल} बन गया।",
+   "sub_en": "For {Hindu and Muslim} sepoys alike, it became {a matter of faith}."
+  },
+  {
+   "id": "l7",
+   "say": "उनतीस मार्च, बैरकपुर में मंगल पांडे उठ खड़े हुए... और दस मई को मेरठ से, आग फैल गई।",
+   "sub": "29 मार्च, बैरकपुर में {मंगल पांडे} उठ खड़े हुए… 10 मई को {मेरठ} से आग फैल गई।",
+   "sub_en": "29 March, Barrackpore: {Mangal Pandey} rose up… 10 May: from {Meerut}, the fire spread."
+  },
+  {
+   "id": "l8",
+   "say": "वजहें कई थीं... पर चिंगारी बना, एक कारतूस।",
+   "sub": "वजहें {कई} थीं… पर चिंगारी बना {एक कारतूस}।",
+   "sub_en": "The causes were {many}… but the spark was {one cartridge}."
+  },
+  {
+   "id": "l9",
+   "say": "पर गोली अब भी, आगे से ठूँसनी पड़ती थी... पीछे से भरने वाली बंदूक, अगले एपिसोड में।",
+   "sub": "पर गोली अब भी {आगे से} ठूँसनी पड़ती थी… पीछे से भरने वाली बंदूक {अगले एपिसोड} में।",
+   "sub_en": "Bullets were still loaded {from the front}… guns loaded from the back: {next episode}."
+  }
+ ],
+ "actions": [
+  {
+   "t": "set",
+   "id": "tail",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    730,
+    320
+   ]
+  },
+  {
+   "t": "set",
+   "id": "grease",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "cartV",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "rodV",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "powderV",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "anim",
+   "id": "jawU",
+   "prop": "ty",
+   "at": 0.16,
+   "dur": 0.1,
+   "to": 44,
+   "ease": "in"
+  },
+  {
+   "t": "anim",
+   "id": "jawL",
+   "prop": "ty",
+   "at": 0.16,
+   "dur": 0.1,
+   "to": -44,
+   "ease": "in"
+  },
+  {
+   "t": "sfx",
+   "id": "tear",
+   "at": 0.25
+  },
+  {
+   "t": "cam",
+   "at": 0.26,
+   "dur": 0.18,
+   "x": 486,
+   "y": 322,
+   "s": 1.12,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "tail",
+   "prop": "tx",
+   "at": 0.3,
+   "dur": 0.55,
+   "to": 120,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "tail",
+   "prop": "ty",
+   "at": 0.3,
+   "dur": 0.55,
+   "to": -70,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "tail",
+   "prop": "rot",
+   "at": 0.3,
+   "dur": 0.55,
+   "to": 50,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "tail",
+   "prop": "op",
+   "at": 0.6,
+   "dur": 0.3,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "jawU",
+   "prop": "ty",
+   "at": 0.38,
+   "dur": 0.25,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "jawL",
+   "prop": "ty",
+   "at": 0.38,
+   "dur": 0.25,
+   "to": 0
+  },
+  {
+   "t": "cam",
+   "at": 1.0,
+   "dur": 2.0,
+   "x": 480,
+   "y": 322,
+   "s": 1.25,
+   "ease": "io"
+  },
+  {
+   "t": "focus",
+   "at": "l1@0.62",
+   "until": "l1.end",
+   "x": 704,
+   "y": 320,
+   "r": 40,
+   "color": "red",
+   "label": "दाँत से!",
+   "small": "BITE THE CARTRIDGE",
+   "side": "top"
+  },
+  {
+   "t": "cam",
+   "at": "l2",
+   "dur": 0.5,
+   "x": 1560,
+   "y": 300,
+   "s": 1.02
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l2"
+  },
+  {
+   "t": "label",
+   "at": "l2@0.06",
+   "until": "l2@0.44",
+   "x": 1720,
+   "y": 294,
+   "label": "एनफ़ील्ड राइफ़ल",
+   "small": "PATTERN 1853",
+   "side": "top"
+  },
+  {
+   "t": "anim",
+   "id": "tail",
+   "prop": "op",
+   "at": "l2",
+   "dur": 0.01,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "tail",
+   "prop": "tx",
+   "at": "l2",
+   "dur": 0.01,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "tail",
+   "prop": "ty",
+   "at": "l2",
+   "dur": 0.01,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "tail",
+   "prop": "rot",
+   "at": "l2",
+   "dur": 0.01,
+   "to": 0
+  },
+  {
+   "t": "cam",
+   "at": "l2@0.47",
+   "dur": 0.5,
+   "x": 480,
+   "y": 322,
+   "s": 1.25
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l2@0.47"
+  },
+  {
+   "t": "label",
+   "at": "l2@0.62",
+   "until": "l2.end",
+   "x": 560,
+   "y": 320,
+   "label": "बारूद",
+   "small": "POWDER",
+   "side": "top",
+   "color": "ora"
+  },
+  {
+   "t": "label",
+   "at": "l2@0.76",
+   "until": "l2.end",
+   "x": 300,
+   "y": 320,
+   "label": "गोली",
+   "small": "BULLET",
+   "side": "bottom"
+  },
+  {
+   "t": "anim",
+   "id": "jawU",
+   "prop": "ty",
+   "at": "l3@0.04",
+   "dur": 0.1,
+   "to": 44,
+   "ease": "in"
+  },
+  {
+   "t": "anim",
+   "id": "jawL",
+   "prop": "ty",
+   "at": "l3@0.04",
+   "dur": 0.1,
+   "to": -44,
+   "ease": "in"
+  },
+  {
+   "t": "sfx",
+   "id": "tear",
+   "at": [
+    "l3@0.04",
+    0.09
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "tail",
+   "prop": "tx",
+   "at": [
+    "l3@0.04",
+    0.14
+   ],
+   "dur": 0.5,
+   "to": 120,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "tail",
+   "prop": "ty",
+   "at": [
+    "l3@0.04",
+    0.14
+   ],
+   "dur": 0.5,
+   "to": -70,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "tail",
+   "prop": "rot",
+   "at": [
+    "l3@0.04",
+    0.14
+   ],
+   "dur": 0.5,
+   "to": 50,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "tail",
+   "prop": "op",
+   "at": [
+    "l3@0.04",
+    0.4
+   ],
+   "dur": 0.25,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "jawU",
+   "prop": "ty",
+   "at": [
+    "l3@0.04",
+    0.22
+   ],
+   "dur": 0.25,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "jawL",
+   "prop": "ty",
+   "at": [
+    "l3@0.04",
+    0.22
+   ],
+   "dur": 0.25,
+   "to": 0
+  },
+  {
+   "t": "cam",
+   "at": "l3@0.3",
+   "dur": 0.5,
+   "x": 2600,
+   "y": 300,
+   "s": 0.9
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l3@0.3"
+  },
+  {
+   "t": "anim",
+   "id": "cartV",
+   "prop": "op",
+   "at": "l3@0.36",
+   "dur": 0.2,
+   "to": 1
+  },
+  {
+   "t": "travel",
+   "at": "l3@0.42",
+   "dur": 0.45,
+   "path": [
+    [
+     2600,
+     168
+    ],
+    [
+     2600,
+     600
+    ]
+   ],
+   "r": 8,
+   "ease": "in"
+  },
+  {
+   "t": "travel",
+   "at": "l3@0.47",
+   "dur": 0.45,
+   "path": [
+    [
+     2596,
+     168
+    ],
+    [
+     2598,
+     600
+    ]
+   ],
+   "r": 7,
+   "ease": "in"
+  },
+  {
+   "t": "anim",
+   "id": "powderV",
+   "prop": "op",
+   "at": "l3@0.5",
+   "dur": 0.4,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "cartV",
+   "prop": "op",
+   "at": "l3@0.64",
+   "dur": 0.2,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "rodV",
+   "prop": "op",
+   "at": "l3@0.66",
+   "dur": 0.15,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "bulletV",
+   "prop": "ty",
+   "at": "l3@0.72",
+   "dur": 0.55,
+   "to": 400,
+   "ease": "io"
+  },
+  {
+   "t": "anim",
+   "id": "rodV",
+   "prop": "ty",
+   "at": "l3@0.72",
+   "dur": 0.55,
+   "to": 400,
+   "ease": "io"
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": [
+    "l3@0.72",
+    0.55
+   ]
+  },
+  {
+   "t": "cam",
+   "at": "l4",
+   "dur": 0.5,
+   "x": 470,
+   "y": 322,
+   "s": 1.25
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l4"
+  },
+  {
+   "t": "anim",
+   "id": "grease",
+   "prop": "op",
+   "at": "l4@0.3",
+   "dur": 0.4,
+   "to": 1
+  },
+  {
+   "t": "label",
+   "at": "l4@0.36",
+   "until": "l4.end",
+   "x": 290,
+   "y": 266,
+   "label": "चर्बी",
+   "small": "GREASE",
+   "side": "top",
+   "color": "ora"
+  },
+  {
+   "t": "focus",
+   "at": "l5@0.3",
+   "until": "l5.end",
+   "x": 290,
+   "y": 320,
+   "r": 104,
+   "color": "red",
+   "label": "गाय और सूअर की चर्बी?",
+   "small": "THE GREASED CARTRIDGE",
+   "side": "top"
+  },
+  {
+   "t": "stamp",
+   "at": "l6",
+   "until": "l6.end",
+   "text": "धर्म का सवाल",
+   "bigSize": 118,
+   "sub": "हिंदू और मुसलमान, दोनों सिपाहियों के लिए",
+   "mono": "BENGAL ARMY · 1857"
+  },
+  {
+   "t": "card",
+   "at": "l7",
+   "until": "l7.end",
+   "title": "1857 · आग कैसे फैली",
+   "rows": [
+    {
+     "icon": "n",
+     "n": "1",
+     "text": "मंगल पांडे, बैरकपुर",
+     "tag": "29 MAR",
+     "at": "l7@0.05"
+    },
+    {
+     "icon": "n",
+     "n": "2",
+     "text": "मेरठ → दिल्ली",
+     "tag": "10 MAY",
+     "at": "l7@0.56",
+     "win": true
+    }
+   ]
+  },
+  {
+   "t": "cam",
+   "at": "l8",
+   "dur": 0.5,
+   "x": 480,
+   "y": 322,
+   "s": 1.25
+  },
+  {
+   "t": "sparks",
+   "at": "l8@0.5",
+   "x": 560,
+   "y": 320,
+   "n": 34,
+   "spread": [
+    180,
+    360
+   ],
+   "speed": [
+    120,
+    320
+   ],
+   "life": 0.7
+  },
+  {
+   "t": "flash",
+   "at": "l8@0.52",
+   "x": 560,
+   "y": 320,
+   "r": 150,
+   "dur": 0.8
+  },
+  {
+   "t": "label",
+   "at": "l8@0.55",
+   "until": "l8.end",
+   "x": 560,
+   "y": 320,
+   "label": "चिंगारी",
+   "small": "THE SPARK",
+   "side": "top",
+   "color": "ora"
+  },
+  {
+   "t": "endcard",
+   "at": "l9",
+   "title": "पीछे से भरने वाली बंदूक",
+   "when": "शाम 7:30"
+  }
+ ],
+ "subLang": "en"
+}
