@@ -1,0 +1,600 @@
+{
+ "id": "ep10",
+ "ep": 10,
+ "total": 30,
+ "era": "1866",
+ "hook": {
+  "kicker": "पुरानी बंदूक में नामुमकिन…",
+  "title": "लेटकर फ़ायर?"
+ },
+ "cover": {
+  "kicker": "1866 · प्रशिया की चाल",
+  "title": "लेटकर फ़ायर?",
+  "pill": "सुई वाली बंदूक · Needle Gun"
+ },
+ "compactKicker": "1866 · EP 10",
+ "compact": "सुई वाली बंदूक",
+ "frameTag": "X-RAY · DREYSE NEEDLE GUN",
+ "frameTag2": "1866",
+ "cam0": {
+  "x": 470,
+  "y": 318,
+  "s": 1.22
+ },
+ "coverT": 0.62,
+ "svg": "ep10.svg",
+ "speed": 1.15,
+ "tail": 2.4,
+ "lines": [
+  {
+   "id": "l1",
+   "say": "पुरानी बंदूक को, लेटे-लेटे भरना, लगभग नामुमकिन था!",
+   "sub": "पुरानी बंदूक को {लेटे-लेटे} भरना लगभग {नामुमकिन} था!",
+   "sub_en": "Loading a musket {lying down} was almost {impossible}!"
+  },
+  {
+   "id": "l2",
+   "say": "गोली आगे से ठूँसनी पड़ती थी... यानी, दुश्मन के सामने, खड़े होकर।",
+   "sub": "गोली {आगे से} ठूँसनी पड़ती थी… यानी दुश्मन के सामने {खड़े होकर}।",
+   "sub_en": "The bullet went in {from the front}… so you reloaded {standing up}, facing the enemy."
+  },
+  {
+   "id": "l3",
+   "say": "फिर जर्मनी के, योहान ड्राइज़ ने, बंदूक को पीछे से खोल दिया।",
+   "sub": "फिर प्रशिया (जर्मनी) के {योहान ड्राइज़} ने बंदूक को {पीछे से} खोल दिया।",
+   "sub_en": "Then Prussia's {Johann Dreyse} opened the gun {from the back}."
+  },
+  {
+   "id": "l4",
+   "say": "बोल्ट पीछे, कारतूस अंदर, बोल्ट बंद... वो भी लेटे-लेटे!",
+   "sub": "बोल्ट पीछे, कारतूस अंदर, बोल्ट बंद… वो भी {लेटे-लेटे}!",
+   "sub_en": "Bolt back, cartridge in, bolt shut… all {while lying down}!"
+  },
+  {
+   "id": "l5",
+   "say": "ट्रिगर दबाते ही, एक लंबी सुई, बारूद को चीरकर, गोली के पीछे की टोपी पर वार करती है।",
+   "sub": "ट्रिगर दबाते ही एक {लंबी सुई} बारूद को चीरकर गोली के पीछे की {टोपी} पर वार करती है।",
+   "sub_en": "Pull the trigger: a {long needle} pierces the powder and strikes the {primer} behind the bullet."
+  },
+  {
+   "id": "l6",
+   "say": "इसीलिए नाम पड़ा, सुई वाली बंदूक... नीडल गन।",
+   "sub": "इसीलिए नाम पड़ा {सुई वाली बंदूक}… Needle Gun.",
+   "sub_en": "Hence the name: the {Needle Gun}."
+  },
+  {
+   "id": "l7",
+   "say": "अठारह सौ छियासठ की लड़ाई: ऑस्ट्रिया खड़े होकर, मिनट में दो गोलियाँ... प्रशिया लेटकर, पाँच तक!",
+   "sub": "1866 की लड़ाई: ऑस्ट्रिया खड़े होकर ~2 गोली/मिनट… प्रशिया लेटकर {5 तक}!",
+   "sub_en": "1866: Austria, standing, about 2 shots a minute… Prussia, lying down, {up to 5}!"
+  },
+  {
+   "id": "l8",
+   "say": "प्रशिया जीता, और जल्द ही, हर बड़ी फ़ौज ने, पीछे से भरने वाली बंदूक अपना ली।",
+   "sub": "प्रशिया जीता… और जल्द ही हर बड़ी फ़ौज ने {पीछे से भरने वाली} बंदूक अपना ली।",
+   "sub_en": "Prussia won… and soon every major army switched to {breech-loaders}."
+  },
+  {
+   "id": "l9",
+   "say": "पर कागज़ का कारतूस, पीछे से गैस लीक करता था... इलाज, पीतल का खोखा... कल शाम साढ़े सात बजे।",
+   "sub": "पर कागज़ का कारतूस पीछे से {गैस लीक} करता था… इलाज: {पीतल का खोखा}… कल शाम 7:30 बजे।",
+   "sub_en": "But the paper cartridge {leaked gas} out the back… the fix: {a brass case}… tomorrow, 7:30 PM."
+  }
+ ],
+ "actions": [
+  {
+   "t": "set",
+   "id": "cart",
+   "prop": "ty",
+   "v": -150
+  },
+  {
+   "t": "set",
+   "id": "cart",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "anim",
+   "id": "rod",
+   "prop": "ty",
+   "at": 0.12,
+   "dur": 0.22,
+   "to": 100,
+   "ease": "in"
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": 0.33999999999999997
+  },
+  {
+   "t": "anim",
+   "id": "rod",
+   "prop": "ty",
+   "at": 0.5,
+   "dur": 0.25,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "rod",
+   "prop": "ty",
+   "at": 0.8,
+   "dur": 0.22,
+   "to": 100,
+   "ease": "in"
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": 1.02
+  },
+  {
+   "t": "anim",
+   "id": "rod",
+   "prop": "ty",
+   "at": 1.1800000000000002,
+   "dur": 0.25,
+   "to": 0
+  },
+  {
+   "t": "qmark",
+   "at": 0.2,
+   "until": "l1.end",
+   "x": 655,
+   "y": 370,
+   "size": 86,
+   "ring": 104,
+   "rx": 655,
+   "ry": 416
+  },
+  {
+   "t": "label",
+   "at": "l1@0.15",
+   "until": "l1.end",
+   "x": 236,
+   "y": 150,
+   "label": "खड़े होकर ही",
+   "small": "STAND TO RELOAD",
+   "side": "top"
+  },
+  {
+   "t": "anim",
+   "id": "rod",
+   "prop": "ty",
+   "at": "l2@0.1",
+   "dur": 0.2,
+   "to": 100,
+   "ease": "in"
+  },
+  {
+   "t": "anim",
+   "id": "rod",
+   "prop": "ty",
+   "at": "l2@0.22",
+   "dur": 0.2,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "rod",
+   "prop": "ty",
+   "at": "l2@0.5",
+   "dur": 0.2,
+   "to": 100,
+   "ease": "in"
+  },
+  {
+   "t": "anim",
+   "id": "rod",
+   "prop": "ty",
+   "at": "l2@0.62",
+   "dur": 0.2,
+   "to": 0
+  },
+  {
+   "t": "focus",
+   "at": "l2@0.3",
+   "until": "l2.end",
+   "x": 240,
+   "y": 300,
+   "r": 150,
+   "color": "red",
+   "label": "निशाने पर!",
+   "small": "EXPOSED TO FIRE",
+   "side": "top"
+  },
+  {
+   "t": "travel",
+   "at": "l2@0.52",
+   "dur": 0.28,
+   "path": [
+    [
+     960,
+     250
+    ],
+    [
+     300,
+     240
+    ]
+   ],
+   "r": 7,
+   "ease": "lin"
+  },
+  {
+   "t": "travel",
+   "at": "l2@0.64",
+   "dur": 0.28,
+   "path": [
+    [
+     960,
+     330
+    ],
+    [
+     300,
+     330
+    ]
+   ],
+   "r": 7,
+   "ease": "lin"
+  },
+  {
+   "t": "travel",
+   "at": "l2@0.76",
+   "dur": 0.28,
+   "path": [
+    [
+     960,
+     190
+    ],
+    [
+     300,
+     196
+    ]
+   ],
+   "r": 7,
+   "ease": "lin"
+  },
+  {
+   "t": "cam",
+   "at": "l3",
+   "dur": 0.5,
+   "x": 1640,
+   "y": 320,
+   "s": 1.3
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l3"
+  },
+  {
+   "t": "label",
+   "at": "l3@0.3",
+   "until": "l3.end",
+   "x": 1500,
+   "y": 250,
+   "label": "बोल्ट",
+   "small": "BOLT",
+   "side": "top"
+  },
+  {
+   "t": "label",
+   "at": "l3@0.55",
+   "until": "l3.end",
+   "x": 1580,
+   "y": 350,
+   "label": "पीछे से खुलती है",
+   "small": "BREECH-LOADING",
+   "side": "bottom",
+   "color": "green"
+  },
+  {
+   "t": "anim",
+   "id": "bolt",
+   "prop": "tx",
+   "at": "l4@0.04",
+   "dur": 0.3,
+   "to": -130
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": "l4@0.04"
+  },
+  {
+   "t": "anim",
+   "id": "cart",
+   "prop": "op",
+   "at": "l4@0.3",
+   "dur": 0.08,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "cart",
+   "prop": "ty",
+   "at": "l4@0.3",
+   "dur": 0.28,
+   "to": 0,
+   "ease": "out"
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": [
+    "l4@0.3",
+    0.28
+   ]
+  },
+  {
+   "t": "label",
+   "at": "l4@0.42",
+   "until": "l4@0.72",
+   "x": 1640,
+   "y": 300,
+   "label": "कागज़ का कारतूस",
+   "small": "PAPER CARTRIDGE",
+   "side": "top",
+   "color": "ora"
+  },
+  {
+   "t": "anim",
+   "id": "bolt",
+   "prop": "tx",
+   "at": "l4@0.6",
+   "dur": 0.25,
+   "to": 0
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": [
+    "l4@0.6",
+    0.25
+   ]
+  },
+  {
+   "t": "cam",
+   "at": "l4@0.78",
+   "dur": 0.35,
+   "x": 640,
+   "y": 400,
+   "s": 1.3
+  },
+  {
+   "t": "label",
+   "at": "l4@0.84",
+   "until": "l4.end",
+   "x": 740,
+   "y": 420,
+   "label": "लेटे-लेटे ✓",
+   "small": "WHILE LYING DOWN",
+   "side": "top",
+   "color": "green"
+  },
+  {
+   "t": "cam",
+   "at": "l5",
+   "dur": 0.45,
+   "x": 1640,
+   "y": 320,
+   "s": 1.7
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l5"
+  },
+  {
+   "t": "label",
+   "at": "l5@0.12",
+   "until": "l5@0.6",
+   "x": 1505,
+   "y": 320,
+   "label": "सुई",
+   "small": "NEEDLE",
+   "side": "top"
+  },
+  {
+   "t": "hot",
+   "at": "l5@0.3",
+   "until": "l5@0.75",
+   "id": "needleLine"
+  },
+  {
+   "t": "anim",
+   "id": "needle",
+   "prop": "tx",
+   "at": "l5@0.4",
+   "dur": 0.2,
+   "to": 74,
+   "ease": "in"
+  },
+  {
+   "t": "focus",
+   "at": "l5@0.6",
+   "until": "l5@0.84",
+   "x": 1651,
+   "y": 320,
+   "r": 16,
+   "label": "टोपी",
+   "small": "PRIMER",
+   "side": "top"
+  },
+  {
+   "t": "flash",
+   "at": "l5@0.62",
+   "x": 1651,
+   "y": 320,
+   "r": 60,
+   "dur": 0.4
+  },
+  {
+   "t": "flash",
+   "at": "l5@0.7",
+   "x": 1612,
+   "y": 320,
+   "r": 110,
+   "dur": 0.5
+  },
+  {
+   "t": "cam",
+   "at": "l5@0.74",
+   "dur": 0.25,
+   "x": 1760,
+   "y": 320,
+   "s": 1.0
+  },
+  {
+   "t": "muzzle",
+   "at": "l5@0.86",
+   "x": 2060,
+   "y": 320,
+   "size": 1.1
+  },
+  {
+   "t": "anim",
+   "id": "needle",
+   "prop": "tx",
+   "at": "l6",
+   "dur": 0.2,
+   "to": 0
+  },
+  {
+   "t": "stamp",
+   "at": "l6",
+   "until": "l6.end",
+   "text": "सुई वाली बंदूक",
+   "bigSize": 120,
+   "sub": "नीडल गन · प्रशिया की फ़ौज",
+   "mono": "DREYSE · ADOPTED 1841"
+  },
+  {
+   "t": "card",
+   "at": "l7",
+   "until": "l7.end",
+   "title": "1866 · कोनिग्ग्रेट्ज़ की लड़ाई",
+   "rows": [
+    {
+     "icon": "x",
+     "text": "ऑस्ट्रिया · खड़े होकर",
+     "tag": "~2/MIN",
+     "at": "l7@0.3"
+    },
+    {
+     "icon": "ok",
+     "text": "प्रशिया · लेटकर",
+     "tag": "≈5/MIN",
+     "at": "l7@0.64",
+     "win": true
+    }
+   ]
+  },
+  {
+   "t": "cam",
+   "at": "l8",
+   "dur": 0.5,
+   "x": 480,
+   "y": 318,
+   "s": 1.15
+  },
+  {
+   "t": "anim",
+   "id": "stand",
+   "prop": "op",
+   "at": "l8@0.1",
+   "dur": 0.4,
+   "to": 0.3
+  },
+  {
+   "t": "anim",
+   "id": "rod",
+   "prop": "op",
+   "at": "l8@0.1",
+   "dur": 0.4,
+   "to": 0.3
+  },
+  {
+   "t": "label",
+   "at": "l8@0.2",
+   "until": "l8.end",
+   "x": 740,
+   "y": 420,
+   "label": "पीछे से भरने वाली",
+   "small": "BREECH-LOADER",
+   "side": "top",
+   "color": "green"
+  },
+  {
+   "t": "cam",
+   "at": "l9",
+   "dur": 0.5,
+   "x": 1590,
+   "y": 310,
+   "s": 1.45
+  },
+  {
+   "t": "sparks",
+   "at": "l9@0.12",
+   "x": 1574,
+   "y": 296,
+   "n": 16,
+   "spread": [
+    235,
+    305
+   ],
+   "speed": [
+    50,
+    130
+   ],
+   "life": 0.8,
+   "g": -150,
+   "w": 4
+  },
+  {
+   "t": "sparks",
+   "at": "l9@0.3",
+   "x": 1574,
+   "y": 296,
+   "n": 16,
+   "spread": [
+    235,
+    305
+   ],
+   "speed": [
+    50,
+    130
+   ],
+   "life": 0.8,
+   "g": -150,
+   "w": 4
+  },
+  {
+   "t": "flash",
+   "at": "l9@0.12",
+   "x": 1574,
+   "y": 296,
+   "r": 36,
+   "dur": 0.35
+  },
+  {
+   "t": "label",
+   "at": "l9@0.16",
+   "until": "l9@0.55",
+   "x": 1574,
+   "y": 296,
+   "label": "गैस लीक",
+   "small": "GAS LEAK",
+   "side": "top",
+   "color": "red"
+  },
+  {
+   "t": "endcard",
+   "at": "l9@0.55",
+   "title": "पीतल का खोखा"
+  }
+ ],
+ "subLang": "en"
+}

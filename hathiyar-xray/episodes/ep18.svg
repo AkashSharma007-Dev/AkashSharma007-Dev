@@ -1,0 +1,16 @@
+<g id="ep18">
+<path style="fill:none;stroke:#5cd6ff;stroke-width:16;stroke-linecap:round;stroke-linejoin:round;fill:none" d="M70,240 Q90,380 220,384 L300,384"/>
+<path id="mufA" class="p" style="fill:rgba(92,214,255,.10)" d="M300,356 L760,348 Q804,352 816,380 Q804,408 760,412 L300,404 Z"/>
+<ellipse class="pd" cx="816" cy="380" rx="8" ry="22"/>
+<g id="puffA"><circle style="fill:#9cb4ca;opacity:0.6" cx="872" cy="378" r="39"/><circle style="fill:#9cb4ca;opacity:0.6" cx="839" cy="390" r="27"/><circle style="fill:#9cb4ca;opacity:0.6" cx="905" cy="387" r="30"/><circle style="fill:#9cb4ca;opacity:0.6" cx="872" cy="354" r="27"/><circle style="fill:#9cb4ca;opacity:0.42" cx="960" cy="364" r="49.4"/><circle style="fill:#9cb4ca;opacity:0.42" cx="918.2" cy="379.2" r="34.2"/><circle style="fill:#9cb4ca;opacity:0.42" cx="1001.8" cy="375.4" r="38"/><circle style="fill:#9cb4ca;opacity:0.42" cx="960" cy="333.6" r="34.2"/></g>
+<text class="dimtxt" x="470" y="470" text-anchor="middle">MOTORCYCLE SILENCER · MUFFLER</text>
+<rect class="p" style="fill:rgba(92,214,255,.10)" x="1200" y="250" width="360" height="60" rx="6"/>
+<path class="p" style="fill:rgba(92,214,255,.06)" d="M1230,310 L1330,310 L1318,430 Q1314,446 1296,446 L1250,446 Q1232,444 1236,426 Z"/>
+<path class="pd" d="M1330,310 Q1334,348 1364,350 L1384,350 Q1394,340 1394,310"/>
+<rect class="p" style="fill:rgba(92,214,255,.07)" x="1560" y="248" width="400" height="64" rx="14"/>
+<g id="bafB"><path style="fill:none;stroke:#ffc65a;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;fill:none" d="M1600,254 Q1630,268 1634,280 M1600,306 Q1630,292 1634,280"/><path style="fill:none;stroke:#ffc65a;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;fill:none" d="M1656,254 Q1686,268 1690,280 M1656,306 Q1686,292 1690,280"/><path style="fill:none;stroke:#ffc65a;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;fill:none" d="M1712,254 Q1742,268 1746,280 M1712,306 Q1742,292 1746,280"/><path style="fill:none;stroke:#ffc65a;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;fill:none" d="M1768,254 Q1798,268 1802,280 M1768,306 Q1798,292 1802,280"/><path style="fill:none;stroke:#ffc65a;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;fill:none" d="M1824,254 Q1854,268 1858,280 M1824,306 Q1854,292 1858,280"/><path style="fill:none;stroke:#ffc65a;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;fill:none" d="M1880,254 Q1910,268 1914,280 M1880,306 Q1910,292 1914,280"/><path style="fill:none;stroke:#ffc65a;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;fill:none" d="M1936,254 Q1966,268 1970,280 M1936,306 Q1966,292 1970,280"/></g>
+<line class="pf" x1="1560" y1="280" x2="1960" y2="280"/>
+<g id="ballC"><circle style="fill:#ff5a4f;opacity:.55;stroke:#ffb0a8;stroke-width:3" cx="2600" cy="290" r="110"/><path style="fill:#ff5a4f" d="M2592,400 L2600,412 L2608,400 Z"/><path style="fill:none;stroke:#ffb0a8;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;fill:none" d="M2600,412 Q2590,450 2604,490"/></g>
+<line class="dimline" x1="3000" y1="380" x2="3900" y2="380"/>
+<g id="bulD"><path class="lead" d="M3030,300 Q3096,276 3140,300 Q3096,324 3030,300 Z"/><path style="fill:none;stroke:#ffb31f;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;fill:none;stroke-dasharray:14 9" d="M3140,300 L2900,170 M3140,300 L2900,430"/></g>
+</g>

@@ -1,0 +1,901 @@
+{
+ "id": "ep12",
+ "ep": 12,
+ "total": 30,
+ "era": "1860",
+ "hook": {
+  "kicker": "काउबॉय फ़िल्मों वाली राइफ़ल",
+  "title": "लीवर क्यों खींचते थे?"
+ },
+ "cover": {
+  "kicker": "काउबॉय फ़िल्मों वाली राइफ़ल",
+  "title": "लीवर का राज़?",
+  "pill": "लीवर-एक्शन · Henry Rifle"
+ },
+ "compactKicker": "1860 · EP 12",
+ "compact": "लीवर-एक्शन राइफ़ल",
+ "frameTag": "X-RAY · HENRY LEVER-ACTION",
+ "frameTag2": "1860",
+ "cam0": {
+  "x": 360,
+  "y": 340,
+  "s": 1.6
+ },
+ "coverT": 0.45,
+ "svg": "ep12.svg",
+ "speed": 1.15,
+ "tail": 2.4,
+ "lines": [
+  {
+   "id": "l1",
+   "say": "काउबॉय फ़िल्मों में, हर गोली के बाद, ये लीवर क्यों खींचा जाता है?",
+   "sub": "काउबॉय फ़िल्मों में हर गोली के बाद ये {लीवर} क्यों खींचा जाता है?",
+   "sub_en": "In cowboy films, why do they yank {this lever} after every shot?"
+  },
+  {
+   "id": "l2",
+   "say": "ये है हेनरी राइफ़ल... अठारह सौ साठ में, बेंजामिन हेनरी का पेटेंट।",
+   "sub": "ये है {Henry राइफ़ल}… 1860 में {बेंजामिन हेनरी} का पेटेंट।",
+   "sub_en": "Meet the {Henry rifle}… patented by {Benjamin Henry} in 1860."
+  },
+  {
+   "id": "l3",
+   "say": "नली के नीचे एक लंबी ट्यूब... इसमें पंद्रह कारतूस, एक के पीछे एक।",
+   "sub": "नली के नीचे एक लंबी {ट्यूब}… इसमें {15 कारतूस}, एक के पीछे एक।",
+   "sub_en": "Under the barrel sits a long {tube}… holding {15 cartridges}, nose to tail."
+  },
+  {
+   "id": "l4",
+   "say": "और एक स्प्रिंग, इन्हें लगातार, पीछे की तरफ़ धकेलती है।",
+   "sub": "और एक {स्प्रिंग} इन्हें लगातार पीछे की तरफ़ धकेलती है।",
+   "sub_en": "A {spring} keeps pushing them toward the back."
+  },
+  {
+   "id": "l5",
+   "say": "लीवर नीचे: खाली खोखा बाहर, और अगला कारतूस ऊपर।",
+   "sub": "लीवर नीचे: {खाली खोखा बाहर}, और अगला कारतूस {ऊपर}।",
+   "sub_en": "Lever down: {out goes the empty case}, the next round {lifts up}."
+  },
+  {
+   "id": "l6",
+   "say": "लीवर ऊपर: कारतूस नली में, हथौड़ा तैयार... फ़ायर!",
+   "sub": "लीवर ऊपर: कारतूस नली में, {हथौड़ा तैयार}… {फ़ायर!}",
+   "sub_en": "Lever up: round chambered, {hammer cocked}… {fire!}"
+  },
+  {
+   "id": "l7",
+   "say": "अमेरिकी गृहयुद्ध में दुश्मन कहते थे: इसे इतवार को भरो, और हफ़्ते भर चलाओ!",
+   "sub": "अमेरिकी गृहयुद्ध में दुश्मन कहते थे: इसे {इतवार को भरो, हफ़्ते भर चलाओ}!",
+   "sub_en": "In the US Civil War, enemies joked: {load it on Sunday, shoot it all week}!"
+  },
+  {
+   "id": "l8",
+   "say": "एक बार भरने पर, पुरानी राइफ़ल में एक गोली... हेनरी में, सोलह!",
+   "sub": "एक बार भरने पर: पुरानी राइफ़ल {1 गोली}… Henry {16}!",
+   "sub_en": "One loading: an old rifle, {1 shot}… the Henry, {16}!"
+  },
+  {
+   "id": "l9",
+   "say": "पर हर गोली पर, हाथ चलाना पड़ता था... फिर एक डॉक्टर ने, गोलियाँ बरसा दीं! कल शाम साढ़े सात बजे।",
+   "sub": "पर हर गोली पर हाथ चलाना पड़ता था… फिर एक {डॉक्टर} ने {गोलियाँ बरसा दीं}! कल शाम 7:30 बजे।",
+   "sub_en": "Still, every shot took a pull… then {a doctor} made bullets {pour out}! Tomorrow, 7:30 PM."
+  }
+ ],
+ "actions": [
+  {
+   "t": "set",
+   "id": "ejA",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "ejA",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    360,
+    296
+   ]
+  },
+  {
+   "t": "set",
+   "id": "leverA",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    406,
+    380
+   ]
+  },
+  {
+   "t": "set",
+   "id": "hamA",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    310,
+    304
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "leverA",
+   "prop": "rot",
+   "at": 0.15,
+   "dur": 0.2,
+   "to": -48
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": 0.15
+  },
+  {
+   "t": "anim",
+   "id": "hamA",
+   "prop": "rot",
+   "at": 0.18,
+   "dur": 0.16,
+   "to": -28
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "tx",
+   "at": 0.26,
+   "dur": 0.01,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "ty",
+   "at": 0.26,
+   "dur": 0.01,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "rot",
+   "at": 0.26,
+   "dur": 0.01,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "op",
+   "at": 0.28,
+   "dur": 0.01,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "ty",
+   "at": 0.29,
+   "dur": 0.42,
+   "to": -170,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "tx",
+   "at": 0.29,
+   "dur": 0.42,
+   "to": -70
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "rot",
+   "at": 0.29,
+   "dur": 0.42,
+   "to": -220
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "op",
+   "at": 0.62,
+   "dur": 0.12,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "leverA",
+   "prop": "rot",
+   "at": 0.51,
+   "dur": 0.18,
+   "to": 0
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": 0.53
+  },
+  {
+   "t": "cam",
+   "at": 0.85,
+   "dur": 0.35,
+   "x": 520,
+   "y": 330,
+   "s": 0.98
+  },
+  {
+   "t": "anim",
+   "id": "hamA",
+   "prop": "rot",
+   "at": 1.22,
+   "dur": 0.06,
+   "to": 0
+  },
+  {
+   "t": "muzzle",
+   "at": 1.25,
+   "x": 920,
+   "y": 310,
+   "size": 0.85
+  },
+  {
+   "t": "anim",
+   "id": "leverA",
+   "prop": "rot",
+   "at": 1.75,
+   "dur": 0.2,
+   "to": -48
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": 1.75
+  },
+  {
+   "t": "anim",
+   "id": "hamA",
+   "prop": "rot",
+   "at": 1.78,
+   "dur": 0.16,
+   "to": -28
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "tx",
+   "at": 1.86,
+   "dur": 0.01,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "ty",
+   "at": 1.86,
+   "dur": 0.01,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "rot",
+   "at": 1.86,
+   "dur": 0.01,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "op",
+   "at": 1.88,
+   "dur": 0.01,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "ty",
+   "at": 1.89,
+   "dur": 0.42,
+   "to": -170,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "tx",
+   "at": 1.89,
+   "dur": 0.42,
+   "to": -70
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "rot",
+   "at": 1.89,
+   "dur": 0.42,
+   "to": -220
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "op",
+   "at": 2.22,
+   "dur": 0.12,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "leverA",
+   "prop": "rot",
+   "at": 2.11,
+   "dur": 0.18,
+   "to": 0
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": 2.13
+  },
+  {
+   "t": "label",
+   "at": "l1@0.55",
+   "until": "l1.end",
+   "x": 330,
+   "y": 418,
+   "label": "ये लीवर?",
+   "small": "THE LEVER",
+   "side": "bottom",
+   "color": "ora"
+  },
+  {
+   "t": "anim",
+   "id": "txtA",
+   "prop": "op",
+   "at": "l1@0.4",
+   "dur": 0.15,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "txtA",
+   "prop": "op",
+   "at": "l1.end",
+   "dur": 0.3,
+   "to": 1
+  },
+  {
+   "t": "cam",
+   "at": "l2",
+   "dur": 0.5,
+   "x": 480,
+   "y": 330,
+   "s": 0.95
+  },
+  {
+   "t": "label",
+   "at": "l2@0.15",
+   "until": "l2.end",
+   "x": 360,
+   "y": 300,
+   "label": "हेनरी राइफ़ल",
+   "small": "HENRY · 1860",
+   "side": "top"
+  },
+  {
+   "t": "cam",
+   "at": "l3",
+   "dur": 0.5,
+   "x": 1630,
+   "y": 320,
+   "s": 1.0
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l3"
+  },
+  {
+   "t": "draw",
+   "at": "l3@0.05",
+   "ids": [
+    "tubeB"
+   ],
+   "dur": 0.5
+  },
+  {
+   "t": "label",
+   "at": "l3@0.12",
+   "until": "l3@0.55",
+   "x": 1630,
+   "y": 290,
+   "label": "ट्यूब मैगज़ीन",
+   "small": "TUBE MAGAZINE",
+   "side": "top"
+  },
+  {
+   "t": "label",
+   "at": "l3@0.55",
+   "until": "l3.end",
+   "x": 1600,
+   "y": 350,
+   "label": "15 कारतूस",
+   "small": "15 ROUNDS",
+   "side": "bottom",
+   "color": "ora"
+  },
+  {
+   "t": "hot",
+   "at": "l4@0.1",
+   "until": "l4.end",
+   "id": "sprB"
+  },
+  {
+   "t": "label",
+   "at": "l4@0.12",
+   "until": "l4.end",
+   "x": 2050,
+   "y": 320,
+   "label": "स्प्रिंग",
+   "small": "SPRING PUSHES BACK",
+   "side": "top"
+  },
+  {
+   "t": "travel",
+   "at": "l4@0.3",
+   "dur": 0.8,
+   "path": [
+    [
+     2060,
+     320
+    ],
+    [
+     1210,
+     320
+    ]
+   ],
+   "r": 9,
+   "ease": "io"
+  },
+  {
+   "t": "anim",
+   "id": "magB",
+   "prop": "tx",
+   "at": "l4@0.4",
+   "dur": 0.18,
+   "to": -14
+  },
+  {
+   "t": "anim",
+   "id": "magB",
+   "prop": "tx",
+   "at": "l4@0.62",
+   "dur": 0.2,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "follB",
+   "prop": "tx",
+   "at": "l4@0.4",
+   "dur": 0.18,
+   "to": -14
+  },
+  {
+   "t": "anim",
+   "id": "follB",
+   "prop": "tx",
+   "at": "l4@0.62",
+   "dur": 0.2,
+   "to": 0
+  },
+  {
+   "t": "cam",
+   "at": "l5",
+   "dur": 0.5,
+   "x": 2640,
+   "y": 335,
+   "s": 1.25
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l5"
+  },
+  {
+   "t": "set",
+   "id": "levC",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    2740,
+    440
+   ]
+  },
+  {
+   "t": "set",
+   "id": "hamC",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    2410,
+    240
+   ]
+  },
+  {
+   "t": "set",
+   "id": "spentC",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    2666,
+    290
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "levC",
+   "prop": "rot",
+   "at": "l5@0.05",
+   "dur": 0.3,
+   "to": -34
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": "l5@0.05"
+  },
+  {
+   "t": "anim",
+   "id": "boltC",
+   "prop": "tx",
+   "at": "l5@0.08",
+   "dur": 0.3,
+   "to": -110
+  },
+  {
+   "t": "anim",
+   "id": "spentC",
+   "prop": "tx",
+   "at": "l5@0.08",
+   "dur": 0.3,
+   "to": -110
+  },
+  {
+   "t": "anim",
+   "id": "hamC",
+   "prop": "rot",
+   "at": "l5@0.12",
+   "dur": 0.25,
+   "to": -35
+  },
+  {
+   "t": "anim",
+   "id": "spentC",
+   "prop": "ty",
+   "at": "l5@0.4",
+   "dur": 0.4,
+   "to": -230,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "spentC",
+   "prop": "rot",
+   "at": "l5@0.4",
+   "dur": 0.4,
+   "to": -150
+  },
+  {
+   "t": "anim",
+   "id": "spentC",
+   "prop": "op",
+   "at": "l5@0.62",
+   "dur": 0.15,
+   "to": 0
+  },
+  {
+   "t": "label",
+   "at": "l5@0.38",
+   "until": "l5@0.78",
+   "x": 2520,
+   "y": 240,
+   "label": "खोखा बाहर",
+   "small": "EMPTY CASE OUT",
+   "side": "top",
+   "color": "red"
+  },
+  {
+   "t": "anim",
+   "id": "carC",
+   "prop": "ty",
+   "at": "l5@0.5",
+   "dur": 0.3,
+   "to": -52
+  },
+  {
+   "t": "anim",
+   "id": "rndC",
+   "prop": "ty",
+   "at": "l5@0.5",
+   "dur": 0.3,
+   "to": -52
+  },
+  {
+   "t": "label",
+   "at": "l5@0.62",
+   "until": "l5.end",
+   "x": 2650,
+   "y": 300,
+   "label": "अगला कारतूस ऊपर",
+   "small": "NEXT ROUND UP",
+   "side": "bottom",
+   "color": "green"
+  },
+  {
+   "t": "anim",
+   "id": "levC",
+   "prop": "rot",
+   "at": "l6@0.05",
+   "dur": 0.3,
+   "to": 0
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": "l6@0.05"
+  },
+  {
+   "t": "anim",
+   "id": "boltC",
+   "prop": "tx",
+   "at": "l6@0.08",
+   "dur": 0.3,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "rndC",
+   "prop": "tx",
+   "at": "l6@0.08",
+   "dur": 0.3,
+   "to": 32
+  },
+  {
+   "t": "anim",
+   "id": "carC",
+   "prop": "ty",
+   "at": "l6@0.42",
+   "dur": 0.2,
+   "to": 0
+  },
+  {
+   "t": "label",
+   "at": "l6@0.3",
+   "until": "l6@0.68",
+   "x": 2404,
+   "y": 196,
+   "label": "हथौड़ा तैयार",
+   "small": "HAMMER COCKED",
+   "side": "top",
+   "color": "ora"
+  },
+  {
+   "t": "anim",
+   "id": "hamC",
+   "prop": "rot",
+   "at": "l6@0.72",
+   "dur": 0.06,
+   "to": 0
+  },
+  {
+   "t": "flash",
+   "at": "l6@0.73",
+   "x": 2690,
+   "y": 290,
+   "r": 50,
+   "dur": 0.3
+  },
+  {
+   "t": "muzzle",
+   "at": "l6@0.75",
+   "x": 3000,
+   "y": 290,
+   "size": 1.0
+  },
+  {
+   "t": "stamp",
+   "at": "l7",
+   "until": "l7.end",
+   "text": "इतवार को भरो…",
+   "bigSize": 120,
+   "sub": "…और हफ़्ते भर चलाओ! · दुश्मन का मज़ाक़",
+   "mono": "US CIVIL WAR · 1861–65"
+  },
+  {
+   "t": "card",
+   "at": "l8",
+   "until": "l8.end",
+   "title": "एक बार भरने पर",
+   "rows": [
+    {
+     "icon": "x",
+     "text": "पुरानी राइफ़ल",
+     "tag": "1 SHOT",
+     "at": "l8@0.15"
+    },
+    {
+     "icon": "ok",
+     "text": "हेनरी राइफ़ल",
+     "tag": "16 SHOTS",
+     "at": "l8@0.55",
+     "win": true
+    }
+   ]
+  },
+  {
+   "t": "cam",
+   "at": "l9",
+   "dur": 0.5,
+   "x": 480,
+   "y": 330,
+   "s": 0.95
+  },
+  {
+   "t": "anim",
+   "id": "leverA",
+   "prop": "rot",
+   "at": [
+    "l9",
+    0.15
+   ],
+   "dur": 0.2,
+   "to": -48
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": [
+    "l9",
+    0.15
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "hamA",
+   "prop": "rot",
+   "at": [
+    "l9",
+    0.18
+   ],
+   "dur": 0.16,
+   "to": -28
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "tx",
+   "at": [
+    "l9",
+    0.26
+   ],
+   "dur": 0.01,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "ty",
+   "at": [
+    "l9",
+    0.26
+   ],
+   "dur": 0.01,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "rot",
+   "at": [
+    "l9",
+    0.26
+   ],
+   "dur": 0.01,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "op",
+   "at": [
+    "l9",
+    0.28
+   ],
+   "dur": 0.01,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "ty",
+   "at": [
+    "l9",
+    0.29
+   ],
+   "dur": 0.42,
+   "to": -170,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "tx",
+   "at": [
+    "l9",
+    0.29
+   ],
+   "dur": 0.42,
+   "to": -70
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "rot",
+   "at": [
+    "l9",
+    0.29
+   ],
+   "dur": 0.42,
+   "to": -220
+  },
+  {
+   "t": "anim",
+   "id": "ejA",
+   "prop": "op",
+   "at": [
+    "l9",
+    0.62
+   ],
+   "dur": 0.12,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "leverA",
+   "prop": "rot",
+   "at": [
+    "l9",
+    0.51
+   ],
+   "dur": 0.18,
+   "to": 0
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": [
+    "l9",
+    0.53
+   ]
+  },
+  {
+   "t": "label",
+   "at": "l9@0.05",
+   "until": "l9@0.45",
+   "x": 330,
+   "y": 418,
+   "label": "हर गोली = एक बार लीवर",
+   "small": "ONE PULL PER SHOT",
+   "side": "bottom"
+  },
+  {
+   "t": "endcard",
+   "at": "l9@0.45",
+   "title": "घूमती नलियों वाली गन"
+  }
+ ],
+ "subLang": "en"
+}

@@ -1,0 +1,574 @@
+{
+ "id": "ep19",
+ "ep": 19,
+ "total": 30,
+ "era": "1921",
+ "hook": {
+  "kicker": "BGMI वाली टॉमी गन",
+  "title": "100 साल पुरानी?"
+ },
+ "cover": {
+  "kicker": "BGMI वाली टॉमी गन",
+  "title": "100 साल पुरानी?",
+  "pill": "Thompson · .45 ACP"
+ },
+ "compactKicker": "1921 · EP 19",
+ "compact": "टॉमी गन",
+ "frameTag": "X-RAY · THOMPSON SMG",
+ "frameTag2": "1921",
+ "cam0": {
+  "x": 440,
+  "y": 350,
+  "s": 1.12
+ },
+ "coverT": 0.62,
+ "svg": "ep19.svg",
+ "speed": 1.15,
+ "tail": 2.4,
+ "lines": [
+  {
+   "id": "l1",
+   "say": "बीजीएमआई में टॉमी गन चलाई है? असली टॉमी गन, सौ साल से भी पुरानी है!",
+   "sub": "{BGMI} में {टॉमी गन} चलाई है? असली गन {100 साल} से भी पुरानी है!",
+   "sub_en": "Used the {Tommy Gun} in {BGMI}? The real one is {over 100 years} old!"
+  },
+  {
+   "id": "l2",
+   "say": "अमेरिकी फ़ौजी अफ़सर, जॉन थॉम्पसन का सपना: खाइयों के लिए, हाथ वाली मशीनगन।",
+   "sub": "अमेरिकी फ़ौजी अफ़सर {जॉन थॉम्पसन} का सपना: खाइयों के लिए {हाथ वाली मशीनगन}।",
+   "sub_en": "US Army officer {John Thompson's} dream: a {hand-held machine gun} for the trenches."
+  },
+  {
+   "id": "l3",
+   "say": "नाम रखा, खाई की झाड़ू... यानी, खाइयाँ साफ़ करने वाली।",
+   "sub": "नाम रखा {खाई की झाड़ू}… यानी खाइयाँ साफ़ करने वाली।",
+   "sub_en": "He called it the {trench broom}… made to sweep trenches."
+  },
+  {
+   "id": "l4",
+   "say": "पर गन तैयार होने से पहले ही, जंग ख़त्म!",
+   "sub": "पर गन तैयार होने से पहले ही {जंग ख़त्म}!",
+   "sub_en": "But the war {ended} before the gun was ready!"
+  },
+  {
+   "id": "l5",
+   "say": "गोली पिस्तौल वाली, पैंतालीस बोर... इसीलिए नाम, सबमशीन गन।",
+   "sub": "गोली {पिस्तौल वाली}, {.45 ACP}… इसीलिए नाम {सबमशीन गन}।",
+   "sub_en": "It fired {pistol rounds}, {.45 ACP}… hence the name {submachine gun}."
+  },
+  {
+   "id": "l6",
+   "say": "पचास गोलियों का गोल ड्रम... और मिनट में, छह सौ से ज़्यादा!",
+   "sub": "{50 गोलियों} का गोल ड्रम… और मिनट में {600 से ज़्यादा}!",
+   "sub_en": "A round {50-shot drum}… and {600+ rounds a minute}!"
+  },
+  {
+   "id": "l7",
+   "say": "फ़ौजों ने पहले, इसे भाव नहीं दिया... पर शिकागो के गैंगस्टरों को, ये बहुत भाई।",
+   "sub": "फ़ौजों ने पहले {भाव नहीं दिया}… पर {शिकागो के गैंगस्टरों} को ये बहुत भाई।",
+   "sub_en": "Armies {ignored it} at first… but {Chicago gangsters} loved it."
+  },
+  {
+   "id": "l8",
+   "say": "तेज़ खट-खट की आवाज़ से, नाम पड़ा: शिकागो टाइपराइटर!",
+   "sub": "तेज़ {खट-खट} की आवाज़ से नाम पड़ा: {शिकागो टाइपराइटर}!",
+   "sub_en": "Its rapid {clatter} earned a nickname: the {Chicago Typewriter}!"
+  },
+  {
+   "id": "l9",
+   "say": "पर असली क्रांति, अभी बाकी थी... एके-सैंतालीस की दादी! कल शाम साढ़े सात बजे।",
+   "sub": "पर असली क्रांति अभी बाकी थी… {AK-47 की दादी}! कल शाम 7:30 बजे।",
+   "sub_en": "But the real revolution was still to come… the {AK-47's grandmother}! Tomorrow, 7:30 PM."
+  }
+ ],
+ "actions": [
+  {
+   "t": "set",
+   "id": "drumA",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    470,
+    392
+   ]
+  },
+  {
+   "t": "set",
+   "id": "spiralD",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    3400,
+    330
+   ]
+  },
+  {
+   "t": "muzzle",
+   "at": 0.1,
+   "x": 814,
+   "y": 300,
+   "size": 0.6
+  },
+  {
+   "t": "muzzle",
+   "at": 0.21,
+   "x": 814,
+   "y": 300,
+   "size": 0.6
+  },
+  {
+   "t": "muzzle",
+   "at": 0.32,
+   "x": 814,
+   "y": 300,
+   "size": 0.6
+  },
+  {
+   "t": "muzzle",
+   "at": 0.43,
+   "x": 814,
+   "y": 300,
+   "size": 0.6
+  },
+  {
+   "t": "muzzle",
+   "at": 0.54,
+   "x": 814,
+   "y": 300,
+   "size": 0.6
+  },
+  {
+   "t": "muzzle",
+   "at": 0.65,
+   "x": 814,
+   "y": 300,
+   "size": 0.6
+  },
+  {
+   "t": "muzzle",
+   "at": 0.76,
+   "x": 814,
+   "y": 300,
+   "size": 0.6
+  },
+  {
+   "t": "anim",
+   "id": "drumA",
+   "prop": "rot",
+   "at": 0.1,
+   "dur": 0.8,
+   "to": 140,
+   "ease": "lin"
+  },
+  {
+   "t": "label",
+   "at": "l1@0.12",
+   "until": "l1@0.5",
+   "x": 470,
+   "y": 454,
+   "label": "BGMI वाली?",
+   "small": "THE GAME GUN",
+   "side": "bottom",
+   "color": "ora"
+  },
+  {
+   "t": "label",
+   "at": "l1@0.55",
+   "until": "l1.end",
+   "x": 380,
+   "y": 276,
+   "label": "100+ साल",
+   "small": "REAL ONE · 1921",
+   "side": "top",
+   "color": "green"
+  },
+  {
+   "t": "label",
+   "at": "l2@0.1",
+   "until": "l2@0.55",
+   "x": 380,
+   "y": 276,
+   "label": "जॉन टी. थॉम्पसन",
+   "small": "US ARMY OFFICER",
+   "side": "top"
+  },
+  {
+   "t": "label",
+   "at": "l2@0.55",
+   "until": "l2.end",
+   "x": 314,
+   "y": 444,
+   "label": "हाथ वाली मशीनगन",
+   "small": "ONE-MAN MACHINE GUN",
+   "side": "bottom",
+   "color": "ora"
+  },
+  {
+   "t": "cam",
+   "at": "l3",
+   "dur": 0.45,
+   "x": 1680,
+   "y": 380,
+   "s": 1.15
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l3"
+  },
+  {
+   "t": "travel",
+   "at": [
+    "l3",
+    0.08
+   ],
+   "dur": 0.7,
+   "path": [
+    [
+     1300,
+     300
+    ],
+    [
+     1500,
+     360
+    ],
+    [
+     1650,
+     440
+    ],
+    [
+     1800,
+     360
+    ],
+    [
+     2050,
+     300
+    ]
+   ],
+   "r": 9,
+   "ease": "io"
+  },
+  {
+   "t": "travel",
+   "at": [
+    "l3",
+    0.14
+   ],
+   "dur": 0.7,
+   "path": [
+    [
+     1300,
+     300
+    ],
+    [
+     1500,
+     360
+    ],
+    [
+     1650,
+     440
+    ],
+    [
+     1800,
+     360
+    ],
+    [
+     2050,
+     300
+    ]
+   ],
+   "r": 9,
+   "ease": "io"
+  },
+  {
+   "t": "travel",
+   "at": [
+    "l3",
+    0.2
+   ],
+   "dur": 0.7,
+   "path": [
+    [
+     1300,
+     300
+    ],
+    [
+     1500,
+     360
+    ],
+    [
+     1650,
+     440
+    ],
+    [
+     1800,
+     360
+    ],
+    [
+     2050,
+     300
+    ]
+   ],
+   "r": 9,
+   "ease": "io"
+  },
+  {
+   "t": "stamp",
+   "at": "l3@0.38",
+   "until": "l3.end",
+   "text": "खाई की झाड़ू",
+   "bigSize": 130,
+   "sub": "खाइयाँ साफ़ करने वाली",
+   "mono": "TRENCH BROOM"
+  },
+  {
+   "t": "card",
+   "at": "l4",
+   "until": "l4.end",
+   "title": "जंग बनाम गन",
+   "rows": [
+    {
+     "icon": "x",
+     "text": "पहला विश्वयुद्ध ख़त्म",
+     "tag": "11 NOV 1918",
+     "at": "l4@0.15"
+    },
+    {
+     "icon": "ok",
+     "text": "थॉम्पसन बाज़ार में",
+     "tag": "M1921",
+     "at": "l4@0.55",
+     "win": true
+    }
+   ]
+  },
+  {
+   "t": "cam",
+   "at": "l5",
+   "dur": 0.45,
+   "x": 2625,
+   "y": 340,
+   "s": 1.8
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l5"
+  },
+  {
+   "t": "label",
+   "at": "l5@0.08",
+   "until": "l5.end",
+   "x": 2595,
+   "y": 280,
+   "label": "पिस्तौल वाली",
+   "small": "PISTOL ROUND",
+   "side": "top",
+   "color": "ora"
+  },
+  {
+   "t": "label",
+   "at": "l5@0.35",
+   "until": "l5.end",
+   "x": 2640,
+   "y": 400,
+   "label": "राइफ़ल वाली",
+   "small": "RIFLE ROUND",
+   "side": "bottom"
+  },
+  {
+   "t": "label",
+   "at": "l5@0.62",
+   "until": "l5.end",
+   "x": 2560,
+   "y": 340,
+   "label": "सबमशीन गन",
+   "small": "SUB-MACHINE GUN",
+   "side": "left",
+   "color": "green"
+  },
+  {
+   "t": "cam",
+   "at": "l6",
+   "dur": 0.45,
+   "x": 3400,
+   "y": 330,
+   "s": 1.15
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l6"
+  },
+  {
+   "t": "anim",
+   "id": "spiralD",
+   "prop": "rot",
+   "at": "l6",
+   "dur": 2.2,
+   "to": 240,
+   "ease": "io"
+  },
+  {
+   "t": "spinring",
+   "at": "l6",
+   "until": "l6@0.5",
+   "x": 3400,
+   "y": 330,
+   "r": 182,
+   "color": "#ffb31f",
+   "dash": "14 10",
+   "speed": 160
+  },
+  {
+   "t": "label",
+   "at": "l6@0.1",
+   "until": "l6@0.5",
+   "x": 3400,
+   "y": 165,
+   "label": "50 गोलियाँ",
+   "small": "50-ROUND DRUM",
+   "side": "top",
+   "color": "ora"
+  },
+  {
+   "t": "stamp",
+   "at": "l6@0.5",
+   "until": "l6.end",
+   "text": "600+",
+   "bigSize": 170,
+   "sub": "गोलियाँ हर मिनट",
+   "mono": "THOMPSON · RATE OF FIRE"
+  },
+  {
+   "t": "cam",
+   "at": "l7",
+   "dur": 0.45,
+   "x": 4550,
+   "y": 340,
+   "s": 1.05
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l7"
+  },
+  {
+   "t": "label",
+   "at": "l7@0.15",
+   "until": "l7@0.55",
+   "x": 4550,
+   "y": 400,
+   "label": "फ़ौजें: पहले बेरुख़ी",
+   "small": "SLOW MILITARY SALES",
+   "side": "top"
+  },
+  {
+   "t": "label",
+   "at": "l7@0.55",
+   "until": "l7.end",
+   "x": 4550,
+   "y": 300,
+   "label": "शिकागो · 1920 का दशक",
+   "small": "PROHIBITION-ERA GANGS",
+   "side": "top",
+   "color": "red"
+  },
+  {
+   "t": "cam",
+   "at": "l8",
+   "dur": 0.4,
+   "x": 440,
+   "y": 350,
+   "s": 1.12
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": [
+    "l8",
+    0.05
+   ]
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": [
+    "l8",
+    0.08
+   ]
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": [
+    "l8",
+    0.11
+   ]
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": [
+    "l8",
+    0.14
+   ]
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": [
+    "l8",
+    0.17
+   ]
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": [
+    "l8",
+    0.2
+   ]
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": [
+    "l8",
+    0.23
+   ]
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": [
+    "l8",
+    0.26
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "drumA",
+   "prop": "rot",
+   "at": "l8",
+   "dur": 0.6,
+   "to": 300,
+   "ease": "lin"
+  },
+  {
+   "t": "stamp",
+   "at": "l8@0.4",
+   "until": "l8.end",
+   "text": "शिकागो टाइपराइटर",
+   "bigSize": 100,
+   "sub": "तेज़ खट-खट वाली आवाज़",
+   "mono": "CHICAGO TYPEWRITER"
+  },
+  {
+   "t": "endcard",
+   "at": "l9@0.42",
+   "title": "AK-47 की दादी"
+  }
+ ],
+ "subLang": "en"
+}

@@ -1,0 +1,918 @@
+{
+ "id": "ep16",
+ "ep": 16,
+ "total": 30,
+ "era": "1895",
+ "hook": {
+  "kicker": "पुलिस वाली थ्री-नॉट-थ्री",
+  "title": "1895 की राइफ़ल?"
+ },
+ "cover": {
+  "kicker": "पुलिस वाली थ्री-नॉट-थ्री",
+  "title": "1895 की राइफ़ल?",
+  "pill": ".303 Lee-Enfield · ली-एनफ़ील्ड"
+ },
+ "compactKicker": "1895 · EP 16",
+ "compact": ".303 ली-एनफ़ील्ड",
+ "frameTag": "X-RAY · .303 LEE-ENFIELD",
+ "frameTag2": "1895",
+ "cam0": {
+  "x": 480,
+  "y": 350,
+  "s": 1.05
+ },
+ "coverT": 1.3,
+ "svg": "ep16.svg",
+ "speed": 1.15,
+ "tail": 2.4,
+ "lines": [
+  {
+   "id": "l1",
+   "say": "पुलिस वाली थ्री-नॉट-थ्री... ये डिज़ाइन, सवा सौ साल से भी पुराना है!",
+   "sub": "पुलिस वाली {थ्री-नॉट-थ्री}… ये डिज़ाइन {सवा सौ साल} से भी पुराना है!",
+   "sub_en": "The police {.303}… its design is {over 125 years} old!"
+  },
+  {
+   "id": "l2",
+   "say": "नाम में ही राज़ है: जेम्स ली का बोल्ट... और एनफ़ील्ड फ़ैक्ट्री की, नली की धारियाँ।",
+   "sub": "नाम में ही राज़: {जेम्स ली} का बोल्ट… और {एनफ़ील्ड} फ़ैक्ट्री की धारियाँ।",
+   "sub_en": "The name says it all: {James Lee's} bolt… and {Enfield} factory rifling."
+  },
+  {
+   "id": "l3",
+   "say": "बोल्ट ऊपर, पीछे: खाली खोखा बाहर... आगे, नीचे: नई गोली अंदर।",
+   "sub": "बोल्ट {ऊपर, पीछे}: खोखा बाहर… {आगे, नीचे}: नई गोली अंदर।",
+   "sub_en": "Bolt {up and back}: case out… {forward and down}: new round in."
+  },
+  {
+   "id": "l4",
+   "say": "मैगज़ीन में दस गोलियाँ... और पाँच-पाँच की पट्टी से, फटाफट भराई।",
+   "sub": "मैगज़ीन में {10 गोलियाँ}… और {5-5 की पट्टी} से फटाफट भराई।",
+   "sub_en": "A {10-round} magazine… reloaded fast with {5-round chargers}."
+  },
+  {
+   "id": "l5",
+   "say": "अंग्रेज़ी फ़ौज का टेस्ट: एक मिनट में, पंद्रह गोलियाँ, तीन सौ गज़ दूर निशाने पर!",
+   "sub": "अंग्रेज़ी फ़ौज का टेस्ट: {1 मिनट} में {15 गोलियाँ}, {300 गज़} दूर निशाने पर!",
+   "sub_en": "The British Army test: {15 hits} in {one minute} at {300 yards}!"
+  },
+  {
+   "id": "l6",
+   "say": "पहले विश्वयुद्ध में, लाखों भारतीय सिपाही, यही राइफ़ल लेकर लड़े।",
+   "sub": "पहले विश्वयुद्ध में {लाखों भारतीय सिपाही} यही राइफ़ल लेकर लड़े।",
+   "sub_en": "In World War I, {lakhs of Indian soldiers} fought with this rifle."
+  },
+  {
+   "id": "l7",
+   "say": "और ये बनती थी, भारत में ही... बंगाल के इशापुर में।",
+   "sub": "और ये बनती थी {भारत में ही}… बंगाल के {इशापुर} में।",
+   "sub_en": "And it was made {right here in India}… at {Ishapore}, Bengal."
+  },
+  {
+   "id": "l8",
+   "say": "यूपी पुलिस ने, छब्बीस जनवरी, दो हज़ार बीस को, इसे विदा किया... पचहत्तर साल बाद।",
+   "sub": "{UP पुलिस} ने {26 जनवरी 2020} को इसे विदा किया… {75 साल} बाद।",
+   "sub_en": "{UP Police} retired it on {26 January 2020}… after {75 years}."
+  },
+  {
+   "id": "l9",
+   "say": "और एक पिस्तौल, जिसका नाम था, बमतुल बुख़ारा! किसकी? कल शाम साढ़े सात बजे।",
+   "sub": "और एक पिस्तौल, जिसका नाम था {बमतुल बुख़ारा}! किसकी? कल शाम 7:30 बजे।",
+   "sub_en": "And a pistol with a name: {Bamtul Bukhara}! Whose? Tomorrow, 7:30 PM."
+  }
+ ],
+ "actions": [
+  {
+   "t": "set",
+   "id": "magLo",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "magHi",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "chgC",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "handleB",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    1420,
+    305
+   ]
+  },
+  {
+   "t": "set",
+   "id": "caseB",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    1690,
+    305
+   ]
+  },
+  {
+   "t": "set",
+   "id": "h1",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "h2",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "h3",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "h4",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "h5",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "h6",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "h7",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "h8",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "h9",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "h10",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "h11",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "h12",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "h13",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "h14",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "h15",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "muzzle",
+   "at": 0.2,
+   "x": 920,
+   "y": 332,
+   "size": 0.9
+  },
+  {
+   "t": "cam",
+   "at": 0.55,
+   "dur": 0.4,
+   "x": 340,
+   "y": 345,
+   "s": 1.7
+  },
+  {
+   "t": "anim",
+   "id": "knobA",
+   "prop": "ty",
+   "at": 0.7,
+   "dur": 0.15,
+   "to": -22
+  },
+  {
+   "t": "anim",
+   "id": "knobA",
+   "prop": "tx",
+   "at": 0.86,
+   "dur": 0.18,
+   "to": -40
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": 0.7
+  },
+  {
+   "t": "anim",
+   "id": "knobA",
+   "prop": "tx",
+   "at": 1.2,
+   "dur": 0.18,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "knobA",
+   "prop": "ty",
+   "at": 1.4,
+   "dur": 0.15,
+   "to": 0
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": 1.4
+  },
+  {
+   "t": "label",
+   "at": "l1@0.2",
+   "until": "l1@0.58",
+   "x": 430,
+   "y": 318,
+   "label": "पुलिस वाली .303",
+   "small": "THE POLICE RIFLE",
+   "side": "top",
+   "color": "ora"
+  },
+  {
+   "t": "label",
+   "at": "l1@0.58",
+   "until": "l1.end",
+   "x": 325,
+   "y": 400,
+   "label": "1895 से",
+   "small": "DESIGN SINCE 1895",
+   "side": "bottom",
+   "color": "green"
+  },
+  {
+   "t": "cam",
+   "at": "l2",
+   "dur": 0.45,
+   "x": 480,
+   "y": 350,
+   "s": 1.05
+  },
+  {
+   "t": "label",
+   "at": "l2@0.1",
+   "until": "l2.end",
+   "x": 262,
+   "y": 352,
+   "label": "ली · बोल्ट",
+   "small": "JAMES PARIS LEE",
+   "side": "bottom"
+  },
+  {
+   "t": "label",
+   "at": "l2@0.5",
+   "until": "l2.end",
+   "x": 700,
+   "y": 318,
+   "label": "एनफ़ील्ड · धारियाँ",
+   "small": "RSAF ENFIELD · RIFLING",
+   "side": "top",
+   "color": "ora"
+  },
+  {
+   "t": "cam",
+   "at": "l3",
+   "dur": 0.45,
+   "x": 1680,
+   "y": 320,
+   "s": 1.15
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l3"
+  },
+  {
+   "t": "anim",
+   "id": "handleB",
+   "prop": "rot",
+   "at": "l3@0.05",
+   "dur": 0.18,
+   "to": -95
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": "l3@0.05"
+  },
+  {
+   "t": "anim",
+   "id": "boltB",
+   "prop": "tx",
+   "at": "l3@0.16",
+   "dur": 0.25,
+   "to": -160
+  },
+  {
+   "t": "anim",
+   "id": "caseB",
+   "prop": "tx",
+   "at": "l3@0.16",
+   "dur": 0.25,
+   "to": -160
+  },
+  {
+   "t": "anim",
+   "id": "caseB",
+   "prop": "ty",
+   "at": "l3@0.4",
+   "dur": 0.35,
+   "to": -240,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "caseB",
+   "prop": "rot",
+   "at": "l3@0.4",
+   "dur": 0.35,
+   "to": -110
+  },
+  {
+   "t": "anim",
+   "id": "caseB",
+   "prop": "op",
+   "at": "l3@0.6",
+   "dur": 0.12,
+   "to": 0
+  },
+  {
+   "t": "label",
+   "at": "l3@0.36",
+   "until": "l3@0.7",
+   "x": 1540,
+   "y": 250,
+   "label": "खोखा बाहर",
+   "small": "EMPTY CASE OUT",
+   "side": "top",
+   "color": "red"
+  },
+  {
+   "t": "anim",
+   "id": "rndB",
+   "prop": "ty",
+   "at": "l3@0.5",
+   "dur": 0.12,
+   "to": -73
+  },
+  {
+   "t": "anim",
+   "id": "boltB",
+   "prop": "tx",
+   "at": "l3@0.62",
+   "dur": 0.2,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "rndB",
+   "prop": "tx",
+   "at": "l3@0.62",
+   "dur": 0.2,
+   "to": 70
+  },
+  {
+   "t": "anim",
+   "id": "handleB",
+   "prop": "rot",
+   "at": "l3@0.84",
+   "dur": 0.12,
+   "to": 0
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": "l3@0.86"
+  },
+  {
+   "t": "label",
+   "at": "l3@0.72",
+   "until": "l3.end",
+   "x": 1720,
+   "y": 340,
+   "label": "नई गोली अंदर",
+   "small": "NEW ROUND CHAMBERED",
+   "side": "bottom",
+   "color": "green"
+  },
+  {
+   "t": "cam",
+   "at": "l4",
+   "dur": 0.45,
+   "x": 2640,
+   "y": 350,
+   "s": 1.2
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l4"
+  },
+  {
+   "t": "anim",
+   "id": "chgC",
+   "prop": "op",
+   "at": "l4@0.05",
+   "dur": 0.15,
+   "to": 1
+  },
+  {
+   "t": "label",
+   "at": "l4@0.08",
+   "until": "l4@0.5",
+   "x": 2720,
+   "y": 435,
+   "label": "10 गोलियाँ",
+   "small": "10-ROUND MAGAZINE",
+   "side": "right"
+  },
+  {
+   "t": "anim",
+   "id": "chgC",
+   "prop": "ty",
+   "at": "l4@0.35",
+   "dur": 0.22,
+   "to": 200,
+   "ease": "in"
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": "l4@0.5"
+  },
+  {
+   "t": "anim",
+   "id": "magLo",
+   "prop": "op",
+   "at": "l4@0.5",
+   "dur": 0.05,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "chgC",
+   "prop": "op",
+   "at": "l4@0.5",
+   "dur": 0.05,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "chgC",
+   "prop": "ty",
+   "at": "l4@0.56",
+   "dur": 0.01,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "chgC",
+   "prop": "op",
+   "at": "l4@0.58",
+   "dur": 0.1,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "chgC",
+   "prop": "ty",
+   "at": "l4@0.7",
+   "dur": 0.2,
+   "to": 105,
+   "ease": "in"
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": "l4@0.84"
+  },
+  {
+   "t": "anim",
+   "id": "magHi",
+   "prop": "op",
+   "at": "l4@0.84",
+   "dur": 0.05,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "chgC",
+   "prop": "op",
+   "at": "l4@0.84",
+   "dur": 0.05,
+   "to": 0
+  },
+  {
+   "t": "label",
+   "at": "l4@0.55",
+   "until": "l4.end",
+   "x": 2560,
+   "y": 180,
+   "label": "5 की पट्टी",
+   "small": "5-ROUND CHARGER",
+   "side": "left",
+   "color": "ora"
+  },
+  {
+   "t": "cam",
+   "at": "l5",
+   "dur": 0.45,
+   "x": 3400,
+   "y": 330,
+   "s": 1.25
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l5"
+  },
+  {
+   "t": "anim",
+   "id": "h1",
+   "prop": "op",
+   "at": [
+    "l5",
+    0.08
+   ],
+   "dur": 0.04,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": [
+    "l5",
+    0.08
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "h2",
+   "prop": "op",
+   "at": [
+    "l5",
+    0.114
+   ],
+   "dur": 0.04,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": [
+    "l5",
+    0.114
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "h3",
+   "prop": "op",
+   "at": [
+    "l5",
+    0.148
+   ],
+   "dur": 0.04,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": [
+    "l5",
+    0.148
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "h4",
+   "prop": "op",
+   "at": [
+    "l5",
+    0.182
+   ],
+   "dur": 0.04,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": [
+    "l5",
+    0.182
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "h5",
+   "prop": "op",
+   "at": [
+    "l5",
+    0.216
+   ],
+   "dur": 0.04,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": [
+    "l5",
+    0.216
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "h6",
+   "prop": "op",
+   "at": [
+    "l5",
+    0.25
+   ],
+   "dur": 0.04,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": [
+    "l5",
+    0.25
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "h7",
+   "prop": "op",
+   "at": [
+    "l5",
+    0.284
+   ],
+   "dur": 0.04,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": [
+    "l5",
+    0.284
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "h8",
+   "prop": "op",
+   "at": [
+    "l5",
+    0.318
+   ],
+   "dur": 0.04,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": [
+    "l5",
+    0.318
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "h9",
+   "prop": "op",
+   "at": [
+    "l5",
+    0.352
+   ],
+   "dur": 0.04,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": [
+    "l5",
+    0.352
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "h10",
+   "prop": "op",
+   "at": [
+    "l5",
+    0.386
+   ],
+   "dur": 0.04,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": [
+    "l5",
+    0.386
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "h11",
+   "prop": "op",
+   "at": [
+    "l5",
+    0.42
+   ],
+   "dur": 0.04,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": [
+    "l5",
+    0.42
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "h12",
+   "prop": "op",
+   "at": [
+    "l5",
+    0.454
+   ],
+   "dur": 0.04,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": [
+    "l5",
+    0.454
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "h13",
+   "prop": "op",
+   "at": [
+    "l5",
+    0.488
+   ],
+   "dur": 0.04,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": [
+    "l5",
+    0.488
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "h14",
+   "prop": "op",
+   "at": [
+    "l5",
+    0.522
+   ],
+   "dur": 0.04,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": [
+    "l5",
+    0.522
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "h15",
+   "prop": "op",
+   "at": [
+    "l5",
+    0.556
+   ],
+   "dur": 0.04,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": [
+    "l5",
+    0.556
+   ]
+  },
+  {
+   "t": "stamp",
+   "at": "l5@0.64",
+   "until": "l5.end",
+   "text": "मैड मिनट",
+   "bigSize": 140,
+   "sub": "1 मिनट · 15 गोलियाँ · 300 गज़",
+   "mono": "MAD MINUTE · BRITISH ARMY"
+  },
+  {
+   "t": "card",
+   "at": "l6",
+   "until": "l7.end",
+   "title": "पहला विश्वयुद्ध और भारत",
+   "rows": [
+    {
+     "icon": "n",
+     "n": "1",
+     "text": "लाखों भारतीय सिपाही",
+     "tag": "1914–18",
+     "at": "l6@0.25"
+    },
+    {
+     "icon": "n",
+     "n": "2",
+     "text": "इशापुर (बंगाल) में बनी",
+     "tag": "ISHAPORE",
+     "at": "l7@0.15"
+    }
+   ]
+  },
+  {
+   "t": "stamp",
+   "at": "l8",
+   "until": "l8.end",
+   "text": "26 जनवरी 2020",
+   "bigSize": 120,
+   "sub": "यूपी पुलिस की आख़िरी परेड · 75 साल बाद",
+   "mono": "UP POLICE · .303 RETIRED"
+  },
+  {
+   "t": "cam",
+   "at": "l9",
+   "dur": 0.45,
+   "x": 480,
+   "y": 350,
+   "s": 1.05
+  },
+  {
+   "t": "endcard",
+   "at": "l9@0.35",
+   "title": "बमतुल बुख़ारा"
+  }
+ ],
+ "subLang": "en"
+}

@@ -1,0 +1,20 @@
+<g id="ep10">
+<line class="dimline" x1="40" y1="470" x2="900" y2="470"/>
+<text class="dimtxt" x="270" y="545" text-anchor="middle">MUZZLE-LOADER · STAND</text>
+<text class="dimtxt" x="680" y="545" text-anchor="middle">BREECH-LOADER · PRONE</text>
+<g id="stand"><rect class="p" x="212" y="118" width="36" height="30" rx="3"/><circle class="p" cx="230" cy="168" r="22"/><path style="fill:none;stroke:#5cd6ff;stroke-width:7;stroke-linecap:round;stroke-linejoin:round" d="M230,190 L230,330"/><path style="fill:none;stroke:#5cd6ff;stroke-width:7;stroke-linecap:round;stroke-linejoin:round" d="M230,330 L206,468 M230,330 L256,468"/><path style="fill:none;stroke:#5cd6ff;stroke-width:7;stroke-linecap:round;stroke-linejoin:round" d="M230,214 L283,262 M230,226 L283,330"/><rect class="wood" x="282" y="148" width="10" height="300"/><path class="wood" d="M276,396 L298,396 L303,468 L271,468 Z"/></g>
+<g id="rod"><rect class="p" x="284.5" y="36" width="5" height="124"/><circle class="p" cx="287" cy="34" r="6"/></g>
+<g id="prone"><path style="fill:none;stroke:#5cd6ff;stroke-width:5;stroke-linecap:round;stroke-linejoin:round" d="M720,416 Q740,392 760,416"/><path style="fill:none;stroke:#5cd6ff;stroke-width:5;stroke-linecap:round;stroke-linejoin:round" d="M740,398 L740,382"/><circle class="p" cx="740" cy="420" r="21"/><path style="fill:none;stroke:#5cd6ff;stroke-width:7;stroke-linecap:round;stroke-linejoin:round" d="M720,437 L590,452"/><path style="fill:none;stroke:#5cd6ff;stroke-width:7;stroke-linecap:round;stroke-linejoin:round" d="M590,452 L516,460 L470,466 M590,452 L522,470 L480,470"/><path style="fill:none;stroke:#5cd6ff;stroke-width:6;stroke-linecap:round;stroke-linejoin:round" d="M716,438 L762,438 M708,442 L732,460 L792,437"/><path class="wood" d="M720,428 L784,424 L788,440 L722,446 Z"/><path style="fill:none;stroke:#5cd6ff;stroke-width:6;stroke-linecap:round;stroke-linejoin:round" d="M784,430 L880,426"/></g>
+<text class="dimtxt" x="1740" y="214" text-anchor="middle">DREYSE NEEDLE GUN · M1841 · CUTAWAY</text>
+<path class="wood" d="M1440,300 L1300,318 L1180,360 L1180,424 L1320,384 L1440,350 Z"/>
+<line class="p" x1="1440" y1="290" x2="1576" y2="290"/>
+<line class="pf" x1="1576" y1="290" x2="1700" y2="290"/>
+<line class="p" x1="1440" y1="350" x2="1700" y2="350"/>
+<line class="p" x1="1440" y1="290" x2="1440" y2="350"/>
+<rect class="p" x="1700" y="296" width="360" height="48" rx="3"/>
+<line class="pf" x1="1700" y1="320" x2="2060" y2="320"/>
+<path class="pd" d="M1490,350 Q1490,402 1530,404 Q1566,402 1566,350"/>
+<path class="p" d="M1522,350 Q1517,372 1530,390"/>
+<g id="bolt"><rect class="p" x="1446" y="298" width="120" height="44" rx="6"/><line class="p" style="stroke-width:6" x1="1500" y1="298" x2="1500" y2="254"/><circle class="p" cx="1500" cy="246" r="11"/><path class="pd" d="M1452,320 L1456.6,329 L1461.2,311 L1465.8,329 L1470.4,311 L1475,329 L1479.6,311 L1484.2,329 L1488.8,311 L1493.4,329 L1498,320"/><g id="needle"><line id="needleLine" style="stroke:#e9f6ff;stroke-width:3.5;stroke-linecap:round" x1="1430" y1="320" x2="1572" y2="320"/></g></g>
+<g id="cart"><rect class="paper" x="1576" y="300" width="124" height="40" rx="6"/><rect class="powder" x="1580" y="304" width="66" height="32" rx="3"/><rect class="p" style="fill:rgba(92,214,255,.18)" x="1646" y="302" width="24" height="36" rx="3"/><circle class="copper" cx="1651" cy="320" r="5"/><ellipse class="lead" cx="1684" cy="320" rx="20" ry="15"/></g>
+</g>

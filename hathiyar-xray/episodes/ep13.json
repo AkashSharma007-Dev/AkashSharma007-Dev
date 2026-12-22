@@ -1,0 +1,519 @@
+{
+ "id": "ep13",
+ "ep": 13,
+ "total": 30,
+ "era": "1862",
+ "hook": {
+  "kicker": "1862 · एक डॉक्टर का आविष्कार",
+  "title": "जान बचाने वाली गन?"
+ },
+ "cover": {
+  "kicker": "1862 · एक डॉक्टर का आइडिया",
+  "title": "जान बचाने वाली गन?",
+  "pill": "घूमती नलियाँ · Gatling Gun"
+ },
+ "compactKicker": "1862 · EP 13",
+ "compact": "गैटलिंग गन",
+ "frameTag": "X-RAY · GATLING GUN",
+ "frameTag2": "1862",
+ "cam0": {
+  "x": 1640,
+  "y": 330,
+  "s": 1.0
+ },
+ "coverT": 0.47,
+ "svg": "ep13.svg",
+ "speed": 1.15,
+ "tail": 2.4,
+ "lines": [
+  {
+   "id": "l1",
+   "say": "एक डॉक्टर ने मशीनगन बनाई... ताकि जंग में, कम लोग मरें!",
+   "sub": "एक {डॉक्टर} ने मशीनगन बनाई… ताकि जंग में {कम लोग मरें}!",
+   "sub_en": "A {doctor} built a machine gun… so that {fewer people would die} in war!"
+  },
+  {
+   "id": "l2",
+   "say": "नाम था रिचर्ड गैटलिंग... अठारह सौ बासठ में, अमेरिकी पेटेंट।",
+   "sub": "नाम था {रिचर्ड गैटलिंग}… 1862 में अमेरिकी पेटेंट।",
+   "sub_en": "His name: {Richard Gatling}… US patent, 1862."
+  },
+  {
+   "id": "l3",
+   "say": "छह नलियाँ, एक गोल घेरे में... और पीछे, एक हैंडल।",
+   "sub": "{छह नलियाँ} एक गोल घेरे में… और पीछे एक {हैंडल}।",
+   "sub_en": "{Six barrels} in a ring… and a {crank handle} at the back."
+  },
+  {
+   "id": "l4",
+   "say": "हैंडल घुमाओ, तो नलियाँ घूमती हैं... और ऊपर से, कारतूस गिरते जाते हैं।",
+   "sub": "हैंडल घुमाओ तो {नलियाँ घूमती} हैं… और ऊपर से {कारतूस गिरते} जाते हैं।",
+   "sub_en": "Turn the crank and {the barrels spin}… while {cartridges drop in} from the top."
+  },
+  {
+   "id": "l5",
+   "say": "हर नली, एक चक्कर में, एक बार भरती है, चलती है, खोखा फेंकती है, और ठंडी होती है।",
+   "sub": "हर नली एक चक्कर में: {भरो, चलाओ, खोखा फेंको}… और {ठंडी} हो जाओ।",
+   "sub_en": "Each barrel, every turn: {load, fire, eject}… then {cool down}."
+  },
+  {
+   "id": "l6",
+   "say": "पहले ही मॉडल से, मिनट में करीब दो सौ गोलियाँ!",
+   "sub": "पहले ही मॉडल से मिनट में करीब {200 गोलियाँ}!",
+   "sub_en": "Even the first model: about {200 rounds a minute}!"
+  },
+  {
+   "id": "l7",
+   "say": "गैटलिंग ने लिखा: एक आदमी, सौ का काम करेगा... तो बड़ी फ़ौजों की ज़रूरत ही नहीं रहेगी।",
+   "sub": "गैटलिंग ने लिखा: {एक आदमी, सौ का काम}… तो बड़ी फ़ौजों की ज़रूरत नहीं रहेगी।",
+   "sub_en": "Gatling wrote: {one man doing the work of a hundred}… no need for big armies."
+  },
+  {
+   "id": "l8",
+   "say": "हुआ उल्टा... और यही घूमती नलियाँ, आज कई लड़ाकू विमानों की तोपों में हैं।",
+   "sub": "हुआ {उल्टा}… और यही घूमती नलियाँ आज कई {लड़ाकू विमानों} की तोपों में हैं।",
+   "sub_en": "The opposite happened… and spinning barrels still arm many {fighter-jet cannons}."
+  },
+  {
+   "id": "l9",
+   "say": "पर हैंडल घुमाने को, हाथ चाहिए था... फिर एक गन, अपने ही झटके से चलने लगी! कल शाम साढ़े सात बजे।",
+   "sub": "पर हैंडल घुमाने को हाथ चाहिए था… फिर एक गन {अपने ही झटके से} चलने लगी! कल शाम 7:30 बजे।",
+   "sub_en": "But the crank still needed a hand… then a gun began running {on its own recoil}! Tomorrow, 7:30 PM."
+  }
+ ],
+ "actions": [
+  {
+   "t": "set",
+   "id": "crank",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    1200,
+    304
+   ]
+  },
+  {
+   "t": "set",
+   "id": "barrelsF",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    470,
+    300
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "crank",
+   "prop": "rot",
+   "at": 0.1,
+   "dur": 3.4,
+   "to": 1080,
+   "ease": "lin"
+  },
+  {
+   "t": "muzzle",
+   "at": 0.2,
+   "x": 2080,
+   "y": 276,
+   "size": 0.55
+  },
+  {
+   "t": "muzzle",
+   "at": 0.42,
+   "x": 2080,
+   "y": 304,
+   "size": 0.55
+  },
+  {
+   "t": "muzzle",
+   "at": 0.64,
+   "x": 2080,
+   "y": 332,
+   "size": 0.55
+  },
+  {
+   "t": "muzzle",
+   "at": 0.86,
+   "x": 2080,
+   "y": 276,
+   "size": 0.55
+  },
+  {
+   "t": "muzzle",
+   "at": 1.08,
+   "x": 2080,
+   "y": 304,
+   "size": 0.55
+  },
+  {
+   "t": "muzzle",
+   "at": 1.3,
+   "x": 2080,
+   "y": 332,
+   "size": 0.55
+  },
+  {
+   "t": "muzzle",
+   "at": 1.52,
+   "x": 2080,
+   "y": 276,
+   "size": 0.55
+  },
+  {
+   "t": "muzzle",
+   "at": 1.74,
+   "x": 2080,
+   "y": 304,
+   "size": 0.55
+  },
+  {
+   "t": "label",
+   "at": "l1@0.45",
+   "until": "l1.end",
+   "x": 1600,
+   "y": 268,
+   "label": "डॉक्टर का आविष्कार",
+   "small": "DR. RICHARD GATLING",
+   "side": "top",
+   "color": "ora"
+  },
+  {
+   "t": "stamp",
+   "at": "l2",
+   "until": "l2.end",
+   "text": "4 नवंबर 1862",
+   "bigSize": 130,
+   "sub": "रिचर्ड गैटलिंग · अमेरिकी पेटेंट",
+   "mono": "REVOLVING BATTERY-GUN"
+  },
+  {
+   "t": "cam",
+   "at": "l3",
+   "dur": 0.5,
+   "x": 470,
+   "y": 300,
+   "s": 1.15
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l3"
+  },
+  {
+   "t": "draw",
+   "at": "l3@0.02",
+   "ids": [
+    "barrelsF"
+   ],
+   "dur": 0.6
+  },
+  {
+   "t": "label",
+   "at": "l3@0.2",
+   "until": "l3@0.55",
+   "x": 470,
+   "y": 200,
+   "label": "छह नलियाँ",
+   "small": "SIX BARRELS",
+   "side": "top"
+  },
+  {
+   "t": "cam",
+   "at": "l3@0.55",
+   "dur": 0.4,
+   "x": 1260,
+   "y": 300,
+   "s": 1.3
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l3@0.55"
+  },
+  {
+   "t": "label",
+   "at": "l3@0.65",
+   "until": "l3.end",
+   "x": 1200,
+   "y": 252,
+   "label": "हैंडल",
+   "small": "CRANK",
+   "side": "top",
+   "color": "ora"
+  },
+  {
+   "t": "anim",
+   "id": "crank",
+   "prop": "rot",
+   "at": "l4",
+   "dur": 3.0,
+   "to": 1800,
+   "ease": "lin"
+  },
+  {
+   "t": "travel",
+   "at": "l4@0.35",
+   "dur": 0.3,
+   "path": [
+    [
+     1325,
+     170
+    ],
+    [
+     1325,
+     290
+    ]
+   ],
+   "r": 9,
+   "ease": "in"
+  },
+  {
+   "t": "travel",
+   "at": "l4@0.5",
+   "dur": 0.3,
+   "path": [
+    [
+     1325,
+     170
+    ],
+    [
+     1325,
+     290
+    ]
+   ],
+   "r": 9,
+   "ease": "in"
+  },
+  {
+   "t": "travel",
+   "at": "l4@0.65",
+   "dur": 0.3,
+   "path": [
+    [
+     1325,
+     170
+    ],
+    [
+     1325,
+     290
+    ]
+   ],
+   "r": 9,
+   "ease": "in"
+  },
+  {
+   "t": "label",
+   "at": "l4@0.3",
+   "until": "l4.end",
+   "x": 1325,
+   "y": 150,
+   "label": "ऊपर से कारतूस",
+   "small": "GRAVITY FEED",
+   "side": "top"
+  },
+  {
+   "t": "cam",
+   "at": "l5",
+   "dur": 0.5,
+   "x": 470,
+   "y": 300,
+   "s": 1.15
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l5"
+  },
+  {
+   "t": "anim",
+   "id": "barrelsF",
+   "prop": "rot",
+   "at": "l5",
+   "dur": 3.4,
+   "to": 360,
+   "ease": "lin"
+  },
+  {
+   "t": "label",
+   "at": "l5@0.05",
+   "until": "l5.end",
+   "x": 470,
+   "y": 200,
+   "label": "भरो",
+   "small": "LOAD",
+   "side": "top",
+   "color": "green"
+  },
+  {
+   "t": "label",
+   "at": "l5@0.28",
+   "until": "l5.end",
+   "x": 570,
+   "y": 300,
+   "label": "चलाओ",
+   "small": "FIRE",
+   "side": "right",
+   "color": "red"
+  },
+  {
+   "t": "flash",
+   "at": "l5@0.28",
+   "x": 570,
+   "y": 300,
+   "r": 52,
+   "dur": 0.3
+  },
+  {
+   "t": "label",
+   "at": "l5@0.5",
+   "until": "l5.end",
+   "x": 470,
+   "y": 400,
+   "label": "खोखा बाहर",
+   "small": "EJECT",
+   "side": "bottom"
+  },
+  {
+   "t": "label",
+   "at": "l5@0.72",
+   "until": "l5.end",
+   "x": 370,
+   "y": 300,
+   "label": "ठंडी",
+   "small": "COOL",
+   "side": "left"
+  },
+  {
+   "t": "cam",
+   "at": "l6",
+   "dur": 0.5,
+   "x": 1660,
+   "y": 320,
+   "s": 0.95
+  },
+  {
+   "t": "anim",
+   "id": "crank",
+   "prop": "rot",
+   "at": "l6",
+   "dur": 1.6,
+   "to": 2520,
+   "ease": "lin"
+  },
+  {
+   "t": "muzzle",
+   "at": "l6@0.02",
+   "x": 2080,
+   "y": 276,
+   "size": 0.55
+  },
+  {
+   "t": "muzzle",
+   "at": "l6@0.09",
+   "x": 2080,
+   "y": 304,
+   "size": 0.55
+  },
+  {
+   "t": "muzzle",
+   "at": "l6@0.16",
+   "x": 2080,
+   "y": 332,
+   "size": 0.55
+  },
+  {
+   "t": "muzzle",
+   "at": "l6@0.23",
+   "x": 2080,
+   "y": 276,
+   "size": 0.55
+  },
+  {
+   "t": "muzzle",
+   "at": "l6@0.30",
+   "x": 2080,
+   "y": 304,
+   "size": 0.55
+  },
+  {
+   "t": "muzzle",
+   "at": "l6@0.37",
+   "x": 2080,
+   "y": 332,
+   "size": 0.55
+  },
+  {
+   "t": "stamp",
+   "at": "l6@0.45",
+   "until": "l6.end",
+   "text": "~200",
+   "bigSize": 170,
+   "sub": "गोलियाँ हर मिनट · पहले ही मॉडल से",
+   "mono": "GATLING · 1862"
+  },
+  {
+   "t": "card",
+   "at": "l7",
+   "until": "l7.end",
+   "title": "गैटलिंग का ख़त · 1877",
+   "rows": [
+    {
+     "icon": "n",
+     "n": "1",
+     "text": "एक आदमी = सौ का काम",
+     "at": "l7@0.15"
+    },
+    {
+     "icon": "n",
+     "n": "2",
+     "text": "बड़ी फ़ौजों की ज़रूरत ख़त्म?",
+     "at": "l7@0.55"
+    }
+   ]
+  },
+  {
+   "t": "stamp",
+   "at": "l8",
+   "until": "l8.end",
+   "text": "हुआ उल्टा",
+   "bigSize": 150,
+   "sub": "घूमती नलियाँ आज भी · लड़ाकू विमानों में",
+   "mono": "ROTARY CANNON · M61 VULCAN"
+  },
+  {
+   "t": "cam",
+   "at": "l9",
+   "dur": 0.5,
+   "x": 1260,
+   "y": 300,
+   "s": 1.3
+  },
+  {
+   "t": "anim",
+   "id": "crank",
+   "prop": "rot",
+   "at": "l9",
+   "dur": 1.4,
+   "to": 2880,
+   "ease": "lin"
+  },
+  {
+   "t": "label",
+   "at": "l9@0.05",
+   "until": "l9@0.5",
+   "x": 1200,
+   "y": 252,
+   "label": "अब भी हाथ से",
+   "small": "STILL HAND-CRANKED",
+   "side": "top",
+   "color": "ora"
+  },
+  {
+   "t": "endcard",
+   "at": "l9@0.5",
+   "title": "अपने झटके से चलने वाली गन"
+  }
+ ],
+ "subLang": "en"
+}

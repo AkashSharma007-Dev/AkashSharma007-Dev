@@ -1,0 +1,29 @@
+<g id="ep14">
+<path style="fill:none;stroke:#5cd6ff;stroke-width:6;stroke-linecap:round;stroke-linejoin:round" d="M110,262 L150,262 M110,338 L150,338 M120,262 L120,338"/>
+<rect class="p" x="150" y="250" width="180" height="100" rx="6"/>
+<g id="lockA"><rect class="pd" x="180" y="282" width="120" height="36"/></g>
+<rect class="p" style="fill:rgba(92,214,255,.12)" x="330" y="258" width="470" height="84" rx="18"/>
+<path class="pd" d="M350,276 Q380,270 410,276 T470,276 T530,276 T590,276 T650,276 T710,276 T770,276"/>
+<line class="pd" x1="300" y1="300" x2="830" y2="300"/>
+<rect class="p" x="800" y="288" width="46" height="24"/>
+<rect class="p" x="300" y="230" width="40" height="20"/>
+<g id="beltA"><rect class="brass" x="234" y="351" width="32" height="10" rx="2"/><rect class="brass" x="233.8" y="374.8" width="32" height="10" rx="2"/><rect class="brass" x="232.6" y="398.5" width="32" height="10" rx="2"/><rect class="brass" x="229.5" y="422.2" width="32" height="10" rx="2"/><rect class="brass" x="223.9" y="446" width="32" height="10" rx="2"/><rect class="brass" x="215.6" y="469.8" width="32" height="10" rx="2"/><rect class="brass" x="204.6" y="493.5" width="32" height="10" rx="2"/><rect class="brass" x="191.4" y="517.2" width="32" height="10" rx="2"/><rect class="brass" x="176.8" y="541" width="32" height="10" rx="2"/></g>
+<path style="fill:none;stroke:#5cd6ff;stroke-width:5;stroke-linecap:round;stroke-linejoin:round" d="M330,350 L230,560 M330,350 L420,560"/>
+<rect class="p" x="300" y="340" width="60" height="22"/>
+<text class="dimtxt" x="600" y="470" text-anchor="middle">MAXIM GUN · 1884 · WATER-COOLED</text>
+<g id="smokeA"><circle style="fill:#9cb4ca;opacity:.35" cx="870" cy="290" r="60"/><circle style="fill:#9cb4ca;opacity:.35" cx="930" cy="245" r="80"/><circle style="fill:#9cb4ca;opacity:.35" cx="790" cy="225" r="70"/><circle style="fill:#9cb4ca;opacity:.35" cx="700" cy="280" r="90"/><circle style="fill:#9cb4ca;opacity:.35" cx="600" cy="235" r="70"/><circle style="fill:#9cb4ca;opacity:.35" cx="500" cy="270" r="80"/><circle style="fill:#9cb4ca;opacity:.35" cx="420" cy="230" r="60"/></g>
+<text class="dimtxt" x="1640" y="470" text-anchor="middle">RECOIL-OPERATED · SIMPLIFIED</text>
+<rect class="pd" x="1290" y="200" width="590" height="240"/>
+<g id="recB"><rect class="p" x="1700" y="300" width="300" height="30"/><rect class="p" x="1560" y="290" width="140" height="50" rx="6"/></g>
+<g id="spentB"><g><path class="brass" d="M1702,302 L1762,302 L1762,328 L1702,328 Z"/><path class="brass" d="M1702,300.128 L1705.12,300.128 L1705.12,329.872 L1702,329.872 Z"/><path class="copper" d="M1701,310.32 L1705.12,310.32 L1705.12,319.68 L1701,319.68 Z"/></g></g>
+<g id="rndB"><g><path class="brass" d="M1600,239 L1660,239 L1660,265 L1600,265 Z"/><path class="brass" d="M1600,237.128 L1603.12,237.128 L1603.12,266.872 L1600,266.872 Z"/><path class="copper" d="M1599,247.32 L1603.12,247.32 L1603.12,256.68 L1599,256.68 Z"/><path class="lead" d="M1652.5,240.04 L1670.5,240.04 Q1688.5,243.03 1690,252 Q1688.5,260.97 1670.5,263.96 L1652.5,263.96 Z"/></g></g>
+<g id="togS"><line class="p" style="stroke-width:6" x1="1560" y1="315" x2="1480" y2="315"/><line class="p" style="stroke-width:6" x1="1480" y1="315" x2="1400" y2="315"/><circle class="p" cx="1480" cy="315" r="8"/></g>
+<g id="togB"><line class="p" style="stroke-width:6" x1="1530" y1="315" x2="1470" y2="268"/><line class="p" style="stroke-width:6" x1="1470" y1="268" x2="1400" y2="315"/><circle class="p" cx="1470" cy="268" r="8"/></g>
+<circle class="p" cx="1400" cy="315" r="11"/>
+<text class="dimtxt" x="2700" y="180" text-anchor="middle">WATER JACKET · COOLING</text>
+<rect class="p" style="fill:rgba(92,214,255,.14)" x="2350" y="220" width="700" height="200" rx="40"/>
+<rect id="barC" class="p" x="2330" y="300" width="740" height="40"/>
+<rect class="p" x="2980" y="200" width="30" height="20"/>
+<g id="bubC"><circle style="fill:none;stroke:#bff0ff;stroke-width:2;opacity:.8" cx="2420" cy="392" r="7"/><circle style="fill:none;stroke:#bff0ff;stroke-width:2;opacity:.8" cx="2500" cy="380" r="9"/><circle style="fill:none;stroke:#bff0ff;stroke-width:2;opacity:.8" cx="2600" cy="396" r="6"/><circle style="fill:none;stroke:#bff0ff;stroke-width:2;opacity:.8" cx="2700" cy="384" r="10"/><circle style="fill:none;stroke:#bff0ff;stroke-width:2;opacity:.8" cx="2800" cy="392" r="7"/><circle style="fill:none;stroke:#bff0ff;stroke-width:2;opacity:.8" cx="2900" cy="380" r="9"/><circle style="fill:none;stroke:#bff0ff;stroke-width:2;opacity:.8" cx="2460" cy="268" r="8"/><circle style="fill:none;stroke:#bff0ff;stroke-width:2;opacity:.8" cx="2560" cy="258" r="6"/><circle style="fill:none;stroke:#bff0ff;stroke-width:2;opacity:.8" cx="2650" cy="262" r="9"/><circle style="fill:none;stroke:#bff0ff;stroke-width:2;opacity:.8" cx="2760" cy="256" r="7"/><circle style="fill:none;stroke:#bff0ff;stroke-width:2;opacity:.8" cx="2850" cy="266" r="8"/><circle style="fill:none;stroke:#bff0ff;stroke-width:2;opacity:.8" cx="2960" cy="260" r="6"/></g>
+<g id="steamC"><circle style="fill:#cfe6f5;opacity:.25" cx="2995" cy="180" r="14"/><circle style="fill:#cfe6f5;opacity:.25" cx="3005" cy="150" r="20"/><circle style="fill:#cfe6f5;opacity:.25" cx="2990" cy="112" r="26"/></g>
+</g>

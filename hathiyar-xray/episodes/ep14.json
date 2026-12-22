@@ -1,0 +1,866 @@
+{
+ "id": "ep14",
+ "ep": 14,
+ "total": 30,
+ "era": "1884",
+ "hook": {
+  "kicker": "1884 · हिराम मैक्सिम",
+  "title": "अपने झटके से चलती गन?"
+ },
+ "cover": {
+  "kicker": "दुनिया की पहली",
+  "title": "ऑटोमैटिक मशीनगन",
+  "pill": "मैक्सिम गन · 1884"
+ },
+ "compactKicker": "1884 · EP 14",
+ "compact": "मैक्सिम गन",
+ "frameTag": "X-RAY · MAXIM GUN",
+ "frameTag2": "1884",
+ "cam0": {
+  "x": 480,
+  "y": 370,
+  "s": 1.1
+ },
+ "coverT": 0.2,
+ "svg": "ep14.svg",
+ "speed": 1.15,
+ "tail": 2.4,
+ "lines": [
+  {
+   "id": "l1",
+   "say": "बंदूक का झटका... एक आदमी ने, इसी झटके को इंजन बना दिया!",
+   "sub": "बंदूक का {झटका}… एक आदमी ने इसी झटके को {इंजन} बना दिया!",
+   "sub_en": "Every gun {kicks back}… one man turned that kick into {an engine}!"
+  },
+  {
+   "id": "l2",
+   "say": "अठारह सौ चौरासी, हिराम मैक्सिम... दुनिया की पहली, पूरी तरह ऑटोमैटिक मशीनगन।",
+   "sub": "1884, {हिराम मैक्सिम}… दुनिया की पहली पूरी तरह {ऑटोमैटिक} मशीनगन।",
+   "sub_en": "1884, {Hiram Maxim}… the world's first {fully automatic} machine gun."
+  },
+  {
+   "id": "l3",
+   "say": "गोली चलते ही, झटका, बैरल और बोल्ट को, पीछे धकेलता है।",
+   "sub": "गोली चलते ही {झटका} बैरल और बोल्ट को {पीछे} धकेलता है।",
+   "sub_en": "Each shot's {recoil} drives the barrel and bolt {backward}."
+  },
+  {
+   "id": "l4",
+   "say": "पीछे जाते हुए, खाली खोखा निकलता है... और आगे आते हुए, अगली गोली अंदर।",
+   "sub": "पीछे जाते हुए {खाली खोखा निकलता} है… आगे आते हुए {अगली गोली अंदर}।",
+   "sub_en": "Going back, it {pulls out the empty case}… coming forward, it {loads the next round}."
+  },
+  {
+   "id": "l5",
+   "say": "ट्रिगर दबाए रखो, और ये चक्र, अपने आप चलता रहता है।",
+   "sub": "ट्रिगर दबाए रखो… और ये चक्र {अपने आप} चलता रहता है।",
+   "sub_en": "Hold the trigger… and the cycle runs {all by itself}."
+  },
+  {
+   "id": "l6",
+   "say": "मिनट में करीब छह सौ गोलियाँ... कपड़े की बेल्ट से खिलाई जातीं।",
+   "sub": "मिनट में करीब {600 गोलियाँ}… कपड़े की {बेल्ट} से खिलाई जातीं।",
+   "sub_en": "About {600 rounds a minute}… fed from a {cloth belt}."
+  },
+  {
+   "id": "l7",
+   "say": "इतनी तेज़ी में नली गरम... इसलिए चारों तरफ़, पानी की जैकेट।",
+   "sub": "इतनी तेज़ी में {नली गरम}… इसलिए चारों तरफ़ {पानी की जैकेट}।",
+   "sub_en": "That much fire {heats the barrel}… so it wore a {water jacket}."
+  },
+  {
+   "id": "l8",
+   "say": "कहते हैं, वियना में एक अमेरिकी ने कहा था: अमीर बनना है, तो यूरोप के लिए हथियार बनाओ।",
+   "sub": "कहते हैं, {वियना} में एक अमेरिकी ने कहा: अमीर बनना है तो यूरोप के लिए {हथियार} बनाओ।",
+   "sub_en": "Legend says an American in {Vienna} told him: want to get rich? Build Europe {weapons}."
+  },
+  {
+   "id": "l9",
+   "say": "पर इस आग में एक दिक्कत थी: बारूद का घना धुआँ... उसका इलाज, कल शाम साढ़े सात बजे।",
+   "sub": "पर इस आग में एक दिक्कत थी: {घना धुआँ}… उसका इलाज, कल शाम 7:30 बजे।",
+   "sub_en": "But all that fire had one problem: {thick smoke}… the fix: tomorrow, 7:30 PM."
+  }
+ ],
+ "actions": [
+  {
+   "t": "set",
+   "id": "togB",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "smokeA",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "smokeA",
+   "prop": "sc",
+   "v": 0.6,
+   "pivot": [
+    700,
+    260
+   ]
+  },
+  {
+   "t": "set",
+   "id": "bubC",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "steamC",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "muzzle",
+   "at": 0.15,
+   "x": 846,
+   "y": 300,
+   "size": 0.9
+  },
+  {
+   "t": "travel",
+   "at": 0.15,
+   "dur": 0.28,
+   "path": [
+    [
+     800,
+     300
+    ],
+    [
+     190,
+     300
+    ]
+   ],
+   "r": 10,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "lockA",
+   "prop": "tx",
+   "at": 0.15,
+   "dur": 0.05,
+   "to": -24
+  },
+  {
+   "t": "anim",
+   "id": "lockA",
+   "prop": "tx",
+   "at": 0.23,
+   "dur": 0.12,
+   "to": 0
+  },
+  {
+   "t": "muzzle",
+   "at": 0.5,
+   "x": 846,
+   "y": 300,
+   "size": 0.9
+  },
+  {
+   "t": "travel",
+   "at": 0.5,
+   "dur": 0.28,
+   "path": [
+    [
+     800,
+     300
+    ],
+    [
+     190,
+     300
+    ]
+   ],
+   "r": 10,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "lockA",
+   "prop": "tx",
+   "at": 0.5,
+   "dur": 0.05,
+   "to": -24
+  },
+  {
+   "t": "anim",
+   "id": "lockA",
+   "prop": "tx",
+   "at": 0.58,
+   "dur": 0.12,
+   "to": 0
+  },
+  {
+   "t": "muzzle",
+   "at": 0.85,
+   "x": 846,
+   "y": 300,
+   "size": 0.9
+  },
+  {
+   "t": "travel",
+   "at": 0.85,
+   "dur": 0.28,
+   "path": [
+    [
+     800,
+     300
+    ],
+    [
+     190,
+     300
+    ]
+   ],
+   "r": 10,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "lockA",
+   "prop": "tx",
+   "at": 0.85,
+   "dur": 0.05,
+   "to": -24
+  },
+  {
+   "t": "anim",
+   "id": "lockA",
+   "prop": "tx",
+   "at": 0.93,
+   "dur": 0.12,
+   "to": 0
+  },
+  {
+   "t": "label",
+   "at": 0.3,
+   "until": "l1@0.62",
+   "x": 240,
+   "y": 300,
+   "label": "झटका",
+   "small": "RECOIL",
+   "side": "left",
+   "color": "red"
+  },
+  {
+   "t": "label",
+   "at": "l1@0.62",
+   "until": "l1.end",
+   "x": 240,
+   "y": 300,
+   "label": "= इंजन",
+   "small": "RECOIL → ENGINE",
+   "side": "left",
+   "color": "green"
+  },
+  {
+   "t": "stamp",
+   "at": "l2",
+   "until": "l2.end",
+   "text": "पहली ऑटोमैटिक",
+   "bigSize": 120,
+   "sub": "मैक्सिम गन · हिराम मैक्सिम, 1884",
+   "mono": "FIRST FULLY AUTOMATIC · 1884"
+  },
+  {
+   "t": "cam",
+   "at": "l3",
+   "dur": 0.5,
+   "x": 1640,
+   "y": 320,
+   "s": 1.25
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l3"
+  },
+  {
+   "t": "muzzle",
+   "at": "l3@0.25",
+   "x": 2000,
+   "y": 315,
+   "size": 0.9
+  },
+  {
+   "t": "anim",
+   "id": "recB",
+   "prop": "tx",
+   "at": "l3@0.26",
+   "dur": 0.08,
+   "to": -30
+  },
+  {
+   "t": "anim",
+   "id": "spentB",
+   "prop": "tx",
+   "at": "l3@0.26",
+   "dur": 0.08,
+   "to": -30
+  },
+  {
+   "t": "anim",
+   "id": "togS",
+   "prop": "op",
+   "at": "l3@0.27",
+   "dur": 0.03,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "togB",
+   "prop": "op",
+   "at": "l3@0.27",
+   "dur": 0.03,
+   "to": 1
+  },
+  {
+   "t": "travel",
+   "at": "l3@0.26",
+   "dur": 0.25,
+   "path": [
+    [
+     1950,
+     315
+    ],
+    [
+     1420,
+     315
+    ]
+   ],
+   "r": 9,
+   "ease": "out"
+  },
+  {
+   "t": "label",
+   "at": "l3@0.35",
+   "until": "l3.end",
+   "x": 1630,
+   "y": 290,
+   "label": "पीछे!",
+   "small": "BARREL + BOLT RECOIL",
+   "side": "top",
+   "color": "red"
+  },
+  {
+   "t": "anim",
+   "id": "spentB",
+   "prop": "ty",
+   "at": "l4@0.08",
+   "dur": 0.35,
+   "to": 170,
+   "ease": "in"
+  },
+  {
+   "t": "anim",
+   "id": "spentB",
+   "prop": "op",
+   "at": "l4@0.35",
+   "dur": 0.1,
+   "to": 0
+  },
+  {
+   "t": "label",
+   "at": "l4@0.1",
+   "until": "l4@0.5",
+   "x": 1700,
+   "y": 330,
+   "label": "खोखा बाहर",
+   "small": "EMPTY CASE OUT",
+   "side": "bottom",
+   "color": "red"
+  },
+  {
+   "t": "anim",
+   "id": "recB",
+   "prop": "tx",
+   "at": "l4@0.5",
+   "dur": 0.15,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "togS",
+   "prop": "op",
+   "at": "l4@0.5",
+   "dur": 0.03,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "togB",
+   "prop": "op",
+   "at": "l4@0.5",
+   "dur": 0.03,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "rndB",
+   "prop": "ty",
+   "at": "l4@0.5",
+   "dur": 0.12,
+   "to": 63
+  },
+  {
+   "t": "anim",
+   "id": "rndB",
+   "prop": "tx",
+   "at": "l4@0.6",
+   "dur": 0.12,
+   "to": 102
+  },
+  {
+   "t": "label",
+   "at": "l4@0.64",
+   "until": "l4.end",
+   "x": 1760,
+   "y": 290,
+   "label": "अगली गोली अंदर",
+   "small": "NEXT ROUND IN",
+   "side": "top",
+   "color": "green"
+  },
+  {
+   "t": "muzzle",
+   "at": [
+    "l5",
+    0.1
+   ],
+   "x": 2000,
+   "y": 315,
+   "size": 0.65
+  },
+  {
+   "t": "anim",
+   "id": "recB",
+   "prop": "tx",
+   "at": [
+    "l5",
+    0.1
+   ],
+   "dur": 0.04,
+   "to": -30
+  },
+  {
+   "t": "anim",
+   "id": "recB",
+   "prop": "tx",
+   "at": [
+    "l5",
+    0.15
+   ],
+   "dur": 0.05,
+   "to": 0
+  },
+  {
+   "t": "muzzle",
+   "at": [
+    "l5",
+    0.26
+   ],
+   "x": 2000,
+   "y": 315,
+   "size": 0.65
+  },
+  {
+   "t": "anim",
+   "id": "recB",
+   "prop": "tx",
+   "at": [
+    "l5",
+    0.26
+   ],
+   "dur": 0.04,
+   "to": -30
+  },
+  {
+   "t": "anim",
+   "id": "recB",
+   "prop": "tx",
+   "at": [
+    "l5",
+    0.31
+   ],
+   "dur": 0.05,
+   "to": 0
+  },
+  {
+   "t": "muzzle",
+   "at": [
+    "l5",
+    0.42
+   ],
+   "x": 2000,
+   "y": 315,
+   "size": 0.65
+  },
+  {
+   "t": "anim",
+   "id": "recB",
+   "prop": "tx",
+   "at": [
+    "l5",
+    0.42
+   ],
+   "dur": 0.04,
+   "to": -30
+  },
+  {
+   "t": "anim",
+   "id": "recB",
+   "prop": "tx",
+   "at": [
+    "l5",
+    0.47
+   ],
+   "dur": 0.05,
+   "to": 0
+  },
+  {
+   "t": "muzzle",
+   "at": [
+    "l5",
+    0.58
+   ],
+   "x": 2000,
+   "y": 315,
+   "size": 0.65
+  },
+  {
+   "t": "anim",
+   "id": "recB",
+   "prop": "tx",
+   "at": [
+    "l5",
+    0.58
+   ],
+   "dur": 0.04,
+   "to": -30
+  },
+  {
+   "t": "anim",
+   "id": "recB",
+   "prop": "tx",
+   "at": [
+    "l5",
+    0.63
+   ],
+   "dur": 0.05,
+   "to": 0
+  },
+  {
+   "t": "muzzle",
+   "at": [
+    "l5",
+    0.74
+   ],
+   "x": 2000,
+   "y": 315,
+   "size": 0.65
+  },
+  {
+   "t": "anim",
+   "id": "recB",
+   "prop": "tx",
+   "at": [
+    "l5",
+    0.74
+   ],
+   "dur": 0.04,
+   "to": -30
+  },
+  {
+   "t": "anim",
+   "id": "recB",
+   "prop": "tx",
+   "at": [
+    "l5",
+    0.79
+   ],
+   "dur": 0.05,
+   "to": 0
+  },
+  {
+   "t": "muzzle",
+   "at": [
+    "l5",
+    0.9
+   ],
+   "x": 2000,
+   "y": 315,
+   "size": 0.65
+  },
+  {
+   "t": "anim",
+   "id": "recB",
+   "prop": "tx",
+   "at": [
+    "l5",
+    0.9
+   ],
+   "dur": 0.04,
+   "to": -30
+  },
+  {
+   "t": "anim",
+   "id": "recB",
+   "prop": "tx",
+   "at": [
+    "l5",
+    0.95
+   ],
+   "dur": 0.05,
+   "to": 0
+  },
+  {
+   "t": "spinring",
+   "at": "l5",
+   "until": "l5.end",
+   "x": 1600,
+   "y": 320,
+   "r": 250,
+   "color": "#43e08a",
+   "dash": "16 12",
+   "speed": 200
+  },
+  {
+   "t": "label",
+   "at": "l5@0.25",
+   "until": "l5.end",
+   "x": 1480,
+   "y": 315,
+   "label": "अपने आप",
+   "small": "AUTOMATIC",
+   "side": "top",
+   "color": "green"
+  },
+  {
+   "t": "cam",
+   "at": "l6",
+   "dur": 0.5,
+   "x": 480,
+   "y": 370,
+   "s": 1.05
+  },
+  {
+   "t": "label",
+   "at": "l6@0.05",
+   "until": "l6@0.45",
+   "x": 215,
+   "y": 470,
+   "label": "कपड़े की बेल्ट",
+   "small": "CLOTH BELT",
+   "side": "left",
+   "color": "ora"
+  },
+  {
+   "t": "muzzle",
+   "at": [
+    "l6",
+    0.15
+   ],
+   "x": 846,
+   "y": 300,
+   "size": 0.7
+  },
+  {
+   "t": "muzzle",
+   "at": [
+    "l6",
+    0.3
+   ],
+   "x": 846,
+   "y": 300,
+   "size": 0.7
+  },
+  {
+   "t": "muzzle",
+   "at": [
+    "l6",
+    0.45
+   ],
+   "x": 846,
+   "y": 300,
+   "size": 0.7
+  },
+  {
+   "t": "muzzle",
+   "at": [
+    "l6",
+    0.6
+   ],
+   "x": 846,
+   "y": 300,
+   "size": 0.7
+  },
+  {
+   "t": "muzzle",
+   "at": [
+    "l6",
+    0.75
+   ],
+   "x": 846,
+   "y": 300,
+   "size": 0.7
+  },
+  {
+   "t": "stamp",
+   "at": "l6@0.45",
+   "until": "l6.end",
+   "text": "~600",
+   "bigSize": 170,
+   "sub": "गोलियाँ हर मिनट",
+   "mono": "RATE OF FIRE"
+  },
+  {
+   "t": "cam",
+   "at": "l7",
+   "dur": 0.5,
+   "x": 2700,
+   "y": 320,
+   "s": 1.0
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l7"
+  },
+  {
+   "t": "hot",
+   "at": "l7@0.05",
+   "until": "l7.end",
+   "id": "barC"
+  },
+  {
+   "t": "anim",
+   "id": "bubC",
+   "prop": "op",
+   "at": "l7@0.1",
+   "dur": 0.3,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "bubC",
+   "prop": "ty",
+   "at": "l7@0.1",
+   "dur": 2.5,
+   "to": -40,
+   "ease": "lin"
+  },
+  {
+   "t": "anim",
+   "id": "steamC",
+   "prop": "op",
+   "at": "l7@0.3",
+   "dur": 0.3,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "steamC",
+   "prop": "ty",
+   "at": "l7@0.3",
+   "dur": 1.5,
+   "to": -40,
+   "ease": "lin"
+  },
+  {
+   "t": "label",
+   "at": "l7@0.05",
+   "until": "l7@0.45",
+   "x": 2600,
+   "y": 340,
+   "label": "गरम नली",
+   "small": "HOT BARREL",
+   "side": "bottom",
+   "color": "red"
+  },
+  {
+   "t": "label",
+   "at": "l7@0.45",
+   "until": "l7.end",
+   "x": 2700,
+   "y": 220,
+   "label": "पानी की जैकेट",
+   "small": "WATER JACKET",
+   "side": "top"
+  },
+  {
+   "t": "card",
+   "at": "l8",
+   "until": "l8.end",
+   "title": "वियना में एक सलाह",
+   "rows": [
+    {
+     "icon": "n",
+     "n": "1",
+     "text": "अमीर बनना है? हथियार बनाओ",
+     "tag": "LEGEND",
+     "at": "l8@0.15"
+    },
+    {
+     "icon": "ok",
+     "text": "1884 · मैक्सिम गन तैयार",
+     "tag": "1884",
+     "at": "l8@0.6",
+     "win": true
+    }
+   ]
+  },
+  {
+   "t": "cam",
+   "at": "l9",
+   "dur": 0.5,
+   "x": 560,
+   "y": 290,
+   "s": 1.0
+  },
+  {
+   "t": "muzzle",
+   "at": "l9@0.02",
+   "x": 846,
+   "y": 300,
+   "size": 1.0
+  },
+  {
+   "t": "anim",
+   "id": "smokeA",
+   "prop": "op",
+   "at": "l9@0.05",
+   "dur": 0.8,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "smokeA",
+   "prop": "sc",
+   "at": "l9@0.05",
+   "dur": 1.2,
+   "to": 1.25
+  },
+  {
+   "t": "label",
+   "at": "l9@0.2",
+   "until": "l9@0.5",
+   "x": 700,
+   "y": 260,
+   "label": "घना धुआँ",
+   "small": "THICK SMOKE",
+   "side": "top",
+   "color": "red"
+  },
+  {
+   "t": "endcard",
+   "at": "l9@0.5",
+   "title": "बिना धुएँ का बारूद"
+  }
+ ],
+ "subLang": "en"
+}

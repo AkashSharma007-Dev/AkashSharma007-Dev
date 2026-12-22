@@ -1,0 +1,586 @@
+{
+ "id": "ep15",
+ "ep": 15,
+ "total": 30,
+ "era": "1884",
+ "hook": {
+  "kicker": "पुरानी जंगों में इतना धुआँ क्यों?",
+  "title": "धुआँ कहाँ गया?"
+ },
+ "cover": {
+  "kicker": "1884 · फ़्रांस का कमाल",
+  "title": "धुआँ कहाँ गया?",
+  "pill": "बिना धुएँ का बारूद · Smokeless"
+ },
+ "compactKicker": "1884 · EP 15",
+ "compact": "बिना धुएँ का बारूद",
+ "frameTag": "X-RAY · SMOKELESS POWDER",
+ "frameTag2": "1884–1886",
+ "cam0": {
+  "x": 470,
+  "y": 330,
+  "s": 1.1
+ },
+ "coverT": 1.9,
+ "svg": "ep15.svg",
+ "speed": 1.15,
+ "tail": 2.4,
+ "lines": [
+  {
+   "id": "l1",
+   "say": "पुरानी जंगों में इतना धुआँ... आज कहाँ गया?",
+   "sub": "पुरानी जंगों में {इतना धुआँ}… आज {कहाँ गया}?",
+   "sub_en": "Old battles were {choked with smoke}… {where did it go}?"
+  },
+  {
+   "id": "l2",
+   "say": "काला बारूद जलकर, आधे से ज़्यादा, ठोस राख और धुआँ बन जाता है।",
+   "sub": "काला बारूद जलकर {आधे से ज़्यादा} ठोस {राख और धुआँ} बन जाता है।",
+   "sub_en": "Burning black powder turns {over half} of itself into {soot and smoke}."
+  },
+  {
+   "id": "l3",
+   "say": "कुछ गोलियों के बाद, सामने कुछ नहीं दिखता... और दुश्मन को, तुम्हारी जगह पता!",
+   "sub": "कुछ गोलियों के बाद {सामने कुछ नहीं दिखता}… और दुश्मन को {तुम्हारी जगह} पता!",
+   "sub_en": "A few shots in, {you can't see a thing}… and the enemy {knows where you are}!"
+  },
+  {
+   "id": "l4",
+   "say": "अठारह सौ चौरासी में, फ़्रांस के पॉल वियेल ने, बनाया नया बारूद: पूद्र बी।",
+   "sub": "1884 में फ़्रांस के {पॉल वियेल} ने बनाया नया बारूद: {Poudre B}।",
+   "sub_en": "In 1884, France's {Paul Vieille} made a new powder: {Poudre B}."
+  },
+  {
+   "id": "l5",
+   "say": "ये बना, रुई से! रुई को तेज़ाब में डुबोकर, बनी नाइट्रोसेल्यूलोज़।",
+   "sub": "ये बना {रुई} से! रुई को {तेज़ाब} में डुबोकर बनी {नाइट्रोसेल्यूलोज़}।",
+   "sub_en": "It came from {cotton}! Cotton soaked in {acid} becomes {nitrocellulose}."
+  },
+  {
+   "id": "l6",
+   "say": "ये जलकर, लगभग पूरा, गैस बन जाता है... न राख, न घना धुआँ।",
+   "sub": "ये जलकर लगभग {पूरा गैस} बन जाता है… न राख, न {घना धुआँ}।",
+   "sub_en": "It burns almost {entirely into gas}… no soot, no {thick smoke}."
+  },
+  {
+   "id": "l7",
+   "say": "और ताक़त? उतने ही वज़न में, करीब तीन गुना!",
+   "sub": "और ताक़त? उतने ही वज़न में {करीब तीन गुना}!",
+   "sub_en": "And the power? {About three times} for the same weight!"
+  },
+  {
+   "id": "l8",
+   "say": "अठारह सौ छियासठ: फ़्रांस की लेबेल, बिना धुएँ वाली, पहली फ़ौजी राइफ़ल!",
+   "sub": "1886: फ़्रांस की {Lebel}, बिना धुएँ वाली {पहली फ़ौजी राइफ़ल}!",
+   "sub_en": "1886: France's {Lebel} became the {first smokeless military rifle}!"
+  },
+  {
+   "id": "l9",
+   "say": "धुआँ गया, और आई एक मशहूर राइफ़ल... पुलिस वाली थ्री-नॉट-थ्री! कल शाम साढ़े सात बजे।",
+   "sub": "धुआँ गया, और आई एक मशहूर राइफ़ल… {पुलिस वाली .303}! कल शाम 7:30 बजे।",
+   "sub_en": "The smoke cleared, and in came a legend… {the police .303}! Tomorrow, 7:30 PM."
+  }
+ ],
+ "actions": [
+  {
+   "t": "set",
+   "id": "smokeA",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "smokeA",
+   "prop": "sc",
+   "v": 0.55,
+   "pivot": [
+    500,
+    300
+   ]
+  },
+  {
+   "t": "set",
+   "id": "residB",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "puffB",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "gasB",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "nfC",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "muzzle",
+   "at": 0.12,
+   "x": 240,
+   "y": 342,
+   "size": 0.7
+  },
+  {
+   "t": "muzzle",
+   "at": 0.28,
+   "x": 380,
+   "y": 342,
+   "size": 0.7
+  },
+  {
+   "t": "muzzle",
+   "at": 0.44,
+   "x": 520,
+   "y": 342,
+   "size": 0.7
+  },
+  {
+   "t": "muzzle",
+   "at": 0.6,
+   "x": 660,
+   "y": 342,
+   "size": 0.7
+  },
+  {
+   "t": "anim",
+   "id": "smokeA",
+   "prop": "op",
+   "at": 0.3,
+   "dur": 1.1,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "smokeA",
+   "prop": "sc",
+   "at": 0.3,
+   "dur": 1.8,
+   "to": 1.15,
+   "ease": "out"
+  },
+  {
+   "t": "qmark",
+   "at": 1.5,
+   "until": "l1.end",
+   "x": 470,
+   "y": 210,
+   "size": 110
+  },
+  {
+   "t": "cam",
+   "at": "l2",
+   "dur": 0.5,
+   "x": 1430,
+   "y": 320,
+   "s": 1.35
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l2"
+  },
+  {
+   "t": "label",
+   "at": "l2@0.1",
+   "until": "l2@0.5",
+   "x": 1430,
+   "y": 220,
+   "label": "काला बारूद",
+   "small": "BLACK POWDER",
+   "side": "top"
+  },
+  {
+   "t": "flash",
+   "at": "l2@0.3",
+   "x": 1430,
+   "y": 390,
+   "r": 110,
+   "dur": 0.5
+  },
+  {
+   "t": "anim",
+   "id": "grainsB",
+   "prop": "op",
+   "at": "l2@0.32",
+   "dur": 0.3,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "residB",
+   "prop": "op",
+   "at": "l2@0.34",
+   "dur": 0.4,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "puffB",
+   "prop": "op",
+   "at": "l2@0.34",
+   "dur": 0.4,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "puffB",
+   "prop": "ty",
+   "at": "l2@0.34",
+   "dur": 1.2,
+   "to": -50,
+   "ease": "out"
+  },
+  {
+   "t": "label",
+   "at": "l2@0.55",
+   "until": "l2.end",
+   "x": 1430,
+   "y": 376,
+   "label": "आधे से ज़्यादा ठोस",
+   "small": "~56% SOLIDS",
+   "side": "left",
+   "color": "red",
+   "dx": -120
+  },
+  {
+   "t": "cam",
+   "at": "l3",
+   "dur": 0.5,
+   "x": 470,
+   "y": 320,
+   "s": 1.1
+  },
+  {
+   "t": "muzzle",
+   "at": [
+    "l3",
+    0.06
+   ],
+   "x": 240,
+   "y": 342,
+   "size": 0.6
+  },
+  {
+   "t": "muzzle",
+   "at": [
+    "l3",
+    0.13
+   ],
+   "x": 380,
+   "y": 342,
+   "size": 0.6
+  },
+  {
+   "t": "muzzle",
+   "at": [
+    "l3",
+    0.2
+   ],
+   "x": 520,
+   "y": 342,
+   "size": 0.6
+  },
+  {
+   "t": "muzzle",
+   "at": [
+    "l3",
+    0.27
+   ],
+   "x": 660,
+   "y": 342,
+   "size": 0.6
+  },
+  {
+   "t": "anim",
+   "id": "smokeA",
+   "prop": "sc",
+   "at": "l3@0.1",
+   "dur": 1.2,
+   "to": 1.3,
+   "ease": "out"
+  },
+  {
+   "t": "label",
+   "at": "l3@0.12",
+   "until": "l3@0.5",
+   "x": 300,
+   "y": 250,
+   "label": "कुछ नहीं दिखता",
+   "small": "ZERO VISIBILITY",
+   "side": "top"
+  },
+  {
+   "t": "focus",
+   "at": "l3@0.55",
+   "until": "l3.end",
+   "x": 520,
+   "y": 290,
+   "r": 150,
+   "color": "red",
+   "label": "दुश्मन को जगह पता!",
+   "small": "POSITION GIVEN AWAY",
+   "side": "top"
+  },
+  {
+   "t": "stamp",
+   "at": "l4",
+   "until": "l4.end",
+   "text": "Poudre B",
+   "bigSize": 150,
+   "sub": "पहला कामयाब धुआँ-रहित बारूद · पॉल वियेल",
+   "mono": "FRANCE · 1884"
+  },
+  {
+   "t": "cam",
+   "at": "l5",
+   "dur": 0.5,
+   "x": 2600,
+   "y": 300,
+   "s": 1.35
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l5"
+  },
+  {
+   "t": "label",
+   "at": "l5@0.08",
+   "until": "l5@0.4",
+   "x": 2600,
+   "y": 120,
+   "label": "रुई",
+   "small": "COTTON",
+   "side": "top"
+  },
+  {
+   "t": "anim",
+   "id": "cottonC",
+   "prop": "ty",
+   "at": "l5@0.3",
+   "dur": 0.45,
+   "to": 220,
+   "ease": "in"
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": "l5@0.4"
+  },
+  {
+   "t": "label",
+   "at": "l5@0.4",
+   "until": "l5.end",
+   "x": 2720,
+   "y": 380,
+   "label": "तेज़ाब",
+   "small": "NITRIC + SULPHURIC ACID",
+   "side": "right",
+   "color": "green"
+  },
+  {
+   "t": "anim",
+   "id": "cottonC",
+   "prop": "op",
+   "at": "l5@0.6",
+   "dur": 0.3,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "nfC",
+   "prop": "op",
+   "at": "l5@0.62",
+   "dur": 0.3,
+   "to": 1
+  },
+  {
+   "t": "label",
+   "at": "l5@0.7",
+   "until": "l5.end",
+   "x": 2600,
+   "y": 420,
+   "label": "नाइट्रोसेल्यूलोज़",
+   "small": "NITROCELLULOSE",
+   "side": "bottom",
+   "color": "ora"
+  },
+  {
+   "t": "cam",
+   "at": "l6",
+   "dur": 0.5,
+   "x": 1890,
+   "y": 320,
+   "s": 1.35
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l6"
+  },
+  {
+   "t": "flash",
+   "at": "l6@0.15",
+   "x": 1890,
+   "y": 400,
+   "r": 110,
+   "dur": 0.5
+  },
+  {
+   "t": "anim",
+   "id": "flakesB",
+   "prop": "op",
+   "at": "l6@0.17",
+   "dur": 0.3,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "gasB",
+   "prop": "op",
+   "at": "l6@0.2",
+   "dur": 0.2,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "gasB",
+   "prop": "ty",
+   "at": "l6@0.2",
+   "dur": 0.9,
+   "to": -90,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "gasB",
+   "prop": "op",
+   "at": "l6@0.6",
+   "dur": 0.3,
+   "to": 0.35
+  },
+  {
+   "t": "label",
+   "at": "l6@0.3",
+   "until": "l6.end",
+   "x": 1890,
+   "y": 220,
+   "label": "लगभग सब गैस",
+   "small": "ALMOST ALL GAS",
+   "side": "top",
+   "color": "green"
+  },
+  {
+   "t": "card",
+   "at": "l7",
+   "until": "l7.end",
+   "title": "उतने ही वज़न में ताक़त",
+   "rows": [
+    {
+     "icon": "x",
+     "text": "काला बारूद",
+     "tag": "1×",
+     "at": "l7@0.2"
+    },
+    {
+     "icon": "ok",
+     "text": "Poudre B",
+     "tag": "≈3×",
+     "at": "l7@0.55",
+     "win": true
+    }
+   ]
+  },
+  {
+   "t": "stamp",
+   "at": "l8",
+   "until": "l8.end",
+   "text": "लेबेल · 1886",
+   "bigSize": 130,
+   "sub": "बिना धुएँ वाली पहली फ़ौजी राइफ़ल",
+   "mono": "FRANCE · FUSIL MLE 1886"
+  },
+  {
+   "t": "cam",
+   "at": "l9",
+   "dur": 0.5,
+   "x": 470,
+   "y": 320,
+   "s": 1.1
+  },
+  {
+   "t": "anim",
+   "id": "smokeA",
+   "prop": "op",
+   "at": "l9",
+   "dur": 0.45,
+   "to": 0
+  },
+  {
+   "t": "muzzle",
+   "at": [
+    "l9",
+    0.08
+   ],
+   "x": 240,
+   "y": 342,
+   "size": 0.5
+  },
+  {
+   "t": "muzzle",
+   "at": [
+    "l9",
+    0.16
+   ],
+   "x": 380,
+   "y": 342,
+   "size": 0.5
+  },
+  {
+   "t": "muzzle",
+   "at": [
+    "l9",
+    0.24
+   ],
+   "x": 520,
+   "y": 342,
+   "size": 0.5
+  },
+  {
+   "t": "muzzle",
+   "at": [
+    "l9",
+    0.32
+   ],
+   "x": 660,
+   "y": 342,
+   "size": 0.5
+  },
+  {
+   "t": "label",
+   "at": "l9@0.2",
+   "until": "l9@0.5",
+   "x": 470,
+   "y": 250,
+   "label": "साफ़ नज़ारा",
+   "small": "CLEAR VIEW",
+   "side": "top",
+   "color": "green"
+  },
+  {
+   "t": "endcard",
+   "at": "l9@0.5",
+   "title": "पुलिस वाली थ्री-नॉट-थ्री"
+  }
+ ],
+ "subLang": "en"
+}

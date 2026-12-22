@@ -1,0 +1,886 @@
+{
+ "id": "ep11",
+ "ep": 11,
+ "total": 30,
+ "era": "1866",
+ "hook": {
+  "kicker": "फ़िल्मों में गिरते खाली खोखे…",
+  "title": "पीतल का खोखा क्यों?"
+ },
+ "cover": {
+  "kicker": "हर गोली के पीछे",
+  "title": "पीतल का खोखा क्यों?",
+  "pill": "धातु का कारतूस · Brass Case"
+ },
+ "compactKicker": "1866 · EP 11",
+ "compact": "पीतल का कारतूस",
+ "frameTag": "X-RAY · METALLIC CARTRIDGE",
+ "frameTag2": "1857–1866",
+ "cam0": {
+  "x": 470,
+  "y": 330,
+  "s": 1.1
+ },
+ "coverT": 0.42,
+ "svg": "ep11.svg",
+ "speed": 1.15,
+ "tail": 2.4,
+ "lines": [
+  {
+   "id": "l1",
+   "say": "फ़िल्मों में गिरते, ये पीतल के खोखे... आए कहाँ से?",
+   "sub": "फ़िल्मों में गिरते ये {पीतल के खोखे}… आए कहाँ से?",
+   "sub_en": "Those {brass cases} falling in movies… where did they come from?"
+  },
+  {
+   "id": "l2",
+   "say": "सुई वाली बंदूक का कारतूस, कागज़ का था... पीछे से गैस लीक होती थी।",
+   "sub": "सुई वाली बंदूक का कारतूस {कागज़} का था… पीछे से {गैस लीक} होती थी।",
+   "sub_en": "The needle gun used a {paper} cartridge… and {gas leaked} out the back."
+  },
+  {
+   "id": "l3",
+   "say": "हल निकला: गोली, बारूद और टोपी, तीनों को, एक धातु के खोखे में बंद करो।",
+   "sub": "हल: {गोली, बारूद और टोपी}… तीनों को एक {धातु के खोखे} में बंद करो।",
+   "sub_en": "The fix: seal {bullet, powder and primer}… all in one {metal case}."
+  },
+  {
+   "id": "l4",
+   "say": "पहले आया रिमफ़ायर, मसाला खोखे के किनारे में... अठारह सौ सत्तावन में।",
+   "sub": "पहले आया {रिमफ़ायर}: मसाला खोखे के {किनारे} में… 1857 में।",
+   "sub_en": "First came {rimfire}: the priming sat inside the {rim}… in 1857."
+  },
+  {
+   "id": "l5",
+   "say": "फिर अठारह सौ छियासठ में, सेंटरफ़ायर: बीच में टोपी... एपिसोड छह वाली!",
+   "sub": "1866 में {सेंटरफ़ायर}: बीच में टोपी… {EP 06 वाली}!",
+   "sub_en": "1866 brought {centrefire}: a primer in the middle… {the cap from EP 06}!"
+  },
+  {
+   "id": "l6",
+   "say": "धमाके पर पीतल फूलकर, दीवारों से चिपक जाता है... और गैस का रास्ता बंद!",
+   "sub": "धमाके पर पीतल {फूलकर} दीवारों से चिपक जाता है… {गैस का रास्ता बंद}!",
+   "sub_en": "On firing, the brass {swells} against the walls… and {seals the gas in}!"
+  },
+  {
+   "id": "l7",
+   "say": "फिर थोड़ा सिकुड़कर, आसानी से बाहर... यही है, वो खाली खोखा।",
+   "sub": "फिर थोड़ा {सिकुड़कर} आसानी से बाहर… यही है वो {खाली खोखा}।",
+   "sub_en": "Then it {springs back} and slides out… that is the {empty case}."
+  },
+  {
+   "id": "l8",
+   "say": "उसी दौर में, अंग्रेज़ों की एनफ़ील्ड, स्नाइडर बनी... पीतल के कारतूस वाली।",
+   "sub": "उसी दौर में अंग्रेज़ों की {Enfield} बनी {Snider}… {पीतल के कारतूस} वाली।",
+   "sub_en": "Around then, the British {Enfield} became the {Snider}… firing {brass cartridges}."
+  },
+  {
+   "id": "l9",
+   "say": "पर हर गोली के बाद, फिर से भरना? हफ़्ते भर चलने वाली राइफ़ल, कल शाम साढ़े सात बजे।",
+   "sub": "पर हर गोली के बाद फिर से भरना? {हफ़्ते भर चलने वाली राइफ़ल}, कल शाम 7:30 बजे।",
+   "sub_en": "But reload after every single shot? {A rifle that fires all week}: tomorrow, 7:30 PM."
+  }
+ ],
+ "actions": [
+  {
+   "t": "set",
+   "id": "fc1",
+   "prop": "ty",
+   "v": -408
+  },
+  {
+   "t": "set",
+   "id": "fc1",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    250,
+    468
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "fc1",
+   "prop": "ty",
+   "at": 0.0,
+   "dur": 0.5,
+   "to": 0,
+   "ease": "in"
+  },
+  {
+   "t": "anim",
+   "id": "fc1",
+   "prop": "rot",
+   "at": 0.0,
+   "dur": 0.5,
+   "to": 540,
+   "ease": "lin"
+  },
+  {
+   "t": "anim",
+   "id": "fc1",
+   "prop": "ty",
+   "at": 0.5,
+   "dur": 0.1,
+   "to": -30,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "fc1",
+   "prop": "ty",
+   "at": 0.6,
+   "dur": 0.1,
+   "to": 0,
+   "ease": "in"
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": 0.5
+  },
+  {
+   "t": "set",
+   "id": "fc2",
+   "prop": "ty",
+   "v": -454
+  },
+  {
+   "t": "set",
+   "id": "fc2",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    370,
+    474
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "fc2",
+   "prop": "ty",
+   "at": 0.13,
+   "dur": 0.5,
+   "to": 0,
+   "ease": "in"
+  },
+  {
+   "t": "anim",
+   "id": "fc2",
+   "prop": "rot",
+   "at": 0.13,
+   "dur": 0.5,
+   "to": 577,
+   "ease": "lin"
+  },
+  {
+   "t": "anim",
+   "id": "fc2",
+   "prop": "ty",
+   "at": 0.63,
+   "dur": 0.1,
+   "to": -30,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "fc2",
+   "prop": "ty",
+   "at": 0.73,
+   "dur": 0.1,
+   "to": 0,
+   "ease": "in"
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": 0.63
+  },
+  {
+   "t": "set",
+   "id": "fc3",
+   "prop": "ty",
+   "v": -482
+  },
+  {
+   "t": "set",
+   "id": "fc3",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    470,
+    462
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "fc3",
+   "prop": "ty",
+   "at": 0.26,
+   "dur": 0.5,
+   "to": 0,
+   "ease": "in"
+  },
+  {
+   "t": "anim",
+   "id": "fc3",
+   "prop": "rot",
+   "at": 0.26,
+   "dur": 0.5,
+   "to": 614,
+   "ease": "lin"
+  },
+  {
+   "t": "anim",
+   "id": "fc3",
+   "prop": "ty",
+   "at": 0.76,
+   "dur": 0.1,
+   "to": -30,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "fc3",
+   "prop": "ty",
+   "at": 0.86,
+   "dur": 0.1,
+   "to": 0,
+   "ease": "in"
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": 0.76
+  },
+  {
+   "t": "set",
+   "id": "fc4",
+   "prop": "ty",
+   "v": -416
+  },
+  {
+   "t": "set",
+   "id": "fc4",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    560,
+    476
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "fc4",
+   "prop": "ty",
+   "at": 0.39,
+   "dur": 0.5,
+   "to": 0,
+   "ease": "in"
+  },
+  {
+   "t": "anim",
+   "id": "fc4",
+   "prop": "rot",
+   "at": 0.39,
+   "dur": 0.5,
+   "to": 651,
+   "ease": "lin"
+  },
+  {
+   "t": "anim",
+   "id": "fc4",
+   "prop": "ty",
+   "at": 0.89,
+   "dur": 0.1,
+   "to": -30,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "fc4",
+   "prop": "ty",
+   "at": 0.99,
+   "dur": 0.1,
+   "to": 0,
+   "ease": "in"
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": 0.89
+  },
+  {
+   "t": "set",
+   "id": "fc5",
+   "prop": "ty",
+   "v": -446
+  },
+  {
+   "t": "set",
+   "id": "fc5",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    660,
+    466
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "fc5",
+   "prop": "ty",
+   "at": 0.52,
+   "dur": 0.5,
+   "to": 0,
+   "ease": "in"
+  },
+  {
+   "t": "anim",
+   "id": "fc5",
+   "prop": "rot",
+   "at": 0.52,
+   "dur": 0.5,
+   "to": 688,
+   "ease": "lin"
+  },
+  {
+   "t": "anim",
+   "id": "fc5",
+   "prop": "ty",
+   "at": 1.02,
+   "dur": 0.1,
+   "to": -30,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "fc5",
+   "prop": "ty",
+   "at": 1.12,
+   "dur": 0.1,
+   "to": 0,
+   "ease": "in"
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": 1.02
+  },
+  {
+   "t": "set",
+   "id": "fc6",
+   "prop": "ty",
+   "v": -494
+  },
+  {
+   "t": "set",
+   "id": "fc6",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    760,
+    474
+   ]
+  },
+  {
+   "t": "anim",
+   "id": "fc6",
+   "prop": "ty",
+   "at": 0.65,
+   "dur": 0.5,
+   "to": 0,
+   "ease": "in"
+  },
+  {
+   "t": "anim",
+   "id": "fc6",
+   "prop": "rot",
+   "at": 0.65,
+   "dur": 0.5,
+   "to": 725,
+   "ease": "lin"
+  },
+  {
+   "t": "anim",
+   "id": "fc6",
+   "prop": "ty",
+   "at": 1.15,
+   "dur": 0.1,
+   "to": -30,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "fc6",
+   "prop": "ty",
+   "at": 1.25,
+   "dur": 0.1,
+   "to": 0,
+   "ease": "in"
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": 1.15
+  },
+  {
+   "t": "qmark",
+   "at": 0.75,
+   "until": "l1.end",
+   "x": 470,
+   "y": 240,
+   "size": 110
+  },
+  {
+   "t": "cam",
+   "at": "l2",
+   "dur": 0.5,
+   "x": 1290,
+   "y": 30,
+   "s": 1.6
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l2"
+  },
+  {
+   "t": "label",
+   "at": "l2@0.12",
+   "until": "l2@0.6",
+   "x": 1290,
+   "y": 56,
+   "label": "कागज़ का कारतूस",
+   "small": "PAPER CARTRIDGE",
+   "side": "bottom"
+  },
+  {
+   "t": "sparks",
+   "at": "l2@0.55",
+   "x": 1180,
+   "y": 28,
+   "n": 16,
+   "spread": [
+    150,
+    215
+   ],
+   "speed": [
+    60,
+    150
+   ],
+   "life": 0.7,
+   "g": -120,
+   "w": 4
+  },
+  {
+   "t": "sparks",
+   "at": "l2@0.72",
+   "x": 1180,
+   "y": 28,
+   "n": 16,
+   "spread": [
+    150,
+    215
+   ],
+   "speed": [
+    60,
+    150
+   ],
+   "life": 0.7,
+   "g": -120,
+   "w": 4
+  },
+  {
+   "t": "flash",
+   "at": "l2@0.55",
+   "x": 1180,
+   "y": 28,
+   "r": 40,
+   "dur": 0.35
+  },
+  {
+   "t": "label",
+   "at": "l2@0.6",
+   "until": "l2.end",
+   "x": 1180,
+   "y": 28,
+   "label": "गैस लीक",
+   "small": "GAS LEAK",
+   "side": "top",
+   "color": "red"
+  },
+  {
+   "t": "cam",
+   "at": "l3",
+   "dur": 0.5,
+   "x": 1590,
+   "y": 380,
+   "s": 1.35
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l3"
+  },
+  {
+   "t": "draw",
+   "at": "l3@0.05",
+   "ids": [
+    "caseOut",
+    "rimB"
+   ],
+   "dur": 0.8
+  },
+  {
+   "t": "label",
+   "at": "l3@0.12",
+   "until": "l3.end",
+   "x": 1740,
+   "y": 380,
+   "label": "गोली",
+   "small": "BULLET",
+   "side": "top",
+   "dx": 30
+  },
+  {
+   "t": "label",
+   "at": "l3@0.3",
+   "until": "l3.end",
+   "x": 1520,
+   "y": 380,
+   "label": "बारूद",
+   "small": "POWDER",
+   "side": "top",
+   "color": "ora",
+   "dx": -30
+  },
+  {
+   "t": "label",
+   "at": "l3@0.48",
+   "until": "l3.end",
+   "x": 1390,
+   "y": 380,
+   "label": "टोपी",
+   "small": "PRIMER",
+   "side": "left"
+  },
+  {
+   "t": "label",
+   "at": "l3@0.66",
+   "until": "l3.end",
+   "x": 1560,
+   "y": 435,
+   "label": "धातु का खोखा",
+   "small": "METAL CASE",
+   "side": "bottom",
+   "color": "green"
+  },
+  {
+   "t": "cam",
+   "at": "l4",
+   "dur": 0.5,
+   "x": 2480,
+   "y": 330,
+   "s": 1.25
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l4"
+  },
+  {
+   "t": "hot",
+   "at": "l4@0.1",
+   "until": "l4.end",
+   "id": "rimRing"
+  },
+  {
+   "t": "focus",
+   "at": "l4@0.2",
+   "until": "l4.end",
+   "x": 2480,
+   "y": 230,
+   "r": 18,
+   "label": "रिमफ़ायर",
+   "small": "SMITH & WESSON · 1857",
+   "side": "top"
+  },
+  {
+   "t": "flash",
+   "at": "l4@0.24",
+   "x": 2480,
+   "y": 230,
+   "r": 44,
+   "dur": 0.35
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": "l4@0.24"
+  },
+  {
+   "t": "label",
+   "at": "l4@0.5",
+   "until": "l4.end",
+   "x": 2480,
+   "y": 430,
+   "label": "किनारे में मसाला",
+   "small": "PRIMING IN THE RIM",
+   "side": "bottom",
+   "color": "ora"
+  },
+  {
+   "t": "cam",
+   "at": "l5",
+   "dur": 0.5,
+   "x": 2860,
+   "y": 330,
+   "s": 1.25
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l5"
+  },
+  {
+   "t": "focus",
+   "at": "l5@0.1",
+   "until": "l5@0.6",
+   "x": 2860,
+   "y": 330,
+   "r": 34,
+   "label": "सेंटरफ़ायर",
+   "small": "CENTREFIRE · 1866",
+   "side": "top"
+  },
+  {
+   "t": "hot",
+   "at": "l5@0.2",
+   "until": "l5.end",
+   "id": "cfPrimer"
+  },
+  {
+   "t": "flash",
+   "at": "l5@0.3",
+   "x": 2860,
+   "y": 330,
+   "r": 54,
+   "dur": 0.35
+  },
+  {
+   "t": "sfx",
+   "id": "click",
+   "at": "l5@0.3"
+  },
+  {
+   "t": "label",
+   "at": "l5@0.6",
+   "until": "l5.end",
+   "x": 2860,
+   "y": 356,
+   "label": "EP 06 वाली टोपी",
+   "small": "THE PERCUSSION CAP",
+   "side": "bottom",
+   "color": "ora"
+  },
+  {
+   "t": "cam",
+   "at": "l6",
+   "dur": 0.5,
+   "x": 3770,
+   "y": 340,
+   "s": 1.12
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l6"
+  },
+  {
+   "t": "set",
+   "id": "caseD",
+   "prop": "sc",
+   "v": 1,
+   "pivot": [
+    3680,
+    340
+   ]
+  },
+  {
+   "t": "set",
+   "id": "arrowsD",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "flash",
+   "at": "l6@0.08",
+   "x": 3660,
+   "y": 340,
+   "r": 130,
+   "dur": 0.5
+  },
+  {
+   "t": "anim",
+   "id": "caseD",
+   "prop": "sc",
+   "at": "l6@0.1",
+   "dur": 0.12,
+   "to": 1.045
+  },
+  {
+   "t": "anim",
+   "id": "arrowsD",
+   "prop": "op",
+   "at": "l6@0.14",
+   "dur": 0.15,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "bulD",
+   "prop": "tx",
+   "at": "l6@0.1",
+   "dur": 0.3,
+   "to": 420,
+   "ease": "in"
+  },
+  {
+   "t": "muzzle",
+   "at": "l6@0.3",
+   "x": 4126,
+   "y": 340,
+   "size": 0.8
+  },
+  {
+   "t": "label",
+   "at": "l6@0.2",
+   "until": "l6@0.6",
+   "x": 3680,
+   "y": 272,
+   "label": "पीतल फूला",
+   "small": "BRASS EXPANDS",
+   "side": "top",
+   "color": "ora"
+  },
+  {
+   "t": "label",
+   "at": "l6@0.62",
+   "until": "l6.end",
+   "x": 3516,
+   "y": 340,
+   "label": "गैस बंद",
+   "small": "GAS SEALED",
+   "side": "left",
+   "color": "green"
+  },
+  {
+   "t": "anim",
+   "id": "caseD",
+   "prop": "sc",
+   "at": "l7@0.04",
+   "dur": 0.25,
+   "to": 1
+  },
+  {
+   "t": "anim",
+   "id": "arrowsD",
+   "prop": "op",
+   "at": "l7@0.04",
+   "dur": 0.2,
+   "to": 0
+  },
+  {
+   "t": "label",
+   "at": "l7@0.06",
+   "until": "l7@0.42",
+   "x": 3680,
+   "y": 272,
+   "label": "थोड़ा सिकुड़ा",
+   "small": "SPRINGS BACK",
+   "side": "top"
+  },
+  {
+   "t": "anim",
+   "id": "breech",
+   "prop": "tx",
+   "at": "l7@0.25",
+   "dur": 0.3,
+   "to": -170
+  },
+  {
+   "t": "cam",
+   "at": "l7@0.3",
+   "dur": 0.5,
+   "x": 3640,
+   "y": 380,
+   "s": 1.12
+  },
+  {
+   "t": "anim",
+   "id": "caseD",
+   "prop": "tx",
+   "at": "l7@0.34",
+   "dur": 0.4,
+   "to": -300,
+   "ease": "in"
+  },
+  {
+   "t": "anim",
+   "id": "caseD",
+   "prop": "ty",
+   "at": "l7@0.5",
+   "dur": 0.3,
+   "to": 150,
+   "ease": "in"
+  },
+  {
+   "t": "anim",
+   "id": "caseD",
+   "prop": "rot",
+   "at": "l7@0.46",
+   "dur": 0.34,
+   "to": -32
+  },
+  {
+   "t": "sfx",
+   "id": "hit",
+   "at": "l7@0.82"
+  },
+  {
+   "t": "label",
+   "at": "l7@0.62",
+   "until": "l7.end",
+   "x": 3380,
+   "y": 492,
+   "label": "खाली खोखा",
+   "small": "EMPTY CASE",
+   "side": "top",
+   "color": "red"
+  },
+  {
+   "t": "stamp",
+   "at": "l8",
+   "until": "l8.end",
+   "text": "स्नाइडर-एनफ़ील्ड",
+   "bigSize": 104,
+   "sub": "एनफ़ील्ड का नया रूप · पीतल के कारतूस वाली",
+   "mono": "BRITISH ARMY · 1866"
+  },
+  {
+   "t": "cam",
+   "at": "l9",
+   "dur": 0.5,
+   "x": 470,
+   "y": 330,
+   "s": 1.1
+  },
+  {
+   "t": "endcard",
+   "at": "l9@0.42",
+   "title": "हफ़्ते भर चलने वाली राइफ़ल"
+  }
+ ],
+ "subLang": "en"
+}

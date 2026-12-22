@@ -10,7 +10,7 @@ This makes the 9:16 explainer reels for the Instagram series **बारूद �
 
 Everything runs offline on your own machine, with no paid APIs.
 
-EP05–EP09 (flintlock, percussion cap, rifling, Colt revolver, the 1857 cartridge) were made with this code in December 2026.
+EP05–EP19 were made with this code in December 2026: flintlock, percussion cap, rifling, Colt revolver, the 1857 cartridge, Dreyse needle gun, brass cartridge, Henry lever-action, Gatling gun, Maxim gun, smokeless powder, .303 Lee-Enfield, Colt 1903 ("Bamtul Bukhara"), silencer and Thompson.
 
 ## What's in this folder
 
@@ -18,10 +18,10 @@ EP05–EP09 (flintlock, percussion cap, rifling, Colt revolver, the 1857 cartrid
 |---|---|
 | `engine/` | `template.html` and `engine.js`. They draw the frame for any time `t`: camera, labels, cards and subtitles. |
 | `tools/` | The pipeline scripts (see below). |
-| `episodes/` | For each episode, a script (`epNN.json`) and a diagram (`epNN.svg`), plus the Python generators for the bigger diagrams. |
+| `episodes/` | For each episode, a script (`epNN.json`) and a diagram (`epNN.svg`). EP07–EP09 have a Python generator for the diagram. From EP10 on, `gen_epNN.py` writes both files, using the shared helpers in `epkit.py`. |
 | `music/` | The three original tracks as MIDI, and track A (रहस्य, the one in use) as FLAC. |
 | `fonts/` | Baloo 2, Mukta, Rajdhani and JetBrains Mono, under the SIL Open Font License (licence files included). |
-| `posts/` | Covers, bilingual captions, and the posting calendar for 22–25 Dec 2026. |
+| `posts/` | Covers, bilingual captions, and the posting calendars for 22–25 Dec 2026 and 26 Dec 2026–4 Jan 2027. |
 
 ## Setup (once)
 
@@ -82,9 +82,17 @@ Leave out the music file to get a version without music (for example, to add a s
 
 To rebuild the music: `python -I tools/music.py <folder>`. This writes the three tracks from the code. Set `SOUNDFONT` if FluidR3_GM.sf2 is not in `/usr/share/sounds/sf2/`.
 
+To change EP10 or later, edit its generator and run it first, because it overwrites the two episode files:
+
+```sh
+python3 episodes/gen_ep10.py
+```
+
+Before saving, the generator checks that every animated part exists in the diagram, every time reference points to a real line, and the voice text has no digits or Latin letters.
+
 ## Captions and calendar
 
-`python posts/captions.py posts` rewrites the five caption files. Each caption has:
+`python posts/captions.py posts` rewrites the caption files (EP05–EP19). Each caption has:
 
 - a keyword-first English line, then the Hindi line
 - the English text, then the Hindi text
@@ -93,7 +101,12 @@ To rebuild the music: `python -I tools/music.py <folder>`. This writes the three
 
 The script refuses captions over 2,200 characters, with more than 5 hashtags, or with "comment / tag / share" bait.
 
-`python posts/calendar.py posts/Hathiyar-XRay_Dec22-25_v2.ics` rebuilds the reminders: 7:30 PM IST each day, a 15-minute alert, and the caption inside the event.
+`python posts/calendar.py` rebuilds the reminders: 7:30 PM IST each day, a 15-minute alert, and the caption inside the event.
+
+```sh
+python posts/calendar.py posts/Hathiyar-XRay_Dec22-25_v2.ics         # EP06–EP09
+python posts/calendar.py posts/Hathiyar-XRay_Dec26-Jan04.ics dec26   # EP10–EP19
+```
 
 ## Episode format (`episodes/epNN.json`)
 

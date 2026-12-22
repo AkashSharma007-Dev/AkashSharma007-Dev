@@ -1,0 +1,413 @@
+{
+ "id": "ep17",
+ "ep": 17,
+ "total": 30,
+ "era": "1903",
+ "hook": {
+  "kicker": "चंद्रशेखर आज़ाद की पिस्तौल",
+  "title": "‘बमतुल बुख़ारा’?"
+ },
+ "cover": {
+  "kicker": "चंद्रशेखर आज़ाद की पिस्तौल",
+  "title": "बमतुल बुख़ारा",
+  "pill": "Colt 1903 · सेमी-ऑटोमैटिक"
+ },
+ "compactKicker": "1903 · EP 17",
+ "compact": "बमतुल बुख़ारा",
+ "frameTag": "X-RAY · COLT MODEL 1903",
+ "frameTag2": ".32 ACP",
+ "cam0": {
+  "x": 480,
+  "y": 390,
+  "s": 1.12
+ },
+ "coverT": 1.6,
+ "svg": "ep17.svg",
+ "speed": 1.15,
+ "tail": 2.4,
+ "lines": [
+  {
+   "id": "l1",
+   "say": "कहा जाता है, चंद्रशेखर आज़ाद, अपनी पिस्तौल को, बमतुल बुख़ारा कहते थे!",
+   "sub": "कहा जाता है, {चंद्रशेखर आज़ाद} अपनी पिस्तौल को {बमतुल बुख़ारा} कहते थे!",
+   "sub_en": "Legend says {Chandrashekhar Azad} called his pistol {\"Bamtul Bukhara\"}!"
+  },
+  {
+   "id": "l2",
+   "say": "ये पिस्तौल आज, प्रयागराज के, इलाहाबाद संग्रहालय में रखी है।",
+   "sub": "ये पिस्तौल आज {प्रयागराज} के {इलाहाबाद संग्रहालय} में रखी है।",
+   "sub_en": "Today it rests in the {Allahabad Museum}, {Prayagraj}."
+  },
+  {
+   "id": "l3",
+   "say": "संग्रहालय बताता है: अमेरिकी कोल्ट, उन्नीस सौ तीन मॉडल, बत्तीस बोर।",
+   "sub": "संग्रहालय के मुताबिक़: अमेरिकी {Colt}, मॉडल {1903}, {.32 बोर}।",
+   "sub_en": "The museum lists it as an American {Colt Model 1903}, {.32 calibre}."
+  },
+  {
+   "id": "l4",
+   "say": "इसे डिज़ाइन किया, जॉन ब्राउनिंग ने... हैंडल में, आठ गोलियाँ।",
+   "sub": "डिज़ाइन: {जॉन ब्राउनिंग}… हैंडल में {8 गोलियाँ}।",
+   "sub_en": "Designed by {John Browning}… with {8 rounds} in the grip."
+  },
+  {
+   "id": "l5",
+   "say": "गोली चलते ही, धमाके का धक्का, स्लाइड को पीछे फेंकता है... खोखा बाहर!",
+   "sub": "गोली चलते ही {धमाके का धक्का} स्लाइड को पीछे फेंकता है… {खोखा बाहर}!",
+   "sub_en": "The shot's {blast} throws the slide back… {out flies the case}!"
+  },
+  {
+   "id": "l6",
+   "say": "स्प्रिंग स्लाइड को वापस लाती है... और नई गोली, अपने आप अंदर।",
+   "sub": "{स्प्रिंग} स्लाइड को वापस लाती है… और {नई गोली अपने आप} अंदर।",
+   "sub_en": "A {spring} returns the slide… and {loads the next round itself}."
+  },
+  {
+   "id": "l7",
+   "say": "हर बार ट्रिगर दबाओ, एक गोली... इसे कहते हैं, सेमी-ऑटोमैटिक।",
+   "sub": "हर बार ट्रिगर दबाओ, {एक गोली}… इसे कहते हैं {सेमी-ऑटोमैटिक}।",
+   "sub_en": "One trigger pull, {one shot}… that is {semi-automatic}."
+  },
+  {
+   "id": "l8",
+   "say": "आज़ाद ने क़सम खाई थी, कभी ज़िंदा नहीं पकड़े जाएँगे... और वो, आख़िर तक आज़ाद रहे।",
+   "sub": "आज़ाद की क़सम थी: {कभी ज़िंदा नहीं पकड़े जाएँगे}… और वो {आख़िर तक आज़ाद} रहे।",
+   "sub_en": "Azad vowed {never to be taken alive}… and he {stayed free to the end}."
+  },
+  {
+   "id": "l9",
+   "say": "और फ़िल्मों वाला साइलेंसर... क्या सच में, आवाज़ गायब करता है? कल शाम साढ़े सात बजे।",
+   "sub": "और फ़िल्मों वाला {साइलेंसर}… क्या सच में आवाज़ {गायब} करता है? कल शाम 7:30 बजे।",
+   "sub_en": "And the movie {silencer}… does it really {erase} the sound? Tomorrow, 7:30 PM."
+  }
+ ],
+ "actions": [
+  {
+   "t": "set",
+   "id": "museum",
+   "prop": "op",
+   "v": 0
+  },
+  {
+   "t": "set",
+   "id": "caseA",
+   "prop": "rot",
+   "v": 0,
+   "pivot": [
+    456,
+    269
+   ]
+  },
+  {
+   "t": "draw",
+   "at": 0.05,
+   "ids": [
+    "slideP",
+    "frameP"
+   ],
+   "dur": 1.0
+  },
+  {
+   "t": "qmark",
+   "at": 1.2,
+   "until": "l1@0.6",
+   "x": 480,
+   "y": 160,
+   "size": 90
+  },
+  {
+   "t": "label",
+   "at": "l1@0.6",
+   "until": "l1.end",
+   "x": 480,
+   "y": 232,
+   "label": "बमतुल बुख़ारा",
+   "small": "“BAMTUL BUKHARA”",
+   "side": "top",
+   "color": "ora"
+  },
+  {
+   "t": "anim",
+   "id": "museum",
+   "prop": "op",
+   "at": "l2@0.05",
+   "dur": 0.4,
+   "to": 1
+  },
+  {
+   "t": "sfx",
+   "id": "whoosh",
+   "at": "l2@0.05"
+  },
+  {
+   "t": "label",
+   "at": "l2@0.25",
+   "until": "l2.end",
+   "x": 480,
+   "y": 170,
+   "label": "इलाहाबाद संग्रहालय",
+   "small": "ALLAHABAD MUSEUM · PRAYAGRAJ",
+   "side": "top"
+  },
+  {
+   "t": "label",
+   "at": "l3@0.1",
+   "until": "l3.end",
+   "x": 360,
+   "y": 232,
+   "label": "कोल्ट · 1903",
+   "small": "COLT MODEL 1903 · USA",
+   "side": "top"
+  },
+  {
+   "t": "label",
+   "at": "l3@0.55",
+   "until": "l3.end",
+   "x": 762,
+   "y": 269,
+   "label": ".32 बोर",
+   "small": ".32 ACP",
+   "side": "right",
+   "color": "ora"
+  },
+  {
+   "t": "label",
+   "at": "l4@0.03",
+   "until": "l4@0.42",
+   "x": 560,
+   "y": 232,
+   "label": "जॉन ब्राउनिंग",
+   "small": "DESIGNER · JOHN M. BROWNING",
+   "side": "top"
+  },
+  {
+   "t": "cam",
+   "at": "l4@0.42",
+   "dur": 0.45,
+   "x": 330,
+   "y": 440,
+   "s": 1.35
+  },
+  {
+   "t": "hot",
+   "at": "l4@0.55",
+   "until": "l4.end",
+   "id": "magRest"
+  },
+  {
+   "t": "label",
+   "at": "l4@0.55",
+   "until": "l4.end",
+   "x": 360,
+   "y": 450,
+   "label": "8 गोलियाँ",
+   "small": "8-ROUND MAGAZINE",
+   "side": "right",
+   "color": "ora"
+  },
+  {
+   "t": "cam",
+   "at": "l5",
+   "dur": 0.4,
+   "x": 500,
+   "y": 320,
+   "s": 1.1
+  },
+  {
+   "t": "flash",
+   "at": "l5@0.2",
+   "x": 762,
+   "y": 269,
+   "r": 60,
+   "dur": 0.3
+  },
+  {
+   "t": "muzzle",
+   "at": "l5@0.21",
+   "x": 762,
+   "y": 269,
+   "size": 0.6
+  },
+  {
+   "t": "anim",
+   "id": "slideA",
+   "prop": "tx",
+   "at": "l5@0.22",
+   "dur": 0.08,
+   "to": -120
+  },
+  {
+   "t": "anim",
+   "id": "caseA",
+   "prop": "tx",
+   "at": "l5@0.22",
+   "dur": 0.08,
+   "to": -40
+  },
+  {
+   "t": "anim",
+   "id": "caseA",
+   "prop": "ty",
+   "at": "l5@0.32",
+   "dur": 0.4,
+   "to": -230,
+   "ease": "out"
+  },
+  {
+   "t": "anim",
+   "id": "caseA",
+   "prop": "tx",
+   "at": "l5@0.32",
+   "dur": 0.4,
+   "to": 60
+  },
+  {
+   "t": "anim",
+   "id": "caseA",
+   "prop": "rot",
+   "at": "l5@0.32",
+   "dur": 0.4,
+   "to": 220
+  },
+  {
+   "t": "anim",
+   "id": "caseA",
+   "prop": "op",
+   "at": "l5@0.6",
+   "dur": 0.12,
+   "to": 0
+  },
+  {
+   "t": "hot",
+   "at": "l5@0.24",
+   "until": "l5.end",
+   "id": "sprA"
+  },
+  {
+   "t": "label",
+   "at": "l5@0.3",
+   "until": "l5@0.7",
+   "x": 300,
+   "y": 232,
+   "label": "स्लाइड पीछे",
+   "small": "SLIDE BLOWS BACK",
+   "side": "top",
+   "color": "red"
+  },
+  {
+   "t": "label",
+   "at": "l5@0.6",
+   "until": "l5.end",
+   "x": 560,
+   "y": 232,
+   "label": "खोखा बाहर",
+   "small": "EMPTY CASE OUT",
+   "side": "top",
+   "color": "red"
+  },
+  {
+   "t": "label",
+   "at": "l6@0.05",
+   "until": "l6@0.5",
+   "x": 590,
+   "y": 330,
+   "label": "स्प्रिंग",
+   "small": "RECOIL SPRING",
+   "side": "bottom"
+  },
+  {
+   "t": "anim",
+   "id": "slideA",
+   "prop": "tx",
+   "at": "l6@0.12",
+   "dur": 0.22,
+   "to": 0
+  },
+  {
+   "t": "anim",
+   "id": "rndA",
+   "prop": "ty",
+   "at": "l6@0.14",
+   "dur": 0.18,
+   "to": -81
+  },
+  {
+   "t": "anim",
+   "id": "rndA",
+   "prop": "tx",
+   "at": "l6@0.18",
+   "dur": 0.18,
+   "to": 154
+  },
+  {
+   "t": "anim",
+   "id": "magRest",
+   "prop": "ty",
+   "at": "l6@0.3",
+   "dur": 0.15,
+   "to": -24
+  },
+  {
+   "t": "label",
+   "at": "l6@0.5",
+   "until": "l6.end",
+   "x": 470,
+   "y": 269,
+   "label": "नई गोली अंदर",
+   "small": "NEXT ROUND CHAMBERED",
+   "side": "bottom",
+   "color": "green"
+  },
+  {
+   "t": "stamp",
+   "at": "l7",
+   "until": "l7.end",
+   "text": "सेमी-ऑटोमैटिक",
+   "bigSize": 110,
+   "sub": "हर ट्रिगर = एक गोली",
+   "mono": "SEMI-AUTOMATIC · SELF-LOADING"
+  },
+  {
+   "t": "card",
+   "at": "l8",
+   "until": "l8.end",
+   "title": "चंद्रशेखर आज़ाद",
+   "rows": [
+    {
+     "icon": "n",
+     "n": "1",
+     "text": "जन्म · भाबरा, मध्य प्रदेश",
+     "tag": "23 JUL 1906",
+     "at": "l8@0.12"
+    },
+    {
+     "icon": "n",
+     "n": "2",
+     "text": "बलिदान · इलाहाबाद",
+     "tag": "27 FEB 1931",
+     "at": "l8@0.42"
+    },
+    {
+     "icon": "ok",
+     "text": "आख़िर तक आज़ाद",
+     "at": "l8@0.72",
+     "win": true
+    }
+   ]
+  },
+  {
+   "t": "cam",
+   "at": "l9",
+   "dur": 0.45,
+   "x": 480,
+   "y": 390,
+   "s": 1.12
+  },
+  {
+   "t": "endcard",
+   "at": "l9@0.4",
+   "title": "साइलेंसर का सच"
+  }
+ ],
+ "subLang": "en"
+}

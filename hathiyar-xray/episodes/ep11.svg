@@ -1,0 +1,37 @@
+<g id="ep11">
+<line class="dimline" x1="40" y1="500" x2="900" y2="500"/>
+<g><g transform="rotate(10 120 474)"><path class="brass" d="M67.8,452.4 L181.2,452.4 L181.2,495.6 L67.8,495.6 Z"/><path class="brass" d="M57.0,447.0 L67.8,447.0 L67.8,501.0 L57.0,501.0 Z"/><ellipse class="pd" style="stroke:#ffc65a" cx="181.2" cy="474" rx="7.2" ry="19.8"/></g></g>
+<g><g transform="rotate(-14 840 476)"><path class="brass" d="M787.8,454.4 L901.2,454.4 L901.2,497.6 L787.8,497.6 Z"/><path class="brass" d="M777.0,449.0 L787.8,449.0 L787.8,503.0 L777.0,503.0 Z"/><ellipse class="pd" style="stroke:#ffc65a" cx="901.2" cy="476" rx="7.2" ry="19.8"/></g></g>
+<g id="fc1"><g transform="rotate(-12 250 468)"><path class="brass" d="M197.8,446.4 L311.2,446.4 L311.2,489.6 L197.8,489.6 Z"/><path class="brass" d="M187.0,441.0 L197.8,441.0 L197.8,495.0 L187.0,495.0 Z"/><ellipse class="pd" style="stroke:#ffc65a" cx="311.2" cy="468" rx="7.2" ry="19.8"/></g></g>
+<g id="fc2"><g transform="rotate(18 370 474)"><path class="brass" d="M317.8,452.4 L431.2,452.4 L431.2,495.6 L317.8,495.6 Z"/><path class="brass" d="M307.0,447.0 L317.8,447.0 L317.8,501.0 L307.0,501.0 Z"/><ellipse class="pd" style="stroke:#ffc65a" cx="431.2" cy="474" rx="7.2" ry="19.8"/></g></g>
+<g id="fc3"><g transform="rotate(-34 470 462)"><path class="brass" d="M417.8,440.4 L531.2,440.4 L531.2,483.6 L417.8,483.6 Z"/><path class="brass" d="M407.0,435.0 L417.8,435.0 L417.8,489.0 L407.0,489.0 Z"/><ellipse class="pd" style="stroke:#ffc65a" cx="531.2" cy="462" rx="7.2" ry="19.8"/></g></g>
+<g id="fc4"><g transform="rotate(8 560 476)"><path class="brass" d="M507.8,454.4 L621.2,454.4 L621.2,497.6 L507.8,497.6 Z"/><path class="brass" d="M497.0,449.0 L507.8,449.0 L507.8,503.0 L497.0,503.0 Z"/><ellipse class="pd" style="stroke:#ffc65a" cx="621.2" cy="476" rx="7.2" ry="19.8"/></g></g>
+<g id="fc5"><g transform="rotate(26 660 466)"><path class="brass" d="M607.8,444.4 L721.2,444.4 L721.2,487.6 L607.8,487.6 Z"/><path class="brass" d="M597.0,439.0 L607.8,439.0 L607.8,493.0 L597.0,493.0 Z"/><ellipse class="pd" style="stroke:#ffc65a" cx="721.2" cy="466" rx="7.2" ry="19.8"/></g></g>
+<g id="fc6"><g transform="rotate(-6 760 474)"><path class="brass" d="M707.8,452.4 L821.2,452.4 L821.2,495.6 L707.8,495.6 Z"/><path class="brass" d="M697.0,447.0 L707.8,447.0 L707.8,501.0 L697.0,501.0 Z"/><ellipse class="pd" style="stroke:#ffc65a" cx="821.2" cy="474" rx="7.2" ry="19.8"/></g></g>
+<g id="paperC"><rect class="paper" x="1180" y="0" width="220" height="56" rx="8"/><rect class="powder" x="1186" y="6" width="124" height="44" rx="4"/><rect class="p" style="fill:rgba(92,214,255,.18)" x="1310" y="4" width="26" height="48" rx="4"/><ellipse class="lead" cx="1362" cy="28" rx="30" ry="21"/></g>
+<path id="caseOut" class="brass" d="M1396,325 L1680,325 L1680,435 L1396,435 Z"/>
+<path id="rimB" class="brass" d="M1380,318 L1396,318 L1396,442 L1380,442 Z"/>
+<rect class="powder" x="1412" y="340" width="228" height="80" rx="6"/>
+<rect class="copper" x="1380" y="362" width="20" height="36" rx="2"/>
+<path class="lead" d="M1640,333 L1700,333 Q1772,338 1792,380 Q1772,422 1700,427 L1640,427 Z"/>
+<circle class="brass" cx="2480" cy="330" r="110"/>
+<circle id="rimRing" style="fill:none;stroke:#ff9b2f;stroke-width:16;opacity:.85" cx="2480" cy="330" r="92"/>
+<circle class="pd" style="stroke:#ffc65a" cx="2480" cy="330" r="80"/>
+<circle class="pd" style="stroke:#fff1a8" cx="2480" cy="230" r="8"/>
+<text class="dimtxt" x="2480" y="484" text-anchor="middle">RIMFIRE · 1857</text>
+<circle class="brass" cx="2860" cy="330" r="110"/>
+<circle class="pd" style="stroke:#ffc65a" cx="2860" cy="330" r="92"/>
+<circle id="cfPrimer" class="copper" cx="2860" cy="330" r="26"/>
+<circle class="pd" style="stroke:#fff1a8" cx="2860" cy="330" r="7"/>
+<text class="dimtxt" x="2860" y="484" text-anchor="middle">CENTREFIRE · 1866</text>
+<text class="dimtxt" x="3760" y="492" text-anchor="middle">CHAMBER · FIRING</text>
+<rect class="p" x="3516" y="236" width="330" height="30"/>
+<rect class="p" x="3516" y="414" width="330" height="30"/>
+<rect class="p" x="3846" y="236" width="280" height="58"/>
+<rect class="p" x="3846" y="386" width="280" height="58"/>
+<line class="pf" x1="3846" y1="340" x2="4126" y2="340"/>
+<g id="breech"><rect class="p" x="3460" y="250" width="56" height="180" rx="4"/></g>
+<g id="caseD"><path class="brass" d="M3532,272 L3836,272 L3836,408 L3532,408 Z"/><path class="brass" d="M3520,268 L3532,268 L3532,412 L3520,412 Z"/><rect id="gasD" class="powder" x="3548" y="288" width="230" height="104" rx="6"/><rect class="copper" x="3519" y="326" width="16" height="28" rx="2"/></g>
+<g id="bulD"><path class="lead" d="M3790,300 L3850,300 Q3910,306 3926,340 Q3910,374 3850,380 L3790,380 Z"/></g>
+<g id="arrowsD"><path style="fill:none;stroke:#ffb31f;stroke-width:4;stroke-linecap:round;stroke-linejoin:round" d="M3620,270 L3620,244 M3612,253 L3620,244 L3628,253"/><path style="fill:none;stroke:#ffb31f;stroke-width:4;stroke-linecap:round;stroke-linejoin:round" d="M3620,410 L3620,436 M3612,427 L3620,436 L3628,427"/><path style="fill:none;stroke:#ffb31f;stroke-width:4;stroke-linecap:round;stroke-linejoin:round" d="M3740,270 L3740,244 M3732,253 L3740,244 L3748,253"/><path style="fill:none;stroke:#ffb31f;stroke-width:4;stroke-linecap:round;stroke-linejoin:round" d="M3740,410 L3740,436 M3732,427 L3740,436 L3748,427"/></g>
+</g>
