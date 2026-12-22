@@ -30,7 +30,8 @@ const MODE_RE = /^(video|cover|events|stills:\d{1,3}(\.\d{1,3})?(,\d{1,3}(\.\d{1
     } else {
       const fps = 30, N = Math.ceil(tm.duration * fps);
       const ff = spawn('ffmpeg', ['-y', '-hide_banner', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-',
-        '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', '-r', String(fps), path.join(outDir, 'video_noaudio.mp4')]);
+        // ffmpeg 7.1+ keeps the JPEG full colour range unless told otherwise; phones and Instagram expect the standard (tv) range
+        '-vf', 'scale=out_range=tv', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', '-r', String(fps), path.join(outDir, 'video_noaudio.mp4')]);
       ff.stderr.on('data', (d) => process.stderr.write(d));
       const done = new Promise((res, rej) => { ff.on('error', rej); ff.on('close', (c) => (c === 0 ? res() : rej(new Error('ffmpeg exited with ' + c)))); });
       const t0 = Date.now();
