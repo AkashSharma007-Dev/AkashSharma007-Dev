@@ -1,0 +1,117 @@
+{
+ "kind": "reasoning",
+ "date": "2026-12-25",
+ "topic": "Clock",
+ "hook_hi": "घड़ी के 5 सवाल: 5 सेकंड में कितने सही?",
+ "hook_en": "Clock: 5 questions. How many right?",
+ "teaser_hi": "सवाल 4: सुइयों के मिलने का ट्रैप",
+ "teaser_en": "Question 4: the hands-meeting trap",
+ "seconds": 5,
+ "questions": [
+  {
+   "q_hi": "3:30 बजे घड़ी की दोनों सुइयों के बीच कितना कोण होता है?",
+   "q_en": "What is the angle between the hands of a clock at 3:30?",
+   "options": [
+    {
+     "hi": "90°"
+    },
+    {
+     "hi": "75°"
+    },
+    {
+     "hi": "60°"
+    },
+    {
+     "hi": "105°"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "सूत्र: कोण = |30H − 5.5M|",
+   "note_en": "Formula: angle = |30H − 5.5M|"
+  },
+  {
+   "q_hi": "20 मिनट में घंटे की सुई कितने अंश घूमती है?",
+   "q_en": "How many degrees does the hour hand turn in 20 minutes?",
+   "options": [
+    {
+     "hi": "20°"
+    },
+    {
+     "hi": "120°"
+    },
+    {
+     "hi": "10°"
+    },
+    {
+     "hi": "5°"
+    }
+   ],
+   "answer": "C",
+   "note_hi": "घंटे की सुई: 0.5° प्रति मिनट",
+   "note_en": "The hour hand moves 0.5° per minute"
+  },
+  {
+   "q_hi": "दर्पण में घड़ी 3:40 दिखाती है। असली समय क्या है?",
+   "q_en": "A clock shows 3:40 in a mirror. What is the real time?",
+   "options": [
+    {
+     "hi": "9:20"
+    },
+    {
+     "hi": "8:40"
+    },
+    {
+     "hi": "7:20"
+    },
+    {
+     "hi": "8:20"
+    }
+   ],
+   "answer": "D",
+   "note_hi": "असली समय = 11:60 − दर्पण का समय",
+   "note_en": "Real time = 11:60 − the mirror time"
+  },
+  {
+   "q_hi": "12 घंटे में घड़ी की दोनों सुइयाँ कितनी बार एक-दूसरे पर आती हैं?",
+   "q_en": "How many times do the two hands overlap in 12 hours?",
+   "options": [
+    {
+     "hi": "11"
+    },
+    {
+     "hi": "12"
+    },
+    {
+     "hi": "22"
+    },
+    {
+     "hi": "24"
+    }
+   ],
+   "answer": "A",
+   "note_hi": "24 घंटे में 22 बार, 24 बार नहीं",
+   "note_en": "In 24 hours they overlap 22 times, not 24"
+  },
+  {
+   "q_hi": "4 बजे के कितने मिनट बाद दोनों सुइयाँ एक-दूसरे पर होंगी?",
+   "q_en": "How many minutes past 4 o'clock will the two hands overlap?",
+   "options": [
+    {
+     "hi": "20"
+    },
+    {
+     "hi": "21 9/11"
+    },
+    {
+     "hi": "22 2/11"
+    },
+    {
+     "hi": "21 3/11"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "मिलने का समय = H बजे के 60H/11 मिनट बाद",
+   "note_en": "Hands meet 60H/11 minutes past H o'clock"
+  }
+ ]
+}

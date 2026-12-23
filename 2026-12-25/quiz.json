@@ -1,0 +1,167 @@
+{
+ "kind": "current-affairs",
+ "date": "2026-12-25",
+ "topic": "December 2026",
+ "hook_hi": "खेलो इंडिया 2026 में राजस्थान टॉप 3 में?",
+ "hook_en": "Khelo India 2026: is Rajasthan top 3?",
+ "teaser_hi": "सवाल 6: 25 दिसंबर की स्पेस उड़ान",
+ "teaser_en": "Q6: what launched on 25 December?",
+ "seconds": 4,
+ "questions": [
+  {
+   "q_hi": "भारत ने 16 दिसंबर 2026 को किसके साथ मुक्त व्यापार समझौता किया?",
+   "q_en": "With whom did India sign a free trade agreement on 16 December 2026?",
+   "options": [
+    {
+     "hi": "आसियान",
+     "en": "ASEAN"
+    },
+    {
+     "hi": "यूरोपीय संघ",
+     "en": "European Union"
+    },
+    {
+     "hi": "खाड़ी सहयोग परिषद",
+     "en": "GCC"
+    },
+    {
+     "hi": "EFTA"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "हस्ताक्षर ब्रसेल्स (बेल्जियम) में हुए",
+   "note_en": "Signed in Brussels, Belgium",
+   "source": "https://newsonair.gov.in/india-and-european-union-sign-landmark-free-trade-agreement-in-brussels-in-presence-of-pm-modi-european-commission-president-and-european-council-president/"
+  },
+  {
+   "q_hi": "संयुक्त राष्ट्र का विश्व ध्यान दिवस किस तारीख को मनाया जाता है?",
+   "q_en": "On which date is the UN's World Meditation Day observed?",
+   "options": [
+    {
+     "hi": "21 जून",
+     "en": "21 June"
+    },
+    {
+     "hi": "10 दिसंबर",
+     "en": "10 December"
+    },
+    {
+     "hi": "21 दिसंबर",
+     "en": "21 December"
+    },
+    {
+     "hi": "18 दिसंबर",
+     "en": "18 December"
+    }
+   ],
+   "answer": "C",
+   "note_hi": "21 जून अंतरराष्ट्रीय योग दिवस है",
+   "note_en": "21 June is the International Day of Yoga",
+   "source": "https://www.un.org/en/node/225058"
+  },
+  {
+   "q_hi": "खेलो इंडिया यूथ गेम्स 2026 का ओवरऑल चैंपियन कौन-सा राज्य बना?",
+   "q_en": "Which state became overall champion of the Khelo India Youth Games 2026?",
+   "options": [
+    {
+     "hi": "हरियाणा",
+     "en": "Haryana"
+    },
+    {
+     "hi": "राजस्थान",
+     "en": "Rajasthan"
+    },
+    {
+     "hi": "तेलंगाना",
+     "en": "Telangana"
+    },
+    {
+     "hi": "महाराष्ट्र",
+     "en": "Maharashtra"
+    }
+   ],
+   "answer": "D",
+   "note_hi": "हरियाणा दूसरे, राजस्थान तीसरे स्थान पर",
+   "note_en": "Haryana came second and Rajasthan third",
+   "source": "https://ianslive.in/kiyg-2026-president-droupadi-murmu-graces-closing-ceremony-maharashtra-champions-for-fourth-straight-time-ld--20261222220314"
+  },
+  {
+   "q_hi": "वायुसेना ने स्वदेशी HTT-40 बेसिक ट्रेनर विमान को क्या नाम दिया?",
+   "q_en": "What name did the IAF give the indigenous HTT-40 basic trainer?",
+   "options": [
+    {
+     "hi": "अंकुर",
+     "en": "Ankur"
+    },
+    {
+     "hi": "अभ्यास",
+     "en": "Abhyas"
+    },
+    {
+     "hi": "हंसा",
+     "en": "Hansa"
+    },
+    {
+     "hi": "सारस",
+     "en": "Saras"
+    }
+   ],
+   "answer": "A",
+   "note_hi": "HAL निर्मित; AFS ताम्बरम में शामिल",
+   "note_en": "Built by HAL; inducted at AFS Tambaram",
+   "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353100&reg=3&lang=1"
+  },
+  {
+   "q_hi": "फीफा इंटरकॉन्टिनेंटल कप 2026 किस क्लब ने जीता?",
+   "q_en": "Which club won the FIFA Intercontinental Cup 2026?",
+   "options": [
+    {
+     "hi": "रियल मैड्रिड",
+     "en": "Real Madrid"
+    },
+    {
+     "hi": "मामेलोडी सनडाउन्स",
+     "en": "Mamelodi Sundowns"
+    },
+    {
+     "hi": "पेरिस सेंट-जर्मेन",
+     "en": "Paris Saint-Germain"
+    },
+    {
+     "hi": "फ्लेमेंगो",
+     "en": "Flamengo"
+    }
+   ],
+   "answer": "C",
+   "note_hi": "फाइनल कतर में; लगातार दूसरी बार खिताब",
+   "note_en": "Final in Qatar; its second title in a row",
+   "source": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar"
+  },
+  {
+   "q_hi": "25 दिसंबर 2021 को कौन-सा अंतरिक्ष टेलीस्कोप लॉन्च हुआ था?",
+   "q_en": "Which space telescope was launched on 25 December 2021?",
+   "options": [
+    {
+     "hi": "हबल",
+     "en": "Hubble"
+    },
+    {
+     "hi": "केप्लर",
+     "en": "Kepler"
+    },
+    {
+     "hi": "चंद्रा",
+     "en": "Chandra"
+    },
+    {
+     "hi": "जेम्स वेब",
+     "en": "James Webb"
+    }
+   ],
+   "answer": "D",
+   "note_hi": "एरियन 5 रॉकेट से फ्रेंच गयाना से लॉन्च",
+   "note_en": "Launched on an Ariane 5 from French Guiana",
+   "source": "https://science.nasa.gov/missions/webb/nasas-webb-telescope-launches-to-see-first-galaxies-distant-worlds"
+  }
+ ]
+}
