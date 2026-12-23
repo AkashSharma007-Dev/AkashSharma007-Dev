@@ -1,0 +1,117 @@
+{
+ "kind": "quant",
+ "date": "2026-12-24",
+ "topic": "Simplification",
+ "hook_hi": "सरलीकरण: 18 − 6 ÷ 3 × 2 = 8?",
+ "hook_en": "BODMAS check: 18 − 6 ÷ 3 × 2 = 8?",
+ "teaser_hi": "सवाल 4 में भिन्न जोड़ने का ट्रैप",
+ "teaser_en": "Question 4 has the fraction trap",
+ "seconds": 5,
+ "questions": [
+  {
+   "q_hi": "18 − 6 ÷ 3 × 2 का मान क्या है?",
+   "q_en": "What is the value of 18 − 6 ÷ 3 × 2?",
+   "options": [
+    {
+     "hi": "8"
+    },
+    {
+     "hi": "14"
+    },
+    {
+     "hi": "17"
+    },
+    {
+     "hi": "10"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "पहले ÷ और × बाएँ से दाएँ, फिर −",
+   "note_en": "÷ and × first, left to right; then + and −"
+  },
+  {
+   "q_hi": "0.5 ÷ 0.05 का मान कितना है?",
+   "q_en": "What is 0.5 ÷ 0.05?",
+   "options": [
+    {
+     "hi": "0.1"
+    },
+    {
+     "hi": "1"
+    },
+    {
+     "hi": "10"
+    },
+    {
+     "hi": "100"
+    }
+   ],
+   "answer": "C",
+   "note_hi": "दोनों संख्याओं में दशमलव बराबर खिसकाएँ",
+   "note_en": "Shift the decimal point equally in both numbers"
+  },
+  {
+   "q_hi": "125 × 48 का गुणनफल कितना है?",
+   "q_en": "What is 125 × 48?",
+   "options": [
+    {
+     "hi": "6250"
+    },
+    {
+     "hi": "6125"
+    },
+    {
+     "hi": "5875"
+    },
+    {
+     "hi": "6000"
+    }
+   ],
+   "answer": "D",
+   "note_hi": "125 = 1000 ÷ 8, तो 48 को 8 से भाग दें",
+   "note_en": "125 = 1000 ÷ 8, so divide 48 by 8, then add 000"
+  },
+  {
+   "q_hi": "(1/2 + 1/3) ÷ (5/6) का मान क्या है?",
+   "q_en": "What is (1/2 + 1/3) ÷ (5/6)?",
+   "options": [
+    {
+     "hi": "1"
+    },
+    {
+     "hi": "12/25"
+    },
+    {
+     "hi": "5/6"
+    },
+    {
+     "hi": "25/36"
+    }
+   ],
+   "answer": "A",
+   "note_hi": "1/2 + 1/3 = 5/6 होता है, 2/5 नहीं",
+   "note_en": "1/2 + 1/3 is 5/6, never 2/5"
+  },
+  {
+   "q_hi": "(68² − 32²) ÷ 36 का मान कितना है?",
+   "q_en": "What is (68² − 32²) ÷ 36?",
+   "options": [
+    {
+     "hi": "36"
+    },
+    {
+     "hi": "100"
+    },
+    {
+     "hi": "64"
+    },
+    {
+     "hi": "136"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "सूत्र: a² − b² = (a − b)(a + b)",
+   "note_en": "Formula: a² − b² = (a − b)(a + b)"
+  }
+ ]
+}
