@@ -1,0 +1,125 @@
+{
+ "kind": "quant",
+ "date": "2026-12-26",
+ "topic": "Percentage",
+ "hook_hi": "प्रतिशत: 40 का 25% या 25 का 40%, कौन बड़ा?",
+ "hook_en": "Percentage: 25% of 40 or 40% of 25?",
+ "teaser_hi": "सवाल 4 में 10% वाला ट्रैप",
+ "teaser_en": "Question 4 has the 10% trap",
+ "seconds": 5,
+ "questions": [
+  {
+   "q_hi": "40 का 25% और 25 का 40%: इनमें से कौन बड़ा है?",
+   "q_en": "25% of 40 or 40% of 25: which one is bigger?",
+   "options": [
+    {
+     "hi": "40 का 25%",
+     "en": "25% of 40"
+    },
+    {
+     "hi": "25 का 40%",
+     "en": "40% of 25"
+    },
+    {
+     "hi": "दोनों बराबर",
+     "en": "Both are equal"
+    },
+    {
+     "hi": "तय नहीं कर सकते",
+     "en": "Cannot be decided"
+    }
+   ],
+   "answer": "C",
+   "note_hi": "x का y% = y का x%; दोनों 10 हैं",
+   "note_en": "x% of y always equals y% of x; both are 10"
+  },
+  {
+   "q_hi": "किसी संख्या का 12.5% = 40 है। वह संख्या क्या है?",
+   "q_en": "12.5% of a number is 40. What is the number?",
+   "options": [
+    {
+     "hi": "500"
+    },
+    {
+     "hi": "320"
+    },
+    {
+     "hi": "480"
+    },
+    {
+     "hi": "300"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "12.5% = 1/8, तो संख्या = 40 × 8",
+   "note_en": "12.5% = 1/8, so the number is 40 × 8"
+  },
+  {
+   "q_hi": "A की आय B से 25% अधिक है। B की आय A से कितने % कम है?",
+   "q_en": "A earns 25% more than B. By what percent does B earn less than A?",
+   "options": [
+    {
+     "hi": "25%"
+    },
+    {
+     "hi": "30%"
+    },
+    {
+     "hi": "15%"
+    },
+    {
+     "hi": "20%"
+    }
+   ],
+   "answer": "D",
+   "note_hi": "सूत्र: r/(100 + r) × 100 = 25/125 × 100",
+   "note_en": "Formula: r/(100 + r) × 100 = 25/125 × 100 = 20%"
+  },
+  {
+   "q_hi": "एक संख्या को 10% बढ़ाकर फिर 10% घटाया। कुल बदलाव क्या है?",
+   "q_en": "A number is raised by 10% and then cut by 10%. What is the net change?",
+   "options": [
+    {
+     "hi": "1% कमी",
+     "en": "1% decrease"
+    },
+    {
+     "hi": "कोई बदलाव नहीं",
+     "en": "No change"
+    },
+    {
+     "hi": "1% वृद्धि",
+     "en": "1% increase"
+    },
+    {
+     "hi": "2% कमी",
+     "en": "2% decrease"
+    }
+   ],
+   "answer": "A",
+   "note_hi": "a% बढ़ाकर a% घटाने पर a²/100 % की कमी",
+   "note_en": "Up a% then down a% always gives an a²/100 % fall"
+  },
+  {
+   "q_hi": "पास होने को 40% अंक चाहिए। 180 अंक पाकर छात्र 20 से फेल हुआ। कुल अंक?",
+   "q_en": "Passing needs 40%. A student scores 180 and fails by 20. What are the maximum marks?",
+   "options": [
+    {
+     "hi": "450"
+    },
+    {
+     "hi": "400"
+    },
+    {
+     "hi": "500"
+    },
+    {
+     "hi": "550"
+    }
+   ],
+   "answer": "C",
+   "note_hi": "पास अंक = 180 + 20 = 200, जो 40% है",
+   "note_en": "Pass mark = 180 + 20 = 200, which is 40% of the total"
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "kind": "exam-updates",
+ "date": "2026-12-26",
+ "topic": "IBPS Clerk (CRP CSA-XVI) updates and Rajasthan GK",
+ "hook_hi": "IBPS क्लर्क और राजस्थान GK: कितने सही?",
+ "hook_en": "IBPS Clerk + Rajasthan GK: how many?",
+ "teaser_hi": "सवाल 6 में UNESCO किले वाला ट्रैप",
+ "teaser_en": "Q6 has the UNESCO fort trap",
+ "seconds": 4,
+ "questions": [
+  {
+   "q_hi": "IBPS क्लर्क (CSA-XVI) के लिए न्यूनतम शैक्षिक योग्यता क्या है?",
+   "q_en": "What is the minimum qualification for IBPS Clerk (CSA-XVI)?",
+   "options": [
+    {
+     "hi": "12वीं पास",
+     "en": "Class 12 pass"
+    },
+    {
+     "hi": "किसी भी विषय में स्नातक",
+     "en": "Graduate, any discipline"
+    },
+    {
+     "hi": "60% अंकों के साथ स्नातक",
+     "en": "Graduate with 60%"
+    },
+    {
+     "hi": "स्नातकोत्तर",
+     "en": "Postgraduate"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "आयु सीमा 20 से 28 वर्ष (1.8.2026 को)",
+   "note_en": "Age limit: 20 to 28 years as on 1 August 2026",
+   "source": "https://www.ibps.in/wp-content/uploads/Notification_CRP_CSA_XVI-Final.pdf"
+  },
+  {
+   "q_hi": "IBPS ने 19 दिसंबर को किस भर्ती के मेन्स कॉल लेटर जारी किए?",
+   "q_en": "IBPS released Mains call letters for which recruitment on 19 December?",
+   "options": [
+    {
+     "hi": "प्रोबेशनरी ऑफ़िसर",
+     "en": "PO/MT-XVI"
+    },
+    {
+     "hi": "स्पेशलिस्ट ऑफ़िसर",
+     "en": "SO (SPL-XVI)"
+    },
+    {
+     "hi": "क्लर्क",
+     "en": "Clerk (CSA-XVI)"
+    },
+    {
+     "hi": "RRB ऑफ़िसर स्केल-I",
+     "en": "RRBs-XV Officer Scale-I"
+    }
+   ],
+   "answer": "C",
+   "note_hi": "कॉल लेटर सिर्फ़ ibps.in से डाउनलोड करें",
+   "note_en": "Download the call letter only from ibps.in",
+   "source": "https://www.ibps.in/index.php/crp-updates/"
+  },
+  {
+   "q_hi": "जयपुर शहर को UNESCO विश्व धरोहर सूची में कब शामिल किया गया?",
+   "q_en": "In which year was Jaipur City inscribed on the UNESCO World Heritage List?",
+   "options": [
+    {
+     "hi": "2010"
+    },
+    {
+     "hi": "2013"
+    },
+    {
+     "hi": "2016"
+    },
+    {
+     "hi": "2019"
+    }
+   ],
+   "answer": "D",
+   "note_hi": "1727 में सवाई जयसिंह द्वितीय ने बसाया",
+   "note_en": "Founded in 1727 by Sawai Jai Singh II",
+   "source": "https://whc.unesco.org/en/list/1605"
+  },
+  {
+   "q_hi": "IBPS क्लर्क की 23 दिसंबर की अपडेटेड सूची में राजस्थान के कितने पद हैं?",
+   "q_en": "In IBPS Clerk's vacancy list updated on 23 December, how many posts are in Rajasthan?",
+   "options": [
+    {
+     "hi": "517"
+    },
+    {
+     "hi": "571"
+    },
+    {
+     "hi": "715"
+    },
+    {
+     "hi": "157"
+    }
+   ],
+   "answer": "A",
+   "note_hi": "इनमें 211 पद अनारक्षित (UR) वर्ग के",
+   "note_en": "211 of these posts are in the unreserved (UR) category",
+   "source": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf"
+  },
+  {
+   "q_hi": "IBPS क्लर्क में राजस्थान के सबसे ज़्यादा पद किस बैंक में हैं?",
+   "q_en": "Which bank has the most IBPS Clerk posts in Rajasthan?",
+   "options": [
+    {
+     "hi": "बैंक ऑफ़ बड़ौदा",
+     "en": "Bank of Baroda"
+    },
+    {
+     "hi": "केनरा बैंक",
+     "en": "Canara Bank"
+    },
+    {
+     "hi": "पंजाब नेशनल बैंक",
+     "en": "Punjab National Bank"
+    },
+    {
+     "hi": "सेंट्रल बैंक",
+     "en": "Central Bank of India"
+    }
+   ],
+   "answer": "C",
+   "note_hi": "PNB में 152 पद; दूसरे नंबर पर केनरा (80)",
+   "note_en": "PNB has 152 posts; Canara Bank is second with 80",
+   "source": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf"
+  },
+  {
+   "q_hi": "UNESCO के 'राजस्थान के पहाड़ी किले' में कौन-सा किला शामिल नहीं है?",
+   "q_en": "Which fort is not part of UNESCO's 'Hill Forts of Rajasthan'?",
+   "options": [
+    {
+     "hi": "कुंभलगढ़",
+     "en": "Kumbhalgarh"
+    },
+    {
+     "hi": "मेहरानगढ़",
+     "en": "Mehrangarh"
+    },
+    {
+     "hi": "गागरोन",
+     "en": "Gagron"
+    },
+    {
+     "hi": "रणथंभौर",
+     "en": "Ranthambore"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "सूची (2013) में आमेर, चित्तौड़, जैसलमेर भी",
+   "note_en": "Amber, Chittorgarh and Jaisalmer are on the 2013 list",
+   "source": "https://whc.unesco.org/en/list/247/"
+  }
+ ]
+}
