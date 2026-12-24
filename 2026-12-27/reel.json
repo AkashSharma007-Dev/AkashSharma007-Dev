@@ -1,0 +1,117 @@
+{
+ "kind": "reasoning",
+ "date": "2026-12-27",
+ "topic": "Number and Letter Series",
+ "hook_hi": "सीरीज़: 1, 4, 2, 8, 6, 24, 22… अगला 20?",
+ "hook_en": "Series 1, 4, 2, 8, 6, 24, 22: next 20?",
+ "teaser_hi": "सवाल 5: 1, 4, 27, 256 के बाद क्या?",
+ "teaser_en": "Q5: what follows 1, 4, 27, 256?",
+ "seconds": 5,
+ "questions": [
+  {
+   "q_hi": "अक्षर श्रृंखला पूरी करें: A, C, F, J, O, ?",
+   "q_en": "Complete the letter series: A, C, F, J, O, ?",
+   "options": [
+    {
+     "hi": "T"
+    },
+    {
+     "hi": "U"
+    },
+    {
+     "hi": "V"
+    },
+    {
+     "hi": "S"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "अंतर 2, 3, 4, 5 और फिर 6 होता है",
+   "note_en": "The gaps grow 2, 3, 4, 5, then 6"
+  },
+  {
+   "q_hi": "श्रृंखला में अगली संख्या: 2, 5, 14, 41, ?",
+   "q_en": "Next number in the series: 2, 5, 14, 41, ?",
+   "options": [
+    {
+     "hi": "123"
+    },
+    {
+     "hi": "120"
+    },
+    {
+     "hi": "124"
+    },
+    {
+     "hi": "122"
+    }
+   ],
+   "answer": "D",
+   "note_hi": "नियम: हर पद × 3 − 1",
+   "note_en": "Rule: multiply by 3, then subtract 1"
+  },
+  {
+   "q_hi": "अगली संख्या क्या होगी: 2, 9, 28, 65, ?",
+   "q_en": "What comes next: 2, 9, 28, 65, ?",
+   "options": [
+    {
+     "hi": "126"
+    },
+    {
+     "hi": "125"
+    },
+    {
+     "hi": "127"
+    },
+    {
+     "hi": "124"
+    }
+   ],
+   "answer": "A",
+   "note_hi": "नियम n³ + 1; 125 पर रुकना ट्रैप है",
+   "note_en": "Rule: n³ + 1; stopping at 125 is the trap"
+  },
+  {
+   "q_hi": "अगली संख्या क्या होगी: 1, 4, 2, 8, 6, 24, 22, ?",
+   "q_en": "What comes next: 1, 4, 2, 8, 6, 24, 22, ?",
+   "options": [
+    {
+     "hi": "20"
+    },
+    {
+     "hi": "86"
+    },
+    {
+     "hi": "88"
+    },
+    {
+     "hi": "66"
+    }
+   ],
+   "answer": "C",
+   "note_hi": "बारी-बारी से × 4 और फिर − 2",
+   "note_en": "The steps alternate: × 4, then − 2"
+  },
+  {
+   "q_hi": "अगली संख्या क्या होगी: 1, 4, 27, 256, ?",
+   "q_en": "What comes next: 1, 4, 27, 256, ?",
+   "options": [
+    {
+     "hi": "625"
+    },
+    {
+     "hi": "3125"
+    },
+    {
+     "hi": "1024"
+    },
+    {
+     "hi": "1296"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "नियम nⁿ: 1¹, 2², 3³, 4⁴, फिर 5⁵",
+   "note_en": "Rule nⁿ: 1¹, 2², 3³, 4⁴, then 5⁵"
+  }
+ ]
+}

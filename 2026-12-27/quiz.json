@@ -1,0 +1,160 @@
+{
+ "kind": "weekly-quiz",
+ "date": "2026-12-27",
+ "topic": "Weekly quiz: 21 to 26 December 2026",
+ "hook_hi": "हफ़्ते का क्विज़: 2027 में G20 किसके पास?",
+ "hook_en": "Weekly quiz: who holds G20 in 2027?",
+ "teaser_hi": "सवाल 5 में किले वाला ट्रैप",
+ "teaser_en": "Question 5 has the fort trap",
+ "seconds": 4,
+ "questions": [
+  {
+   "q_hi": "संयुक्त राष्ट्र का विश्व ध्यान दिवस हर साल किस दिन होता है?",
+   "q_en": "On which day each year is the UN's World Meditation Day observed?",
+   "options": [
+    {
+     "hi": "21 दिसंबर",
+     "en": "21 December"
+    },
+    {
+     "hi": "18 दिसंबर",
+     "en": "18 December"
+    },
+    {
+     "hi": "21 जून",
+     "en": "21 June"
+    },
+    {
+     "hi": "10 दिसंबर",
+     "en": "10 December"
+    }
+   ],
+   "answer": "A",
+   "note_hi": "पहला विश्व ध्यान दिवस 2024 में मनाया गया",
+   "note_en": "The first World Meditation Day was marked in 2024",
+   "source": "https://www.un.org/en/observances/meditation-day"
+  },
+  {
+   "q_hi": "आयत की लंबाई 20% बढ़े और चौड़ाई 10% घटे, तो क्षेत्रफल कितना बढ़ेगा?",
+   "q_en": "A rectangle's length rises 20% and breadth falls 10%. By how much does its area rise?",
+   "options": [
+    {
+     "hi": "12%"
+    },
+    {
+     "hi": "8%"
+    },
+    {
+     "hi": "2%"
+    },
+    {
+     "hi": "10%"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "नया क्षेत्रफल = 1.2 × 0.9 = 1.08 गुना",
+   "note_en": "New area = 1.2 × 0.9 = 1.08 times the old area",
+   "source": "Calculation checked in code: 1.2 × 0.9 = 1.08 (Reel of 22 Dec 2026)"
+  },
+  {
+   "q_hi": "घंटे की सुई और मिनट की सुई 12 घंटों में कितनी बार मिलती हैं?",
+   "q_en": "How many times do the hour hand and the minute hand meet in 12 hours?",
+   "options": [
+    {
+     "hi": "24"
+    },
+    {
+     "hi": "22"
+    },
+    {
+     "hi": "11"
+    },
+    {
+     "hi": "12"
+    }
+   ],
+   "answer": "C",
+   "note_hi": "सुइयाँ हर 65 5/11 मिनट में मिलती हैं",
+   "note_en": "The hands meet once every 65 5/11 minutes",
+   "source": "Calculation checked in code: 720 ÷ (720/11) = 11 (Reel of 25 Dec 2026)"
+  },
+  {
+   "q_hi": "किस ऐतिहासिक फ़ैसले से संविधान का 'मूल ढाँचा' सिद्धांत आया?",
+   "q_en": "Which landmark judgment gave the Constitution's 'basic structure' doctrine?",
+   "options": [
+    {
+     "hi": "शंकरी प्रसाद",
+     "en": "Shankari Prasad"
+    },
+    {
+     "hi": "मेनका गांधी",
+     "en": "Maneka Gandhi"
+    },
+    {
+     "hi": "गोलकनाथ",
+     "en": "Golaknath"
+    },
+    {
+     "hi": "केशवानंद भारती",
+     "en": "Kesavananda Bharati"
+    }
+   ],
+   "answer": "D",
+   "note_hi": "24 अप्रैल 1973 को 13 जजों की पीठ का फ़ैसला",
+   "note_en": "Decided by a 13-judge bench on 24 April 1973",
+   "source": "https://api.sci.gov.in/jonew/judis/28469.pdf"
+  },
+  {
+   "q_hi": "कौन-सा किला UNESCO की 'राजस्थान के पहाड़ी किले' सूची से बाहर है?",
+   "q_en": "Which of these forts is left out of UNESCO's 'Hill Forts of Rajasthan'?",
+   "options": [
+    {
+     "hi": "मेहरानगढ़",
+     "en": "Mehrangarh"
+    },
+    {
+     "hi": "कुंभलगढ़",
+     "en": "Kumbhalgarh"
+    },
+    {
+     "hi": "गागरोन",
+     "en": "Gagron"
+    },
+    {
+     "hi": "रणथंभौर",
+     "en": "Ranthambore"
+    }
+   ],
+   "answer": "A",
+   "note_hi": "2013 में शामिल इस सूची में कुल 6 किले हैं",
+   "note_en": "The list, inscribed in 2013, has six forts",
+   "source": "https://whc.unesco.org/en/list/247/"
+  },
+  {
+   "q_hi": "G20 की 2027 की अध्यक्षता कौन-सा देश करेगा?",
+   "q_en": "Which country holds the G20 presidency in 2027?",
+   "options": [
+    {
+     "hi": "अमेरिका",
+     "en": "USA"
+    },
+    {
+     "hi": "मेक्सिको",
+     "en": "Mexico"
+    },
+    {
+     "hi": "ब्रिटेन",
+     "en": "United Kingdom"
+    },
+    {
+     "hi": "दक्षिण कोरिया",
+     "en": "South Korea"
+    }
+   ],
+   "answer": "C",
+   "note_hi": "समिट 27–28 नवंबर 2027 को मैनचेस्टर में",
+   "note_en": "The summit is in Manchester on 27–28 November 2027",
+   "source": "https://www.gov.uk/government/news/manchester-to-host-world-leaders-at-the-2027-g20-summit"
+  }
+ ]
+}
