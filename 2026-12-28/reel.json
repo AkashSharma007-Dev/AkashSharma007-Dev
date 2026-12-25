@@ -1,0 +1,117 @@
+{
+ "kind": "quant",
+ "date": "2026-12-28",
+ "topic": "Profit and Loss",
+ "hook_hi": "₹400 में ख़रीदी, ₹500 में बेची: लाभ %?",
+ "hook_en": "Bought ₹400, sold ₹500: profit %?",
+ "teaser_hi": "सवाल 5: 900 ग्राम वाला ट्रैप",
+ "teaser_en": "Q5: the 900-gram weight trap",
+ "seconds": 5,
+ "questions": [
+  {
+   "q_hi": "एक रज़ाई ₹400 में ख़रीदकर ₹500 में बेची गई। लाभ प्रतिशत क्या है?",
+   "q_en": "A quilt bought for ₹400 is sold for ₹500. What is the profit percent?",
+   "options": [
+    {
+     "hi": "20%"
+    },
+    {
+     "hi": "25%"
+    },
+    {
+     "hi": "125%"
+    },
+    {
+     "hi": "30%"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "लाभ % हमेशा क्रय मूल्य पर निकालें",
+   "note_en": "Profit percent is always worked out on the cost price"
+  },
+  {
+   "q_hi": "एक घड़ी 20% लाभ पर ₹720 में बिकी। उसका क्रय मूल्य कितना था?",
+   "q_en": "A watch is sold for ₹720 at a 20% profit. What was its cost price?",
+   "options": [
+    {
+     "hi": "₹576"
+    },
+    {
+     "hi": "₹640"
+    },
+    {
+     "hi": "₹620"
+    },
+    {
+     "hi": "₹600"
+    }
+   ],
+   "answer": "D",
+   "note_hi": "क्रय मूल्य = विक्रय मूल्य × 100/120",
+   "note_en": "Cost price = SP × 100 ÷ (100 + profit %)"
+  },
+  {
+   "q_hi": "10 पेन का विक्रय मूल्य 12 पेन के क्रय मूल्य के बराबर है। लाभ % कितना?",
+   "q_en": "The selling price of 10 pens equals the cost price of 12 pens. Find the profit %.",
+   "options": [
+    {
+     "hi": "20%"
+    },
+    {
+     "hi": "16 2/3%"
+    },
+    {
+     "hi": "25%"
+    },
+    {
+     "hi": "12%"
+    }
+   ],
+   "answer": "A",
+   "note_hi": "2 पेन के लाभ को 10 से भाग दें, 12 से नहीं",
+   "note_en": "Divide the gain of 2 pens by 10, not by 12"
+  },
+  {
+   "q_hi": "₹510 में बेचने पर 15% हानि होती है। 15% लाभ के लिए कितने में बेचें?",
+   "q_en": "Selling for ₹510 means a 15% loss. At what price is there a 15% profit?",
+   "options": [
+    {
+     "hi": "₹586.50"
+    },
+    {
+     "hi": "₹600"
+    },
+    {
+     "hi": "₹690"
+    },
+    {
+     "hi": "₹680"
+    }
+   ],
+   "answer": "C",
+   "note_hi": "85% = ₹510, तो क्रय मूल्य ₹600",
+   "note_en": "85% of the cost is ₹510, so the cost price is ₹600"
+  },
+  {
+   "q_hi": "दुकानदार 1 किलो की जगह 900 ग्राम तौलकर क्रय मूल्य पर बेचता है। लाभ %?",
+   "q_en": "A shopkeeper sells at cost price but gives only 900 g for every 1 kg. His gain %?",
+   "options": [
+    {
+     "hi": "10%"
+    },
+    {
+     "hi": "11 1/9%"
+    },
+    {
+     "hi": "9 1/11%"
+    },
+    {
+     "hi": "12 1/2%"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "100 ग्राम को 900 से भाग दें, 1000 से नहीं",
+   "note_en": "Divide the 100 g gain by 900 g, not by 1000 g"
+  }
+ ]
+}

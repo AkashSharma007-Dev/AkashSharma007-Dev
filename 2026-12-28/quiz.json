@@ -1,0 +1,168 @@
+{
+ "kind": "current-affairs",
+ "date": "2026-12-28",
+ "topic": "December 2026",
+ "hook_hi": "करेंट अफेयर्स: UN को पहली महिला प्रमुख?",
+ "hook_en": "Current affairs: first woman UN chief?",
+ "teaser_hi": "सवाल 5: टावर ने पकड़ा पूरा रॉकेट",
+ "teaser_en": "Q5: a tower caught a whole rocket",
+ "seconds": 4,
+ "questions": [
+  {
+   "q_hi": "टोटल चेस वर्ल्ड चैंपियनशिप टूर का पहला चरण 2027 में किस शहर में होगा?",
+   "q_en": "Which city hosts the first leg of the Total Chess World Championship Tour in 2027?",
+   "options": [
+    {
+     "hi": "कोलकाता",
+     "en": "Kolkata"
+    },
+    {
+     "hi": "चेन्नई",
+     "en": "Chennai"
+    },
+    {
+     "hi": "हैदराबाद",
+     "en": "Hyderabad"
+    },
+    {
+     "hi": "नई दिल्ली",
+     "en": "New Delhi"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "प्रारूप: फ़ास्ट क्लासिक, रैपिड और ब्लिट्ज़",
+   "note_en": "Formats: Fast Classic, Rapid and Blitz",
+   "source": "https://www.fide.com/chennai-home-of-viswanathan-anand-to-host-inaugural-round-of-total-chess-world-championship-tour-in-march-2027/"
+  },
+  {
+   "q_hi": "UNESCO अस्थायी सूची में जुड़ीं बराबर-नागार्जुनी गुफाएँ किस राज्य में?",
+   "q_en": "Barabar–Nagarjuni caves, new on India's UNESCO Tentative List, are in which state?",
+   "options": [
+    {
+     "hi": "बिहार",
+     "en": "Bihar"
+    },
+    {
+     "hi": "ओडिशा",
+     "en": "Odisha"
+    },
+    {
+     "hi": "मध्य प्रदेश",
+     "en": "Madhya Pradesh"
+    },
+    {
+     "hi": "झारखंड",
+     "en": "Jharkhand"
+    }
+   ],
+   "answer": "A",
+   "note_hi": "मौर्य काल में आजीवक साधुओं के लिए बनीं",
+   "note_en": "Cut in the Mauryan era for Ajivika ascetics",
+   "source": "https://whc.unesco.org/en/tentativelists/7065/"
+  },
+  {
+   "q_hi": "भारतीय राष्ट्रीय कांग्रेस का पहला अधिवेशन 28 दिसंबर 1885 को कहाँ हुआ?",
+   "q_en": "The Indian National Congress first met on 28 December 1885. In which city?",
+   "options": [
+    {
+     "hi": "कलकत्ता",
+     "en": "Calcutta"
+    },
+    {
+     "hi": "पूना",
+     "en": "Poona"
+    },
+    {
+     "hi": "बंबई",
+     "en": "Bombay"
+    },
+    {
+     "hi": "मद्रास",
+     "en": "Madras"
+    }
+   ],
+   "answer": "C",
+   "note_hi": "अध्यक्ष: डब्ल्यू.सी. बनर्जी; 72 प्रतिनिधि",
+   "note_en": "President: W.C. Bonnerjee; 72 delegates attended",
+   "source": "https://inc.in/brief-history-of-congress/1885-1895"
+  },
+  {
+   "q_hi": "भारत एशियाई यूथ तीरंदाज़ी चैंपियनशिप 2026 में टॉप पर रहा। यह कहाँ हुई?",
+   "q_en": "India topped the Asian Youth Archery Championships 2026. Where were they held?",
+   "options": [
+    {
+     "hi": "बांग्लादेश",
+     "en": "Bangladesh"
+    },
+    {
+     "hi": "थाईलैंड",
+     "en": "Thailand"
+    },
+    {
+     "hi": "उज़्बेकिस्तान",
+     "en": "Uzbekistan"
+    },
+    {
+     "hi": "संयुक्त अरब अमीरात",
+     "en": "UAE"
+    }
+   ],
+   "answer": "D",
+   "note_hi": "भारत: 19 पदक, जिनमें 10 स्वर्ण",
+   "note_en": "India won 19 medals, including 10 golds",
+   "source": "https://newsonair.gov.in/archery-india-tops-medal-tally-at-asian-youth-championships-2026/"
+  },
+  {
+   "q_hi": "हाल में किस रॉकेट के दोनों चरण पहली बार एक ही उड़ान में टावर ने पकड़े?",
+   "q_en": "Which rocket first had both stages caught by the launch tower on a single flight?",
+   "options": [
+    {
+     "hi": "फाल्कन हेवी",
+     "en": "Falcon Heavy"
+    },
+    {
+     "hi": "न्यू ग्लेन",
+     "en": "New Glenn"
+    },
+    {
+     "hi": "स्टारशिप",
+     "en": "Starship"
+    },
+    {
+     "hi": "एरियन 6",
+     "en": "Ariane 6"
+    }
+   ],
+   "answer": "C",
+   "note_hi": "स्पेसएक्स फ़्लाइट 16: स्टारबेस, टेक्सास से",
+   "note_en": "SpaceX's Flight 16, launched from Starbase, Texas",
+   "source": "https://www.kttc.com/2026/12/22/spacex-scores-its-first-double-catch-starship-elon-musks-drive-full-rocket-reusability/"
+  },
+  {
+   "q_hi": "23 दिसंबर को UN महासभा ने किसे कार्यवाहक महासचिव नियुक्त किया?",
+   "q_en": "Whom did the UN General Assembly appoint caretaker Secretary-General on 23 December?",
+   "options": [
+    {
+     "hi": "अमीना मोहम्मद",
+     "en": "Amina Mohammed"
+    },
+    {
+     "hi": "कैथरीन पोलार्ड",
+     "en": "Catherine Pollard"
+    },
+    {
+     "hi": "मिशेल बैचलेट",
+     "en": "Michelle Bachelet"
+    },
+    {
+     "hi": "रेबेका ग्रिन्सपैन",
+     "en": "Rebeca Grynspan"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "गयाना से; कार्यकाल 1 जनवरी–28 फ़रवरी 2027",
+   "note_en": "From Guyana; term 1 January to 28 February 2027",
+   "source": "https://news.un.org/en/story/2026/12/1169065"
+  }
+ ]
+}
