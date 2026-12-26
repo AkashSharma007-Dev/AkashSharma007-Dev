@@ -1,0 +1,117 @@
+{
+ "kind": "reasoning",
+ "date": "2026-12-29",
+ "topic": "Coding-Decoding",
+ "hook_hi": "कोडिंग-डिकोडिंग के 5 सवाल: कितने सही?",
+ "hook_en": "Coding-decoding: 5 questions. Score?",
+ "teaser_hi": "सवाल 4 में A से Z वाला ट्रैप",
+ "teaser_en": "Question 4 has the A-to-Z trap",
+ "seconds": 5,
+ "questions": [
+  {
+   "q_hi": "यदि CAB का कोड 312 है, तो BEAD का कोड क्या होगा?",
+   "q_en": "If CAB is coded as 312, how is BEAD coded?",
+   "options": [
+    {
+     "hi": "4152"
+    },
+    {
+     "hi": "2514"
+    },
+    {
+     "hi": "2415"
+    },
+    {
+     "hi": "2541"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "याद रखें EJOTY: E5, J10, O15, T20, Y25",
+   "note_en": "Remember EJOTY: E5, J10, O15, T20, Y25"
+  },
+  {
+   "q_hi": "किसी कूट भाषा में PLANET को LPNATE लिखते हैं। ROCKET को कैसे लिखेंगे?",
+   "q_en": "In a code language, PLANET is written LPNATE. How is ROCKET written?",
+   "options": [
+    {
+     "hi": "ORCKTE"
+    },
+    {
+     "hi": "ROKCTE"
+    },
+    {
+     "hi": "ORKCTE"
+    },
+    {
+     "hi": "TEKCOR"
+    }
+   ],
+   "answer": "C",
+   "note_hi": "जोड़ियों में अदला-बदली: 1-2, 3-4, 5-6",
+   "note_en": "Letters swap in pairs: 1 with 2, 3 with 4, 5 with 6"
+  },
+  {
+   "q_hi": "यदि GOLD का कोड TLOW है, तो IRON का कोड क्या होगा?",
+   "q_en": "If GOLD is coded as TLOW, how is IRON coded?",
+   "options": [
+    {
+     "hi": "RILM"
+    },
+    {
+     "hi": "QHKL"
+    },
+    {
+     "hi": "JSPO"
+    },
+    {
+     "hi": "RILN"
+    }
+   ],
+   "answer": "A",
+   "note_hi": "विपरीत अक्षरों के स्थानों का योग 27",
+   "note_en": "Opposite letters: their positions add up to 27"
+  },
+  {
+   "q_hi": "किसी कूट भाषा में COLD को DNMC लिखते हैं। WARM को कैसे लिखेंगे?",
+   "q_en": "In a code language, COLD is written DNMC. How is WARM written?",
+   "options": [
+    {
+     "hi": "XBSN"
+    },
+    {
+     "hi": "XZSN"
+    },
+    {
+     "hi": "VBQN"
+    },
+    {
+     "hi": "XZSL"
+    }
+   ],
+   "answer": "D",
+   "note_hi": "A से एक कदम पीछे जाने पर Z आता है",
+   "note_en": "One step back from A wraps around to Z"
+  },
+  {
+   "q_hi": "यदि TRAIN का कोड OJBSU है, तो PLANE का कोड क्या होगा?",
+   "q_en": "If TRAIN is coded as OJBSU, how is PLANE coded?",
+   "options": [
+    {
+     "hi": "QMBOF"
+    },
+    {
+     "hi": "FOBMQ"
+    },
+    {
+     "hi": "ENALP"
+    },
+    {
+     "hi": "DMZKO"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "शॉर्टकट: कोड का पहला = शब्द का आख़िरी + 1",
+   "note_en": "Shortcut: code's 1st letter = word's last letter + 1"
+  }
+ ]
+}

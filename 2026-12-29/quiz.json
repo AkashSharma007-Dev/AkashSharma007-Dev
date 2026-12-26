@@ -1,0 +1,165 @@
+{
+ "kind": "polity",
+ "part": 9,
+ "date": "2026-12-29",
+ "topic": "Emergency Provisions (Articles 352-360)",
+ "hook_hi": "संविधान में आपातकाल: 6 में से कितने सही?",
+ "hook_en": "Emergency Provisions: how many of 6?",
+ "teaser_hi": "सवाल 4 में 2 महीने वाला ट्रैप",
+ "teaser_en": "Question 4 has the 2-month trap",
+ "seconds": 4,
+ "questions": [
+  {
+   "q_hi": "राष्ट्रीय आपातकाल की घोषणा किस अनुच्छेद के तहत होती है?",
+   "q_en": "Under which Article is a National Emergency proclaimed?",
+   "options": [
+    {
+     "hi": "360"
+    },
+    {
+     "hi": "356"
+    },
+    {
+     "hi": "352"
+    },
+    {
+     "hi": "365"
+    }
+   ],
+   "answer": "C",
+   "note_hi": "वित्तीय आपातकाल: अनुच्छेद 360",
+   "note_en": "A financial emergency comes under Article 360",
+   "source": "https://www.legislative.gov.in/static/uploads/2025/07/88cca69e868e50b217f855be2fb8bdba.pdf"
+  },
+  {
+   "q_hi": "44वें संशोधन ने अनुच्छेद 352 में 'आंतरिक अशांति' की जगह क्या रखा?",
+   "q_en": "The 44th Amendment replaced 'internal disturbance' in Article 352 with what?",
+   "options": [
+    {
+     "hi": "सशस्त्र विद्रोह",
+     "en": "Armed rebellion"
+    },
+    {
+     "hi": "बाहरी आक्रमण",
+     "en": "External aggression"
+    },
+    {
+     "hi": "गृह युद्ध",
+     "en": "Civil war"
+    },
+    {
+     "hi": "आर्थिक संकट",
+     "en": "Economic crisis"
+    }
+   ],
+   "answer": "A",
+   "note_hi": "बाकी दो आधार: युद्ध और बाहरी आक्रमण",
+   "note_en": "The other two grounds: war and external aggression",
+   "source": "https://www.legislative.gov.in/static/uploads/2025/07/88cca69e868e50b217f855be2fb8bdba.pdf"
+  },
+  {
+   "q_hi": "राष्ट्रपति राष्ट्रीय आपातकाल किसके लिखित निर्णय पर ही घोषित करते हैं?",
+   "q_en": "The President proclaims a National Emergency only on whose written decision?",
+   "options": [
+    {
+     "hi": "प्रधानमंत्री",
+     "en": "Prime Minister"
+    },
+    {
+     "hi": "केंद्रीय मंत्रिमंडल",
+     "en": "Union Cabinet"
+    },
+    {
+     "hi": "गृह मंत्री",
+     "en": "Home Minister"
+    },
+    {
+     "hi": "लोकसभा अध्यक्ष",
+     "en": "Lok Sabha Speaker"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "यानी प्रधानमंत्री और कैबिनेट मंत्री",
+   "note_en": "That is, the PM and ministers of Cabinet rank",
+   "source": "https://www.legislative.gov.in/static/uploads/2025/07/88cca69e868e50b217f855be2fb8bdba.pdf"
+  },
+  {
+   "q_hi": "राष्ट्रीय आपातकाल को दोनों सदनों की मंज़ूरी कितने समय में चाहिए?",
+   "q_en": "Within what time must both Houses of Parliament approve a National Emergency?",
+   "options": [
+    {
+     "hi": "दो महीने",
+     "en": "Two months"
+    },
+    {
+     "hi": "14 दिन",
+     "en": "14 days"
+    },
+    {
+     "hi": "छह महीने",
+     "en": "Six months"
+    },
+    {
+     "hi": "एक महीना",
+     "en": "One month"
+    }
+   ],
+   "answer": "D",
+   "note_hi": "राष्ट्रपति शासन व वित्तीय आपातकाल: 2 महीने",
+   "note_en": "President's Rule and financial emergency: 2 months",
+   "source": "https://www.legislative.gov.in/static/uploads/2025/07/88cca69e868e50b217f855be2fb8bdba.pdf"
+  },
+  {
+   "q_hi": "अनुच्छेद 359: किन दो अनुच्छेदों का प्रवर्तन कभी नहीं रुकता?",
+   "q_en": "Under Article 359, enforcement of which two Articles can never be suspended?",
+   "options": [
+    {
+     "hi": "14 और 19",
+     "en": "14 and 19"
+    },
+    {
+     "hi": "20 और 21",
+     "en": "20 and 21"
+    },
+    {
+     "hi": "19 और 21",
+     "en": "19 and 21"
+    },
+    {
+     "hi": "21 और 32",
+     "en": "21 and 32"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "युद्ध/बाहरी आक्रमण में ही अनु. 19 निलंबित",
+   "note_en": "Only war or external aggression suspends Art. 19",
+   "source": "https://www.legislative.gov.in/static/uploads/2025/07/88cca69e868e50b217f855be2fb8bdba.pdf"
+  },
+  {
+   "q_hi": "1994 के किस फ़ैसले में राष्ट्रपति शासन को न्यायिक समीक्षा योग्य माना?",
+   "q_en": "Which 1994 judgment held a President's Rule proclamation open to judicial review?",
+   "options": [
+    {
+     "hi": "मेनका गांधी",
+     "en": "Maneka Gandhi"
+    },
+    {
+     "hi": "ए.के. गोपालन",
+     "en": "A.K. Gopalan"
+    },
+    {
+     "hi": "एस.आर. बोम्मई",
+     "en": "S.R. Bommai"
+    },
+    {
+     "hi": "मिनर्वा मिल्स",
+     "en": "Minerva Mills"
+    }
+   ],
+   "answer": "C",
+   "note_hi": "9 जजों की पीठ; बहुमत की परख सदन में हो",
+   "note_en": "A 9-judge bench: test the majority on the House floor",
+   "source": "https://main.sci.gov.in/pdf/aorexam/leading_cases/8.pdf"
+  }
+ ]
+}
