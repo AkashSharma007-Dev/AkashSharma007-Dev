@@ -1,0 +1,164 @@
+{
+ "kind": "current-affairs",
+ "date": "2026-12-30",
+ "topic": "December 2026",
+ "hook_hi": "दिसंबर करेंट अफेयर्स: 6 में से कितने सही?",
+ "hook_en": "December Current Affairs: score 6/6?",
+ "teaser_hi": "सवाल 6: धरती सूरज के सबसे पास कब?",
+ "teaser_en": "Q6: when is Earth nearest the Sun?",
+ "seconds": 4,
+ "questions": [
+  {
+   "q_hi": "26 दिसंबर को PM राष्ट्रीय बाल पुरस्कार दिए गए। यह दिन क्या कहलाता है?",
+   "q_en": "PM Rashtriya Bal Puraskar was given on 26 December. What is the day called?",
+   "options": [
+    {
+     "hi": "बाल दिवस",
+     "en": "Children's Day"
+    },
+    {
+     "hi": "सुशासन दिवस",
+     "en": "Good Governance Day"
+    },
+    {
+     "hi": "वीर बाल दिवस",
+     "en": "Veer Baal Diwas"
+    },
+    {
+     "hi": "राष्ट्रीय युवा दिवस",
+     "en": "National Youth Day"
+    }
+   ],
+   "answer": "C",
+   "note_hi": "गुरु गोबिंद सिंह के साहिबज़ादों की याद में",
+   "note_en": "It honours the Sahibzades, Guru Gobind Singh's sons",
+   "source": "https://www.theweek.in/wire-updates/national/2026/12/25/22-children-to-receive-pm-rashtriya-bal-puraskar-on-dec-26-president-murmu-to-confer-awards.html"
+  },
+  {
+   "q_hi": "24 दिसंबर को 30 साल का हुआ PESA कानून किन क्षेत्रों पर लागू है?",
+   "q_en": "PESA, which turned 30 on 24 December, applies to which areas?",
+   "options": [
+    {
+     "hi": "पाँचवीं अनुसूची क्षेत्र",
+     "en": "Fifth Schedule areas"
+    },
+    {
+     "hi": "छठी अनुसूची क्षेत्र",
+     "en": "Sixth Schedule areas"
+    },
+    {
+     "hi": "तटीय क्षेत्र",
+     "en": "Coastal areas"
+    },
+    {
+     "hi": "केंद्रशासित प्रदेश",
+     "en": "Union Territories"
+    }
+   ],
+   "answer": "A",
+   "note_hi": "1996 का कानून; राजस्थान समेत 10 राज्य",
+   "note_en": "A 1996 law; 10 States, Rajasthan included",
+   "source": "https://newsonair.gov.in/national-pesa-day-to-be-commemorated-in-new-delhi-marking-30-years-of-the-act/"
+  },
+  {
+   "q_hi": "24 दिसंबर से लागू SHANTI कानून ने कौन-सा परमाणु ऊर्जा अधिनियम हटाया?",
+   "q_en": "The SHANTI Act, in force from 24 December, replaced which year's Atomic Energy Act?",
+   "options": [
+    {
+     "hi": "1948"
+    },
+    {
+     "hi": "1962"
+    },
+    {
+     "hi": "1986"
+    },
+    {
+     "hi": "1974"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "2010 का परमाणु दायित्व कानून भी रद्द हुआ",
+   "note_en": "It also repealed the 2010 nuclear liability law",
+   "source": "https://www.etvbharat.com/en/bharat/shanti-act-comes-into-force-following-govt-notification-enn26122406081"
+  },
+  {
+   "q_hi": "UN का अंतरराष्ट्रीय महामारी तैयारी दिवस किस तारीख़ को मनाया जाता है?",
+   "q_en": "On which date is the UN's International Day of Epidemic Preparedness observed?",
+   "options": [
+    {
+     "hi": "7 अप्रैल",
+     "en": "7 April"
+    },
+    {
+     "hi": "1 दिसंबर",
+     "en": "1 December"
+    },
+    {
+     "hi": "12 दिसंबर",
+     "en": "12 December"
+    },
+    {
+     "hi": "27 दिसंबर",
+     "en": "27 December"
+    }
+   ],
+   "answer": "D",
+   "note_hi": "UN महासभा ने दिसंबर 2020 में घोषित किया",
+   "note_en": "Proclaimed by the UN General Assembly in December 2020",
+   "source": "https://news.un.org/en/story/2020/12/1080922"
+  },
+  {
+   "q_hi": "अमेरिका 11 जनवरी 2027 से किस कोयले के आयात पर 100% शुल्क लगाएगा?",
+   "q_en": "From 11 January 2027, the US will put a 100% tariff on imports of which coal?",
+   "options": [
+    {
+     "hi": "एंथ्रेसाइट",
+     "en": "Anthracite"
+    },
+    {
+     "hi": "लिग्नाइट",
+     "en": "Lignite"
+    },
+    {
+     "hi": "बिटुमिनस",
+     "en": "Bituminous"
+    },
+    {
+     "hi": "पीट",
+     "en": "Peat"
+    }
+   ],
+   "answer": "A",
+   "note_hi": "एंथ्रेसाइट में कार्बन सबसे ज़्यादा: 86–97%",
+   "note_en": "Anthracite has the most carbon: 86–97%",
+   "source": "https://whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states"
+  },
+  {
+   "q_hi": "पृथ्वी सूर्य के सबसे पास (उपसौर) किस महीने में होती है?",
+   "q_en": "In which month is Earth closest to the Sun (perihelion)?",
+   "options": [
+    {
+     "hi": "जून",
+     "en": "June"
+    },
+    {
+     "hi": "जुलाई",
+     "en": "July"
+    },
+    {
+     "hi": "जनवरी",
+     "en": "January"
+    },
+    {
+     "hi": "दिसंबर",
+     "en": "December"
+    }
+   ],
+   "answer": "C",
+   "note_hi": "जुलाई की शुरुआत में सबसे दूर: अपसौर",
+   "note_en": "Farthest in early July: the aphelion",
+   "source": "https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html"
+  }
+ ]
+}

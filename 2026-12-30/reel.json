@@ -1,0 +1,117 @@
+{
+ "kind": "quant",
+ "date": "2026-12-30",
+ "topic": "Simple and Compound Interest",
+ "hook_hi": "चक्रवृद्धि ब्याज: 2 साल 10% = 20%?",
+ "hook_en": "Compound interest: 2 yrs 10% = 20%?",
+ "teaser_hi": "सवाल 5: 3 गुना से 27 गुना कब?",
+ "teaser_en": "Q5: when does 3x become 27x?",
+ "seconds": 5,
+ "questions": [
+  {
+   "q_hi": "₹4000 पर 6% वार्षिक साधारण ब्याज से 5 साल में कितना ब्याज मिलेगा?",
+   "q_en": "What is the simple interest on ₹4000 at 6% a year for 5 years?",
+   "options": [
+    {
+     "hi": "₹5200"
+    },
+    {
+     "hi": "₹1200"
+    },
+    {
+     "hi": "₹240"
+    },
+    {
+     "hi": "₹1000"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "₹5200 तो मिश्रधन है, ब्याज नहीं",
+   "note_en": "₹5200 is the amount, not the interest"
+  },
+  {
+   "q_hi": "साधारण ब्याज पर कोई राशि 10 साल में 3 गुना होती है। वार्षिक दर?",
+   "q_en": "At simple interest, a sum becomes 3 times in 10 years. What is the yearly rate?",
+   "options": [
+    {
+     "hi": "30%"
+    },
+    {
+     "hi": "10%"
+    },
+    {
+     "hi": "20%"
+    },
+    {
+     "hi": "15%"
+    }
+   ],
+   "answer": "C",
+   "note_hi": "n गुना होने पर: दर = (n − 1) × 100 ÷ समय",
+   "note_en": "To become n times: rate = (n − 1) × 100 ÷ time"
+  },
+  {
+   "q_hi": "₹20000 पर 10% वार्षिक चक्रवृद्धि ब्याज से 2 साल का ब्याज कितना?",
+   "q_en": "What is the compound interest on ₹20000 at 10% a year for 2 years?",
+   "options": [
+    {
+     "hi": "₹4200"
+    },
+    {
+     "hi": "₹4000"
+    },
+    {
+     "hi": "₹24200"
+    },
+    {
+     "hi": "₹4400"
+    }
+   ],
+   "answer": "A",
+   "note_hi": "2 साल, 10% दर: 10 + 10 + 1 = 21% ब्याज",
+   "note_en": "2 years at 10%: 10 + 10 + 1 = 21% in all"
+  },
+  {
+   "q_hi": "₹12000 पर 5% दर से 2 साल के चक्रवृद्धि और साधारण ब्याज में अंतर?",
+   "q_en": "On ₹12000 at 5% a year, what is the 2-year difference between CI and SI?",
+   "options": [
+    {
+     "hi": "₹60"
+    },
+    {
+     "hi": "₹600"
+    },
+    {
+     "hi": "₹15"
+    },
+    {
+     "hi": "₹30"
+    }
+   ],
+   "answer": "D",
+   "note_hi": "2 साल का अंतर = P × (R/100)²",
+   "note_en": "For 2 years: difference = P × (R/100)²"
+  },
+  {
+   "q_hi": "चक्रवृद्धि ब्याज पर राशि 3 साल में तिगुनी हुई। 27 गुना कितने साल में?",
+   "q_en": "At CI, a sum triples in 3 years. In how many years will it become 27 times?",
+   "options": [
+    {
+     "hi": "27"
+    },
+    {
+     "hi": "9"
+    },
+    {
+     "hi": "39"
+    },
+    {
+     "hi": "81"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "T साल में x गुना, तो nT साल में xⁿ गुना",
+   "note_en": "Rule: x times in T years means xⁿ times in nT years"
+  }
+ ]
+}
