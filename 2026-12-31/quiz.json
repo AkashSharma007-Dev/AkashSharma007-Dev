@@ -1,0 +1,165 @@
+{
+ "kind": "polity",
+ "part": 10,
+ "date": "2026-12-31",
+ "topic": "Constitutional Bodies, Elections and Tribunals",
+ "hook_hi": "RPSC सदस्य को कौन हटा सकता है?",
+ "hook_en": "Who can remove an RPSC member?",
+ "teaser_hi": "सवाल 6: अधिकरण बनाम हाईकोर्ट",
+ "teaser_en": "Q6: tribunals vs the High Court",
+ "seconds": 4,
+ "questions": [
+  {
+   "q_hi": "चुनाव आयोग का प्रावधान संविधान के किस अनुच्छेद में है?",
+   "q_en": "Which Article of the Constitution provides for the Election Commission?",
+   "options": [
+    {
+     "hi": "280"
+    },
+    {
+     "hi": "315"
+    },
+    {
+     "hi": "324"
+    },
+    {
+     "hi": "338"
+    }
+   ],
+   "answer": "C",
+   "note_hi": "CEC को SC जज की तरह ही हटाया जा सकता है",
+   "note_en": "The CEC can be removed only like a Supreme Court judge",
+   "source": "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf"
+  },
+  {
+   "q_hi": "किस संशोधन ने मतदान की आयु 21 से घटाकर 18 वर्ष की?",
+   "q_en": "Which Amendment lowered the voting age from 21 to 18 years?",
+   "options": [
+    {
+     "hi": "42वाँ",
+     "en": "42nd"
+    },
+    {
+     "hi": "61वाँ",
+     "en": "61st"
+    },
+    {
+     "hi": "73वाँ",
+     "en": "73rd"
+    },
+    {
+     "hi": "86वाँ",
+     "en": "86th"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "अनुच्छेद 326 बदला; 28 मार्च 1989 से लागू",
+   "note_en": "It amended Article 326; in force from 28 March 1989",
+   "source": "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf"
+  },
+  {
+   "q_hi": "वित्त आयोग के सदस्यों की योग्यताएँ कौन तय करता है?",
+   "q_en": "Who decides the qualifications for members of the Finance Commission?",
+   "options": [
+    {
+     "hi": "राष्ट्रपति",
+     "en": "President"
+    },
+    {
+     "hi": "नीति आयोग",
+     "en": "NITI Aayog"
+    },
+    {
+     "hi": "सुप्रीम कोर्ट",
+     "en": "Supreme Court"
+    },
+    {
+     "hi": "संसद",
+     "en": "Parliament"
+    }
+   ],
+   "answer": "D",
+   "note_hi": "राष्ट्रपति नियुक्त करते हैं: अनुच्छेद 280",
+   "note_en": "The President appoints them under Article 280",
+   "source": "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf"
+  },
+  {
+   "q_hi": "RPSC के अध्यक्ष या सदस्य को पद से कौन हटा सकता है?",
+   "q_en": "Who can remove the Chairman or a member of the RPSC from office?",
+   "options": [
+    {
+     "hi": "राज्यपाल",
+     "en": "Governor"
+    },
+    {
+     "hi": "राष्ट्रपति",
+     "en": "President"
+    },
+    {
+     "hi": "मुख्यमंत्री",
+     "en": "Chief Minister"
+    },
+    {
+     "hi": "राजस्थान हाईकोर्ट",
+     "en": "Rajasthan High Court"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "राज्यपाल केवल नियुक्ति और निलंबन करते हैं",
+   "note_en": "The Governor appoints and can suspend, but not remove",
+   "source": "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf"
+  },
+  {
+   "q_hi": "अनुच्छेद 338B (राष्ट्रीय पिछड़ा वर्ग आयोग) किस संशोधन से जुड़ा?",
+   "q_en": "Which Amendment added Article 338B: the National Commission for Backward Classes?",
+   "options": [
+    {
+     "hi": "65वाँ",
+     "en": "65th"
+    },
+    {
+     "hi": "89वाँ",
+     "en": "89th"
+    },
+    {
+     "hi": "102वाँ",
+     "en": "102nd"
+    },
+    {
+     "hi": "103वाँ",
+     "en": "103rd"
+    }
+   ],
+   "answer": "C",
+   "note_hi": "ST आयोग (अनु. 338A) 89वें संशोधन से जुड़ा",
+   "note_en": "The ST Commission, Article 338A, came by the 89th",
+   "source": "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf"
+  },
+  {
+   "q_hi": "1997 के किस केस ने अधिकरणों के फ़ैसलों को हाईकोर्ट की समीक्षा में रखा?",
+   "q_en": "Which 1997 case kept tribunal decisions open to review by the High Courts?",
+   "options": [
+    {
+     "hi": "एल. चंद्र कुमार",
+     "en": "L. Chandra Kumar"
+    },
+    {
+     "hi": "एस.पी. संपत कुमार",
+     "en": "S.P. Sampath Kumar"
+    },
+    {
+     "hi": "टी.एन. शेषन",
+     "en": "T.N. Seshan"
+    },
+    {
+     "hi": "इंदिरा साहनी",
+     "en": "Indra Sawhney"
+    }
+   ],
+   "answer": "A",
+   "note_hi": "7 जज: हाईकोर्ट की समीक्षा मूल ढाँचा है",
+   "note_en": "7 judges: High Court review is part of basic structure",
+   "source": "https://api.sci.gov.in/supremecourt/2021/20410/20410_2021_1_1502_66136_Judgement_19-Nov-2025.pdf"
+  }
+ ]
+}

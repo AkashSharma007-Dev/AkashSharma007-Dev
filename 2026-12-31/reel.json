@@ -1,0 +1,133 @@
+{
+ "kind": "reasoning",
+ "date": "2026-12-31",
+ "topic": "Blood Relations",
+ "hook_hi": "रक्त संबंध: भाभी की सास आपकी कौन?",
+ "hook_en": "Your brother's wife's mother-in-law?",
+ "teaser_hi": "सवाल 4 में बहन वाला ट्रैप",
+ "teaser_en": "Question 4 has the sister trap",
+ "seconds": 5,
+ "questions": [
+  {
+   "q_hi": "आपकी माँ के पति की माँ आपकी क्या लगती है?",
+   "q_en": "How is your mother's husband's mother related to you?",
+   "options": [
+    {
+     "hi": "नानी",
+     "en": "Maternal grandmother"
+    },
+    {
+     "hi": "दादी",
+     "en": "Paternal grandmother"
+    },
+    {
+     "hi": "मौसी",
+     "en": "Aunt"
+    },
+    {
+     "hi": "सास",
+     "en": "Mother-in-law"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "पहले 'माँ का पति' को 'पिता' लिखें",
+   "note_en": "First rewrite 'mother's husband' as 'father'"
+  },
+  {
+   "q_hi": "मोहन, अरुण के पिता की बहन का बेटा है। मोहन, अरुण का कौन है?",
+   "q_en": "Mohan is the son of Arun's father's sister. How is Mohan related to Arun?",
+   "options": [
+    {
+     "hi": "भतीजा",
+     "en": "Nephew"
+    },
+    {
+     "hi": "चाचा",
+     "en": "Paternal uncle"
+    },
+    {
+     "hi": "भाई",
+     "en": "Brother"
+    },
+    {
+     "hi": "फुफेरा भाई",
+     "en": "Cousin"
+    }
+   ],
+   "answer": "D",
+   "note_hi": "चाचा, मामा, बुआ, मौसी के बच्चे: सब कज़िन",
+   "note_en": "Children of any uncle or aunt are your cousins"
+  },
+  {
+   "q_hi": "आपके भाई की पत्नी की सास आपकी क्या लगती है?",
+   "q_en": "How is your brother's wife's mother-in-law related to you?",
+   "options": [
+    {
+     "hi": "सास",
+     "en": "Mother-in-law"
+    },
+    {
+     "hi": "भाभी",
+     "en": "Sister-in-law"
+    },
+    {
+     "hi": "माँ",
+     "en": "Mother"
+    },
+    {
+     "hi": "दादी",
+     "en": "Grandmother"
+    }
+   ],
+   "answer": "C",
+   "note_hi": "सवाल में लिखा 'सास' ही ट्रैप विकल्प है",
+   "note_en": "The word 'mother-in-law' in the question is the trap"
+  },
+  {
+   "q_hi": "4 भाइयों में हर भाई की एक ही बहन है। माता-पिता के कुल कितने बच्चे हैं?",
+   "q_en": "Each of 4 brothers has exactly one sister. How many children do their parents have?",
+   "options": [
+    {
+     "hi": "5"
+    },
+    {
+     "hi": "8"
+    },
+    {
+     "hi": "4"
+    },
+    {
+     "hi": "6"
+    }
+   ],
+   "answer": "A",
+   "note_hi": "बहन सबकी एक ही है, उसे एक बार गिनें",
+   "note_en": "The sister is shared, so count her only once"
+  },
+  {
+   "q_hi": "A, B का पिता है, पर B उसका बेटा नहीं। C, B का बेटा है। A, C का कौन है?",
+   "q_en": "A is B's father, but B is not his son. C is B's son. How is A related to C?",
+   "options": [
+    {
+     "hi": "दादा",
+     "en": "Paternal grandfather"
+    },
+    {
+     "hi": "नाना",
+     "en": "Maternal grandfather"
+    },
+    {
+     "hi": "मामा",
+     "en": "Maternal uncle"
+    },
+    {
+     "hi": "पिता",
+     "en": "Father"
+    }
+   ],
+   "answer": "B",
+   "note_hi": "'बेटा नहीं' का मतलब B उसकी बेटी है",
+   "note_en": "'Not his son' means B is his daughter"
+  }
+ ]
+}
